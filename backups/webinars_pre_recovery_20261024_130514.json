@@ -1,0 +1,75 @@
+{
+  "generated": "2026-10-18",
+  "webinars": [
+    {
+      "title": "Webinar - Enabling Membrane Protein CryoEM, and beyond, with Polymer Nanodiscs: A TRPML3 Case Study",
+      "organiser": "One Nucleus",
+      "speakers": "Jim Reid, Domainex",
+      "date": "2026-10-20",
+      "timeLocal": "15:30–16:30",
+      "summary": "Case study on using polymer nanodiscs to enable cryo-EM structural work on the membrane protein TRPML3. Free for One Nucleus member organisations; £75 + VAT for non-members.",
+      "url": "https://onenucleus.com/civicrm/event/info?reset=1&id=2002",
+      "tags": [
+        "Protein Science",
+        "Biophysics",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Successes and Failures on the RAS Pathway",
+      "organiser": "Hallmarks of Cancer Seminar Series (Brown University)",
+      "speakers": "Dr. Frank McCormick, Professor, UCSF",
+      "date": "2026-11-06",
+      "timeLocal": "16:00",
+      "summary": "Dr. McCormick reflects on decades of research into RAS signalling and RAS-targeted cancer therapies, covering both breakthroughs and setbacks in one of oncology's hardest target classes.",
+      "url": "https://hallmarksofcancer.org/events",
+      "tags": [
+        "Oncology",
+        "Drug Design",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Explore Smarter, Faster PK/PD with Phoenix",
+      "organiser": "Certara",
+      "speakers": "TBC",
+      "date": "2026-10-20",
+      "timeLocal": "15:00–16:00",
+      "summary": "Certara-led session on applying the Phoenix PK/PD modelling platform to speed up pharmacokinetic/pharmacodynamic analysis.",
+      "url": "https://www.certara.com/webinar/explore-smarter-faster-pk-pd-with-phoenix/",
+      "tags": [
+        "DMPK",
+        "ADMET"
+      ]
+    },
+    {
+      "title": "Federated Learning in Drug Discovery: How Lilly TuneLab Integrates with CDD Vault",
+      "organiser": "Collaborative Drug Discovery (CDD) / Eli Lilly",
+      "speakers": "Jonathan Gilbert, PhD (Eli Lilly); Peter Gedeck, PhD (CDD)",
+      "date": "2026-10-22",
+      "timeLocal": "17:00",
+      "summary": "Technical session on Lilly TuneLab's federated-learning AI/ML models (ChemLab for small-molecule ADMET, AbLab for antibody developability) and their integration into CDD Vault.",
+      "url": "https://cddvault.zoom.us/webinar/register/WN_32JWBTLDTk2psOclyirOhQ",
+      "tags": [
+        "Machine Learning",
+        "Drug Discovery",
+        "ADMET",
+        "Protein Science"
+      ]
+    },
+    {
+      "title": "Advances and challenges in cell & gene therapies",
+      "organiser": "Drug Discovery World (DDW), supported by Bio-Techne",
+      "speakers": "Hans Schambye (CEO, BOOST Pharma); Lucas Arruda (CSO, CuraCell); Brandon Cieniewicz (Director R&D, CERo Therapeutics)",
+      "date": "2026-10-28",
+      "timeLocal": "15:00",
+      "summary": "Panel covering advances in cell and gene therapy, including lessons for rare-disease cell therapies, in vivo CAR-T, and TIL therapy for solid tumours, with Q&A.",
+      "url": "https://cYgDq04.na1.hubspotlinks.com/Ctc/OQ+113/cYgDq04/VVQWP23-HdJjW1grqC75wbCB7W6TYKFS5VMR63N5SJSm03lcq-W6N1vHY6lZ3nYW4y3-sr4N--2pN1hdp0hGPMpmN3H5gZ3srf9XVf5WBn18K7PsW3R69sq7NRf3vN2lrP1Q654tnW2dBn6R37ScD0W40zBgr85_VG1VH_78W2LFb8yW31trBm7ND4FBW9lpdwl4BR9wNW98GhMm8VV2zsW4BKP2g7yn1cHN9c1dRTSlbwSN6zzqqfLJ53bW3fGrB83YwCFJW4hmWVT3nqBrWW6lLL6T4Rsk73N3-wgbBnY19XW3GZ1w927w1pdN2BB5KpL0qPdW3rSKXG2bZrYjf6fq96s04",
+      "tags": [
+        "Oncology",
+        "Biology",
+        "Drug Discovery"
+      ]
+    }
+  ]
+}

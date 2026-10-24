@@ -1,0 +1,2486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Curation Workbench &middot; Chemistry Industrial Placements</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧪</text></svg>">
+  <style>
+    :root {
+      --primary: #0f4d6b;
+      --primary-dark: #092c3e;
+      --accent: #0ea5e9;
+      --accent-light: #e0f2fe;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --warning: #d97706;
+      --warning-bg: #fef3c7;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    body { background: var(--bg); color: var(--text-main); min-height: 100vh; padding-bottom: 60px; }
+
+    header {
+      background: linear-gradient(135deg, #092c3e 0%, #0f4d6b 100%);
+      color: #fff;
+      padding: 24px 32px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .header-title h1 {
+      font-size: 24px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .header-title p {
+      font-size: 14px;
+      color: #93c5fd;
+      margin-top: 4px;
+    }
+    .header-nav {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all .15s;
+      border: 1px solid transparent;
+    }
+    .btn-light { background: rgba(255,255,255,.15); color: #fff; border-color: rgba(255,255,255,.2); }
+    .btn-light:hover { background: rgba(255,255,255,.25); }
+    .btn-primary { background: #0284c7; color: #fff; }
+    .btn-primary:hover { background: #0369a1; }
+    .btn-success { background: var(--success); color: #fff; }
+    .btn-success:hover { background: #15803d; }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .btn-danger:hover { background: #b91c1c; }
+    .btn-outline { background: #fff; color: var(--text-main); border: 1px solid var(--border); }
+    .btn-outline:hover { background: #f1f5f9; }
+
+    .main-container {
+      max-width: 1400px;
+      margin: 24px auto;
+      padding: 0 24px;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      background: #fff;
+      padding: 16px 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 3px rgba(0,0,0,.05);
+    }
+    .stat-card .num {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .stat-card .label {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+
+    .tabs-nav {
+      display: flex;
+      gap: 8px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .tab-btn {
+      padding: 12px 20px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: none;
+      border: none;
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .tab-btn.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+    .badge-count {
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #e2e8f0;
+      color: #334155;
+    }
+    .tab-btn.active .badge-count {
+      background: var(--accent-light);
+      color: var(--primary);
+    }
+
+    .cards-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .role-curate-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 24px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.04);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .card-company {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-top: 2px;
+    }
+    .card-meta {
+      display: flex;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+      flex-wrap: wrap;
+    }
+    .meta-tag {
+      background: #f1f5f9;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .category-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .pill {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+      background: #f0fdf4;
+      color: #166534;
+      border: 1px solid #bbf7d0;
+    }
+    .card-bullets {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 12px 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 900px) {
+      .card-bullets { grid-template-columns: 1fr; }
+    }
+    .bullet-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      margin-bottom: 6px;
+    }
+    .bullet-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .bullet-col li {
+      font-size: 13px;
+      line-height: 1.4;
+      color: #334155;
+      padding-left: 14px;
+      position: relative;
+    }
+    .bullet-col li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: bold;
+    }
+    .card-actions-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #f1f5f9;
+      padding-top: 12px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .action-group {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .ingest-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .ingest-box h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .ingest-box p { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+    .form-group input, .form-group textarea {
+      width: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 6px; font-size: 14px;
+    }
+    .form-group textarea { min-height: 100px; font-family: monospace; font-size: 12px; }
+
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(15,23,42,.6); display: none;
+      align-items: center; justify-content: center; padding: 20px; z-index: 1000;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-box {
+      background: #fff; width: 100%; max-width: 750px; max-height: 90vh;
+      border-radius: 12px; overflow-y: auto; padding: 24px; box-shadow: 0 20px 25px -5px rgba(0,0,0,.2);
+    }
+    .modal-head {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
+    }
+    .modal-head h2 { font-size: 18px; }
+    .modal-close { background: none; border: none; font-size: 20px; cursor: pointer; color: var(--text-muted); }
+
+    .empty-state {
+      text-align: center; padding: 60px 20px; background: #fff; border-radius: 10px; border: 1px dashed var(--border);
+    }
+    .empty-state h3 { font-size: 18px; margin-bottom: 8px; color: #334155; }
+    .empty-state p { font-size: 14px; color: var(--text-muted); max-width: 500px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div class="header-title">
+      <h1><span>🧪</span> Placements Curation & Verification Workbench</h1>
+      <p>Manual review pipeline: verify real job links, screen bullets, and approve postings before publishing to the public site.</p>
+    </div>
+    <div class="header-nav">
+      <a href="placements.html" class="btn btn-light">← View Live Public Site</a>
+      <button class="btn btn-primary" onclick="exportData('live')">💾 Download placements.json</button>
+      <button class="btn btn-light" onclick="exportData('staging')">💾 Download staging.json</button>
+    </div>
+  </div>
+</header>
+
+<main class="main-container">
+  <div class="stats-bar">
+    <div class="stat-card">
+      <div class="num" id="statStagingCount">0</div>
+      <div class="label">📥 Staging Queue (Pending Review)</div>
+    </div>
+    <div class="stat-card">
+      <div class="num" id="statLiveCount">0</div>
+      <div class="label">✅ Published Live Placements</div>
+    </div>
+    <div class="stat-card">
+      <div class="num" id="statCategoriesCount">0</div>
+      <div class="label">🔬 Active Disciplines</div>
+    </div>
+  </div>
+
+  <div class="tabs-nav">
+    <button class="tab-btn active" id="tabBtnStaging" onclick="switchTab('staging')">
+      📥 Pending Review Queue <span class="badge-count" id="badgeStaging">0</span>
+    </button>
+    <button class="tab-btn" id="tabBtnLive" onclick="switchTab('live')">
+      🌐 Live Public Roles <span class="badge-count" id="badgeLive">0</span>
+    </button>
+    <button class="tab-btn" id="tabBtnIngest" onclick="switchTab('ingest')">
+      ⚡ Add / Ingest Candidates
+    </button>
+  </div>
+
+  <section id="viewStaging">
+    <div class="cards-list" id="stagingList"></div>
+  </section>
+
+  <section id="viewLive" style="display:none;">
+    <div class="cards-list" id="liveList"></div>
+  </section>
+
+  <section id="viewIngest" style="display:none;">
+    <div class="ingest-box">
+      <h3>Paste JSON Array from Gemini Pro or Claude Pro</h3>
+      <p>Paste newly discovered candidate roles from your daily AI search queries. These will enter the Staging Queue for manual screening.</p>
+      <div class="form-group">
+        <textarea id="pasteJsonInput" placeholder='[
+  {
+    "company": "Pharmaron",
+    "title": "Undergraduate Industrial Placement Student...",
+    "categories": ["Organic Chemistry"],
+    "location": "Hoddesdon, East of England",
+    "closing_date": "2026-10-16",
+    "url": "https://careerssearch.pharmaron.com/...",
+    "role_bullets": ["...", "..."],
+    "requirements_bullets": ["...", "..."]
+  }
+]'></textarea>
+      </div>
+      <button class="btn btn-primary" onclick="processJsonPaste()">Stage for Review</button>
+    </div>
+
+    <div class="ingest-box">
+      <h3>Add Single Placement URL</h3>
+      <p>Enter a specific job posting URL to scrape and stage for review.</p>
+      <div class="form-group">
+        <label>Company Name:</label>
+        <input type="text" id="addCompany" placeholder="e.g. Pharmaron"/>
+      </div>
+      <div class="form-group">
+        <label>Job Title:</label>
+        <input type="text" id="addTitle" placeholder="e.g. Undergraduate Industrial Placement Student"/>
+      </div>
+      <div class="form-group">
+        <label>Job Application URL:</label>
+        <input type="text" id="addUrl" placeholder="https://careers..."/>
+      </div>
+      <div class="form-group">
+        <label>Location:</label>
+        <input type="text" id="addLocation" placeholder="e.g. Hoddesdon, East of England"/>
+      </div>
+      <div class="form-group">
+        <label>Closing Date:</label>
+        <input type="text" id="addClosing" placeholder="YYYY-MM-DD or Rolling / Ongoing"/>
+      </div>
+      <div class="form-group">
+        <label>Disciplines (comma separated):</label>
+        <input type="text" id="addCats" placeholder="e.g. Fine & Speciality Chemicals, Process Chemistry"/>
+        <small style="color:#64748b; font-size:11px; display:block; margin-top:4px;">Taxonomy: Organic Chemistry, Medicinal Chemistry, Analytical Chemistry, Computational Chemistry, Process Chemistry, Formulation Chemistry, Chemical Biology, Biochemistry & DMPK, Fine & Speciality Chemicals, Biology, Biologics & Bioprocessing, Data Science & AI, Clinical & Regulatory</small>
+      </div>
+      <div class="form-group">
+        <label>2 Key Aspects Bullets (one per line):</label>
+        <textarea id="addRoleBullets" placeholder="Bullet 1&#10;Bullet 2"></textarea>
+      </div>
+      <div class="form-group">
+        <label>2 Requirements Bullets (one per line):</label>
+        <textarea id="addReqBullets" placeholder="Bullet 1&#10;Bullet 2"></textarea>
+      </div>
+      <button class="btn btn-primary" onclick="processManualStage()">Stage Role for Review</button>
+    </div>
+  </section>
+</main>
+
+<div class="modal-overlay" id="editModal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2 id="editModalHeading">Edit Placement Role</h2>
+      <button class="modal-close" onclick="closeEditModal()">✕</button>
+    </div>
+    <div class="form-group">
+      <label>Company:</label>
+      <input type="text" id="editCompany"/>
+    </div>
+    <div class="form-group">
+      <label>Title:</label>
+      <input type="text" id="editTitle"/>
+    </div>
+    <div class="form-group">
+      <label>Application URL:</label>
+      <input type="text" id="editUrl"/>
+    </div>
+    <div class="form-group">
+      <label>Location:</label>
+      <input type="text" id="editLocation"/>
+    </div>
+    <div class="form-group">
+      <label>Closing Date:</label>
+      <input type="text" id="editClosing"/>
+    </div>
+    <div class="form-group">
+      <label>Disciplines (comma separated):</label>
+      <input type="text" id="editCategories"/>
+      <small style="color:#64748b; font-size:11px; display:block; margin-top:4px;">Taxonomy: Organic Chemistry, Medicinal Chemistry, Analytical Chemistry, Computational Chemistry, Process Chemistry, Formulation Chemistry, Chemical Biology, Biochemistry & DMPK, Fine & Speciality Chemicals, Biology, Biologics & Bioprocessing, Data Science & AI, Clinical & Regulatory</small>
+    </div>
+    <div class="form-group">
+      <label>2 Role Bullets (one per line):</label>
+      <textarea id="editRoleBullets"></textarea>
+    </div>
+    <div class="form-group">
+      <label>2 Requirements Bullets (one per line):</label>
+      <textarea id="editReqBullets"></textarea>
+    </div>
+    <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:16px;">
+      <button class="btn btn-outline" onclick="closeEditModal()">Cancel</button>
+      <button class="btn btn-success" onclick="saveRoleEdit()">Save Changes</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let LIVE_ROLES = [];
+let STAGING_ROLES = [];
+let EDITING_TARGET = null;
+
+const DEFAULT_VERIFIED_ROLES = [
+  {
+    "id": "pharmaron-undergraduate-industrial-placement-analytical-chemistry-hoddesdon-2027",
+    "company": "Pharmaron",
+    "title": "Undergraduate Industrial Placement Student, Analytical Chemistry",
+    "categories": [
+      "Analytical Chemistry",
+      "Process Chemistry"
+    ],
+    "location": "Hoddesdon, East of England",
+    "city": "Hoddesdon",
+    "region": "East of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-16",
+    "url": "https://careerssearch.pharmaron.com/jobs/job/Undergraduate-Industrial-Placement-Student-Analytical-Chemistry/738",
+    "role_bullets": [
+      "Support pharmaceutical development using state-of-the-art analytical instrumentation including UHPLC, LC-MS, GC-MS, and NMR.",
+      "Assist in chromatographic method development, reaction monitoring assays, and structural characterisation of active pharmaceutical candidates."
+    ],
+    "requirements_bullets": [
+      "Undergraduate chemistry or analytical science student eligible for a 12-month placement in 2027/28.",
+      "Strong laboratory numeracy, methodical attention to record keeping, and eagerness to master analytical instruments."
+    ],
+    "salary": "Competitive salary + gym & benefits",
+    "placement_year": "2027/28",
+    "duration": "12 months",
+    "status": "active"
+  },
+  {
+    "id": "pharmaron-undergraduate-industrial-placement-synthetic-chemistry-hoddesdon-2027",
+    "company": "Pharmaron",
+    "title": "Undergraduate Industrial Placement Student, Synthetic Chemistry",
+    "categories": [
+      "Organic Chemistry",
+      "Medicinal Chemistry"
+    ],
+    "location": "Hoddesdon, East of England",
+    "city": "Hoddesdon",
+    "region": "East of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-16",
+    "url": "https://careerssearch.pharmaron.com/jobs/job/Undergraduate-Industrial-Placement-Student-Synthetic-Chemistry/739",
+    "role_bullets": [
+      "Perform multi-step organic synthesis, route exploration, and scale-up of novel bioactive intermediates supporting client drug discovery programs.",
+      "Utilise modern laboratory equipment including automated flash chromatography, HPLC, NMR, and microwave synthesizers under senior mentorship."
+    ],
+    "requirements_bullets": [
+      "Enrolled on an undergraduate Chemistry BSc/MChem course with an accredited 12-month sandwich placement year for 2027/28.",
+      "Demonstrated practical organic chemistry bench skills, synthetic reaction mechanism comprehension, and high laboratory safety awareness."
+    ],
+    "salary": "Competitive salary + gym & benefits",
+    "placement_year": "2027/28",
+    "duration": "12 months",
+    "status": "active"
+  },
+  {
+    "id": "pharmaron-undergraduate-industrial-placement-automation-chemistry-hoddesdon-2027",
+    "company": "Pharmaron",
+    "title": "Undergraduate Industrial Placement Student, Automation in Chemistry",
+    "categories": [
+      "Organic Chemistry",
+      "Process Chemistry",
+      "Computational Chemistry"
+    ],
+    "location": "Hoddesdon, East of England",
+    "city": "Hoddesdon",
+    "region": "East of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-16",
+    "url": "https://careerssearch.pharmaron.com/jobs/job/Undergraduate-Industrial-Placement-Student-Automation-in-Chemistry/740",
+    "role_bullets": [
+      "Gain hands-on experience in modern synthetic chemistry laboratories using high-throughput experimentation (HTE) robotic platforms, flow chemistry, and automated reaction screening.",
+      "Work alongside synthetic chemists and data scientists to deliver new automated workflows and methodology-based projects for organic synthesis."
+    ],
+    "requirements_bullets": [
+      "Undergraduate pursuing a degree with significant Organic Chemistry or Chemical Engineering component, predicted 1st or 2:1, seeking a 12-month sandwich placement.",
+      "Knowledge of Python fundamentals (or GitHub track record), strong laboratory problem-solving skills, and attention to detail."
+    ],
+    "salary": "Competitive salary + gym & benefits",
+    "placement_year": "2027/28",
+    "duration": "12 months",
+    "status": "active"
+  },
+  {
+    "company": "Syngenta",
+    "title": "Synthetic Organic Chemistry or Process Chemistry Industrial Placement",
+    "categories": [
+      "Organic Chemistry",
+      "Process Chemistry",
+      "Fine & Speciality Chemicals"
+    ],
+    "location": "Bracknell, Berkshire, UK",
+    "city": "Bracknell",
+    "region": "South East",
+    "date_posted": "2026-09-03",
+    "closing_date": "2026-10-07",
+    "url": "https://app.smartsheet.com/b/form/019899fe08cb78fd8753e019b7da4552",
+    "role_bullets": [
+      "Work as part of a team to synthesise, purify and characterise biologically relevant compounds in Synthetic Chemistry, or carry out laboratory organic chemistry experiments to understand and optimise manufacturing processes in the Process Studies Group.",
+      "Collaborate with support platforms such as automation, purification and analytical teams, gaining exposure to in-situ reaction analysis, data science, computer modelling and global process development partners."
+    ],
+    "requirements_bullets": [
+      "Applicants should currently be completing an undergraduate Chemistry degree (sandwich placement, running July 2027 - June 2028).",
+      "A passion for applying practical chemistry to life sciences/agrochemical R&D, with strong laboratory skills and the ability to communicate scientific work within a team."
+    ],
+    "salary": "\u00a323,793 per annum",
+    "status": "active",
+    "id": "syngenta-synthetic-organic-chemistry-or-process-chemistry-industrial-placement-b"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student (UIPS): Synthetic - Organic Chemistry",
+    "categories": [
+      "Organic Chemistry",
+      "Medicinal Chemistry"
+    ],
+    "location": "Macclesfield, Cheshire, UK",
+    "city": "Macclesfield",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Macclesfield/XMLNAME-12-Month-University-Industrial-Placement-Student--UIPS---Synthetic---Organic-Chemistry_R-258012",
+    "role_bullets": [
+      "Collaborate with chemistry teams to develop synthetic routes for drug candidates, covering organic synthesis, purification and reaction monitoring.",
+      "Gain exposure to automation, bio-catalysis, crystallisation and peptide chemistry, presenting findings to build communication skills."
+    ],
+    "requirements_bullets": [
+      "Currently undertaking an undergraduate Chemistry degree with availability for a 12-month placement starting September 2027.",
+      "Cover letter should highlight lab experience, scholarships, publications, or extracurricular leadership and teamwork."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-synthetic-orga"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student (UIPS): Analytical Chemistry",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Macclesfield, Cheshire, UK",
+    "city": "Macclesfield",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Macclesfield/XMLNAME-12-Month-University-Industrial-Placement-Student--UIPS---Analytical-Chemistry_R-258082",
+    "role_bullets": [
+      "Deliver analytical support for pharmaceutical drug development within a collaborative team.",
+      "Operate chromatographic, spectroscopic and hyphenated instrumentation while ensuring compliance with GMP/GLP standards."
+    ],
+    "requirements_bullets": [
+      "Currently pursuing an undergraduate degree in Chemistry or a related Natural Sciences subject, available for a placement from September 2027.",
+      "Cover letter highlighting lab experience, scholarships, publications, or leadership activities demonstrating teamwork."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-analytical-che"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student (UIPS): Computational Chemistry",
+    "categories": [
+      "Computational Chemistry",
+      "Medicinal Chemistry"
+    ],
+    "location": "Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Cambridge/XMLNAME-12-Month-University-Industrial-Placement-Student--Computational-Chemistry_R-257921-1",
+    "role_bullets": [
+      "Carry out structure- and ligand-based drug design supporting oncology drug discovery.",
+      "Employ machine learning and generative AI for de novo molecule design, molecular dynamics simulation and cheminformatics workflows."
+    ],
+    "requirements_bullets": [
+      "Currently undertaking an undergraduate Chemistry degree, available for a year in industry starting September 2027.",
+      "Strong planning skills and collaborative teamwork capability, supported by a cover letter highlighting relevant experience."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-computational-"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student (UIPS): Oncology DMPK",
+    "categories": [
+      "Biochemistry & DMPK"
+    ],
+    "location": "Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Cambridge/XMLNAME-12-Month-University-Industrial-Placement-Student--Oncology-DMPK_R-258422-1",
+    "role_bullets": [
+      "Conduct bioanalysis and in vitro ADME (absorption, distribution, metabolism, elimination) studies on drug molecules.",
+      "Train in mass spectrometry for bioanalytical quantification, investigating how molecular properties affect clinical behaviour."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in a chemical or biological discipline, available from September 2027; prior DMPK knowledge not required.",
+      "Strong planning skills, collaboration ability and communication confidence, with a passion for experimental laboratory science."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-oncology-dmpk-"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student: QC Automation Technician",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Macclesfield, Cheshire, UK",
+    "city": "Macclesfield",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Macclesfield/XMLNAME-12-Month-University-Industrial-Placement-Student--QC-Automation-Technician_R-258414-1",
+    "role_bullets": [
+      "Design proof-of-concept studies to improve productivity, sustainability and efficiency in the QC laboratory.",
+      "Use project management tools and problem-solving techniques to drive improvements in analytical methodology and lab automation."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in Science, IT, Data Science or Engineering, available for a 12-month placement from September 2027.",
+      "Proactive team player with strong IT literacy and enthusiasm for emerging lab technology."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-qc-automation-techn"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student (UIPS): Process Engineering",
+    "categories": [
+      "Process Chemistry",
+      "Formulation Chemistry"
+    ],
+    "location": "Macclesfield, Cheshire, UK",
+    "city": "Macclesfield",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Macclesfield/XMLNAME-12-Month-University-Industrial-Placement-Student--Process-Engineering_R-258889",
+    "role_bullets": [
+      "Work within Global Product Development's Process Engineering group on drug formulation design and manufacturing process optimisation.",
+      "Simulate unit operations such as blending and tablet compression, contributing to continuous manufacturing capability projects."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in Chemical or Process Engineering, in their penultimate year, available from September 2027.",
+      "Coding proficiency in Python, MATLAB or Aspen, with teamwork demonstrated through scholarships, publications, or leadership."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-process-engine"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student (UIPS): Flu Biopharmaceutical Development",
+    "categories": [
+      "Biologics & Bioprocessing",
+      "Biology"
+    ],
+    "location": "Liverpool, UK",
+    "city": "Liverpool",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Liverpool/XMLNAME-12-Month-University-Industrial-Placement-Student--UIPS---Flu-Biopharmaceutical-Development_R-257928-1",
+    "role_bullets": [
+      "Contribute to developing candidate vaccine virus strains for seasonal live attenuated influenza vaccine (LAIV) in a laboratory-based role.",
+      "Take ownership of projects and present findings at departmental and site-wide meetings."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in a biological discipline, available for a year from September 2027.",
+      "Strong planning and organisational skills, with Excel proficiency and data interpretation experience desirable."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-flu-biopharmac"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student (UIPS): Discovery Sciences",
+    "categories": [
+      "Biology",
+      "Chemical Biology"
+    ],
+    "location": "Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Cambridge/XMLNAME-12-Month-University-Industrial-Placement-Student--UIPS---Discovery-Sciences_R-258222-1",
+    "role_bullets": [
+      "Conduct laboratory-based drug discovery work including assay design, CRISPR screening and automation workflows.",
+      "Gain experience with PCR and flow cytometry, analysing data with specialised software across biology, chemistry and data science teams."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in a biological subject, available from September 2027.",
+      "Strong organisational skills and teamwork capability, with data interpretation experience desirable."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-discovery-scie"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student (UIPS): Biopharmaceutical Development",
+    "categories": [
+      "Biologics & Bioprocessing",
+      "Analytical Chemistry"
+    ],
+    "location": "Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Cambridge/XMLNAME-12-Month-University-Industrial-Placement-Student--UIPS---Biopharmaceutical-Development_R-258227",
+    "role_bullets": [
+      "Develop innovative biologic medicines across analytical sciences, cell culture, fermentation and purification.",
+      "Work with automated workflows, AI tools and modelling to transform research molecules into medicines across therapy areas."
+    ],
+    "requirements_bullets": [
+      "Studying a biological subject degree, available for a year in industry from September 2027.",
+      "Strong planning skills and meticulous data management, with experience in data interpretation, AI models or robotics valued."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-biopharmaceuti"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student (UIPS): Digital Health Strategy",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Cambridge/XMLNAME-12-Month-University-Industrial-Placement-Student--UIPS----Digital-Health-Strategy_R-259401-1",
+    "role_bullets": [
+      "Support priority digital health initiatives, partnering with Strategy Directors to build Digital Health Strategies.",
+      "Conduct vendor landscape research for clinical solutions and track emerging AI tools relevant to clinical development."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in life sciences, pharmacy, AI, data science or a related field.",
+      "Strong analytical and communication ability, with genuine interest in applying data/digital solutions to healthcare."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-digital-health"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student (UIPS): Biosciences",
+    "categories": [
+      "Biology"
+    ],
+    "location": "Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Cambridge/XMLNAME-12-Month-University-Industrial-Placement-Student--Biosciences_R-258891-1",
+    "role_bullets": [
+      "Undertake a laboratory-based placement in oncology drug discovery, designing and running experiments and analysing data.",
+      "Gain potential exposure to cell-based assays and molecular biology techniques supporting cancer biology research."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in a biological discipline with interest in cancer biology and drug discovery.",
+      "Strong planning, attention to detail, and ability to follow scientific protocols safely."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-biosciences-ca"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student (UIPS): Biometrics - AI Science Specialist",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "Macclesfield, Cheshire, UK",
+    "city": "Macclesfield",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Macclesfield/XMLNAME-12-Month-University-Industrial-Placement-Student--Biometrics---AI-Science-Specialist_R-259210-1",
+    "role_bullets": [
+      "Develop AI-enabled tools to enhance scientific literature searching within oncology drug development.",
+      "Apply coding, machine learning and natural language processing to real business challenges across the drug development process."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in computer science, data science, engineering, maths, statistics or AI, with hands-on Python/R/Julia experience.",
+      "Foundational AI/machine learning knowledge and genuine curiosity about applying data science to scientific challenges."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-biometrics-ai-"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student: Biologics Engineering",
+    "categories": [
+      "Biologics & Bioprocessing"
+    ],
+    "location": "Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Cambridge/XMLNAME-12-Month-University-Industrial-Placement-Student--Biologics-Engineering_R-258886-1",
+    "role_bullets": [
+      "Gain hands-on experience with protein engineering and molecular biology to develop biologic medicines such as monoclonal antibodies.",
+      "Work across therapeutic areas including respiratory, oncology and immunology in a laboratory-based placement."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in a biological discipline, available for a year-long placement from September 2027.",
+      "Strong organisational skills and collaborative teamwork ability."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-biologics-engineeri"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student (UIPS): Clinical Study Administrator",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Luton, UK",
+    "city": "Luton",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Emerging-Talent/job/UK---Luton/XMLNAME-12-Month-University-Industrial-Placement-Student--Clinical-Study-Administrator_R-258330-1",
+    "role_bullets": [
+      "Assist with coordination and administration of clinical trials across multiple therapeutic areas.",
+      "Organise meetings, liaise with hospital trusts, prepare regulatory documentation and maintain electronic trial records under ICH/GCP guidelines."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in Life Sciences, available for a year-long placement from September 2027.",
+      "Proficiency in Microsoft Office, strong organisational skills and ability to multitask with attention to detail."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-clinical-study"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student (UIPS): Statistics",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "Macclesfield, Cheshire, UK",
+    "city": "Macclesfield",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Macclesfield/XMLNAME-12-Month-University-Industrial-Placement-Student--Statistics_R-258893-1",
+    "role_bullets": [
+      "Support drug development through statistical work, developing R/SAS programming skills.",
+      "Contribute to data handling, analysis and clinical trial design on real pharmaceutical projects."
+    ],
+    "requirements_bullets": [
+      "Studying a mathematics or statistics-based degree, available for a year in industry from September 2027.",
+      "Confident communicator able to work with a wide range of stakeholders."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-statistics-mac"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12-Month University Industrial Placement Student: Digital & Data Improvement Specialist",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "Macclesfield, Cheshire, UK",
+    "city": "Macclesfield",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Macclesfield/XMLNAME-12-Month-University-Industrial-Placement-Student--Digital---Data-Improvement-Specialist_R-259280-1",
+    "role_bullets": [
+      "Support operational improvement projects using data and digital technology, analysing data and writing code in Python/R/SQL.",
+      "Develop digital tools and coordinate project activities across operational, technical and business teams."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in Computer Science, Data Science, Mathematics or Engineering.",
+      "Curiosity and initiative, with some experience in data analysis, coding or process improvement."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-digital-data-improv"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student (UIPS): Clinical Pharmacology & Safety Sciences",
+    "categories": [
+      "Clinical & Regulatory",
+      "Biochemistry & DMPK"
+    ],
+    "location": "Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/UK---Cambridge/XMLNAME-12-Month-University-Industrial-Placement-Student--Clinical-Pharmacology---Safety-Sciences_R-258894-1",
+    "role_bullets": [
+      "Gain practical experience in drug safety evaluation across development stages, depending on team placement.",
+      "Develop bioanalytical assays, perform biomarker analyses, culture cells, and apply bioinformatics and AI tools to generate data guiding development decisions."
+    ],
+    "requirements_bullets": [
+      "Undergraduate or integrated master's student in a biological discipline, available for a year-long placement from September 2027.",
+      "Strong organisational skills and innovative thinking, with Excel and data interpretation experience desirable."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-clinical-pharm"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "12 Month University Industrial Placement Student (UIPS): Biometrics \u2013 Clinical Information Scientist",
+    "categories": [],
+    "location": "Macclesfield, Cheshire, UK",
+    "city": "Macclesfield",
+    "region": "North West",
+    "date_posted": "2026-09-04",
+    "closing_date": "2026-10-02",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Emerging-Talent/job/XMLNAME-12-Month-University-Industrial-Placement-Student--Biometrics---Clinical-Information-Scientist_R-259213-1",
+    "role_bullets": [
+      "Develop systematic literature-searching skills across biomedical databases such as PubMed and Embase to identify, organise and retrieve scientific and medical information supporting oncology drug development.",
+      "Support knowledge-management and evidence-communication processes within Oncology Biometrics, presenting synthesised findings to technical and non-technical project teams."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduate or integrated master's students studying biological science, biomedical science, life sciences, pharmacy or information science, available for a 12-month placement starting September 2027.",
+      "Strong organisational skills and attention to detail, good collaboration and communication ability, and genuine interest in oncology and evidence-based decision-making; familiarity with PubMed/Embase or NLP tools is a plus."
+    ],
+    "salary": "\u00a328,000 base salary plus bonus and flexible benefits",
+    "status": "active",
+    "id": "astrazeneca-12-month-university-industrial-placement-student-uips-biometrics-cli"
+  },
+  {
+    "company": "Amgen",
+    "title": "Clinical Trial Operations, Safety and Quality Industrial Placements",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Cambridge / Uxbridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-11",
+    "closing_date": "2026-10-08",
+    "url": "https://app.beapplied.com/apply/an8ugllbfr?utm_source=hays",
+    "role_bullets": [
+      "Choose from four clinical R&D streams: Operational Design (clinical trial planning using AI/ML and analytics tools), Safety & Medical Quality (digital quality systems, deviation analysis, risk assessments), Local Safety Officer & Pharmacovigilance (adverse event reporting, liaising with healthcare professionals and authorities), or Clinical Study Operations Associate (rotating through Study Start Up, Clinical Trial Monitoring and Regulatory teams).",
+      "Work within Amgen's clinical trial operations function on real trial documentation, risk management and compliance activities supporting drug development programmes."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates in Life Sciences, Bioinformatics, Computer Science or a related discipline (degree required varies by stream), undertaking a 12-month industrial placement starting 26 June 2027.",
+      "Strong academic record with excellent first-year grades, strong communication and organisational skills, and a genuine interest in the healthcare/pharmaceutical industry; recruited via Hays (skills@hays.com)."
+    ],
+    "salary": "Not disclosed",
+    "status": "active",
+    "id": "amgen-clinical-trial-operations-safety-and-quality-industrial-placements-cambrid"
+  },
+  {
+    "company": "Infineum",
+    "title": "Industrial Placement Chemical Engineering Student",
+    "categories": [
+      "Process Chemistry",
+      "Fine & Speciality Chemicals"
+    ],
+    "location": "Milton Hill, Oxfordshire, UK",
+    "city": "Milton Hill",
+    "region": "South East",
+    "date_posted": "2026-09-03",
+    "closing_date": "2026-09-25",
+    "url": "https://www.careers.infineum.com/job/Industrial-Placement-Chemical-Engineering-Student/1333-en_GB",
+    "role_bullets": [
+      "Join the Manufacturing Technology or Technology Applications and Services team, working on process development, scale-up, and plant troubleshooting for fuel and lubricant additive manufacturing.",
+      "Support process improvement initiatives targeting cost reduction, waste elimination, capacity increases and quality enhancement, gaining exposure to reactive chemistry and translating lab processes to commercial-scale production."
+    ],
+    "requirements_bullets": [
+      "Open to Chemical Engineering undergraduates undertaking a 12-month sandwich placement, starting July 2027, based at Infineum's global headquarters.",
+      "Strong problem-solving and safety-conscious mindset, with the ability to work cross-functionally across global manufacturing and technical teams; interview week is 5 October 2026."
+    ],
+    "salary": "\u00a324,785 per annum",
+    "status": "active",
+    "id": "infineum-industrial-placement-chemical-engineering-student-milton-hill-oxfordshi"
+  },
+  {
+    "company": "Pharmaron",
+    "title": "Undergraduate Industrial Placement Student - Drug Metabolism and Pharmacokinetics (DMPK)",
+    "categories": [
+      "Biochemistry & DMPK",
+      "Analytical Chemistry"
+    ],
+    "location": "Hoddesdon, East of England, UK",
+    "city": "Hoddesdon",
+    "region": "East of England",
+    "date_posted": "2026-09-08",
+    "closing_date": "2026-10-30",
+    "url": "https://careerssearch.pharmaron.com/jobs/job/Undergraduate-Industrial-Placement-Student-Drug-metabolism-and-pharmacokinetics-DMPK/744",
+    "role_bullets": [
+      "Work closely with a supervisor to plan and carry out experiments supporting in vitro and/or in vivo DMPK studies, including developing and running bioanalytical methods.",
+      "Use LC-MS (liquid chromatography-mass spectrometry) systems and automated in vitro assay platforms, extracting and processing biological samples and interpreting resulting data to inform drug compound design."
+    ],
+    "requirements_bullets": [
+      "Must be studying towards an undergraduate degree in Chemistry, Biology or a Pharmacology-related discipline, predicted a 1st or 2:1, undertaking a 12-month sandwich placement year.",
+      "Strong teamwork, verbal and written communication, problem-solving, attention to detail, and ability to work independently and conscientiously in a lab setting."
+    ],
+    "salary": "Competitive salary + gym & benefits",
+    "status": "active",
+    "id": "pharmaron-undergraduate-industrial-placement-student-drug-metabolism-and-pharmac"
+  },
+  {
+    "company": "Reckitt",
+    "title": "R&D Year in Industry Programme",
+    "categories": [
+      "Formulation Chemistry",
+      "Fine & Speciality Chemicals"
+    ],
+    "location": "Kingston upon Hull, East Yorkshire, UK",
+    "city": "Kingston upon Hull",
+    "region": "North of England",
+    "date_posted": "2026-09-15",
+    "closing_date": "2026-09-29",
+    "url": "https://careers.reckitt.com/job/Kingston-upon-Hull-R&D-Year-in-Industry-Programme-East-HU1-1AA/1437150233/",
+    "role_bullets": [
+      "Provide technical support across Reckitt's R&D function at the Hull Science & Innovation Centre, working on live product development projects for consumer health brands such as Nurofen, Strepsils and Gaviscon.",
+      "Support regulatory and consumer-safety workstreams, helping prepare regulatory dossiers for product classifications and contributing to safer, more sustainable product design choices."
+    ],
+    "requirements_bullets": [
+      "Currently studying towards an undergraduate degree in Chemistry, Biology, Biomedical Science, Pharmaceutical Science, Environmental Science or another Life Science subject, available for a 12-month sandwich placement starting June 2027.",
+      "Strong organisational skills to manage multiple concurrent projects, high attention to detail, and a proactive, inquisitive mindset; assessment centres run 9-13 November 2026 in Hull."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "reckitt-r-d-year-in-industry-programme-kingston-upon-hull-east-yorkshire-uk"
+  },
+  {
+    "company": "Amgen",
+    "title": "Statistician & Data Analysts in Clinical Trials Placements",
+    "categories": [
+      "Data Science & AI",
+      "Clinical & Regulatory"
+    ],
+    "location": "Cambridge / Uxbridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-08",
+    "url": "https://www.brightnetwork.co.uk/graduate-jobs/amgen/statistician-data-analysts-in-clinical-trials-placements-cambridge-uxbridge-uk",
+    "role_bullets": [
+      "Choose from Biostatistics, Data Science, or Data Analyst tracks, applying SAS, R and Python programming to manipulate and analyse real clinical trial data and support statistical modelling and trial design, including Monte Carlo simulation.",
+      "Work with real-world data platforms such as Databricks to build custom analysis tools and deliver end-to-end data projects supporting Amgen's clinical development programmes."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Mathematics, Statistics, Programming, Computer Science or a related discipline, undertaking a 12-month industrial placement starting 26 June 2027.",
+      "Strong analytical and communication skills, genuine interest in the pharmaceutical/healthcare industry, and excellent first-year academic results."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "amgen-statistician-data-analysts-in-clinical-trials-placements-cambridge-uxbridg"
+  },
+  {
+    "company": "Babcock International",
+    "title": "Science and Analytical Chemistry Undergraduate Placement Year",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Devonport, Plymouth, UK",
+    "city": "Plymouth",
+    "region": "South East",
+    "date_posted": "2026-09-11",
+    "closing_date": "2026-10-20",
+    "url": "https://jobs.babcockinternational.com/Babcock/job/Devonport,-Plymouth-Science-and-Analytical-Chemistry-Undergraduate-Placement-Year-PL2-2BG/1418655133/",
+    "role_bullets": [
+      "Work within UKAS-accredited laboratories at Devonport Royal Dockyard performing water chemistry, oils chemistry and radionuclide analysis supporting the safe operation and maintenance of Royal Navy vessels.",
+      "Gain exposure to confined-space environmental evaluations and broader dockyard operations alongside core analytical laboratory work, applying standard wet-chemistry and instrumental analysis techniques."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Chemistry, Chemical Sciences, Environmental Science or a related Science degree, undertaking a placement year starting September 2027.",
+      "Must be able to obtain UK security clearances (BPSS, SC and NNPPI) relating to naval nuclear propulsion information, and be willing to be based at or relocate to Devonport, Plymouth."
+    ],
+    "salary": "\u00a326,800 pro rata",
+    "status": "active",
+    "id": "babcock-international-science-and-analytical-chemistry-undergraduate-placement-y"
+  },
+  {
+    "company": "Mondelez International",
+    "title": "R&D Product Internship - Taste The Future Program UK",
+    "categories": [],
+    "location": "Birmingham (Bournville), UK",
+    "city": "Birmingham",
+    "region": "Midlands",
+    "date_posted": "2026-09-14",
+    "closing_date": "2026-10-12",
+    "url": "https://wd3.myworkdaysite.com/en-US/recruiting/mdlz/External/details/R-D-Product-Internship---Taste-The-Future-Program-UK_R-177554-1",
+    "role_bullets": [
+      "Support chocolate and snacking product development within Mondelez's R&D team, leading kitchen and pilot-plant trials from concept and design through to planning and execution.",
+      "Apply scientific methods to optimise ingredients and identify sustainability opportunities, conduct shelf-life testing, and produce specifications and technical reports communicating findings to stakeholders."
+    ],
+    "requirements_bullets": [
+      "Currently pursuing a Bachelor's degree in Food Science, Chemistry, Biology, Biochemistry, Engineering, Materials Science, Physics or a related scientific discipline, predicted 2:1 or above, for a 12-month sandwich placement starting 2027.",
+      "Hands-on, hypothesis-driven approach to problem-solving, strong cross-functional communication skills, and genuine interest in food/consumer product innovation."
+    ],
+    "salary": "\u00a323,793 per annum (approx., based on parallel Taste The Future UK reqs)",
+    "status": "active",
+    "id": "mondelez-international-r-d-product-internship-taste-the-future-program-uk-birmin"
+  },
+  {
+    "company": "Unilever",
+    "title": "Unilever Industrial Placement Programme - Supply Chain - Technical UK",
+    "categories": [
+      "Process Chemistry"
+    ],
+    "location": "Port Sunlight / Leeds, UK",
+    "city": "Port Sunlight",
+    "region": "North West",
+    "date_posted": "2026-09-14",
+    "closing_date": "2026-09-29",
+    "url": "https://careers.unilever.com/en/job/-/-/34155/100608746464",
+    "role_bullets": [
+      "Work within a Unilever manufacturing factory (e.g. Port Sunlight or Leeds) on process engineering projects aimed at eliminating defects, losses and waste and improving production line stability.",
+      "Support equipment upgrades and process changes, collecting and analysing operational data to drive efficiency and sustainability improvements, working cross-functionally with factory teams."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates who will have completed the penultimate year of a STEM degree, undertaking a 12-month industrial placement starting June 2027, returning to study afterwards.",
+      "Strong data analysis and problem-solving skills, comfortable in an on-site manufacturing environment; recruitment involves online assessments, reasoning tests, a video interview and an in-person discovery centre."
+    ],
+    "salary": "\u00a327,898 per annum plus end-of-placement bonus",
+    "status": "active",
+    "id": "unilever-unilever-industrial-placement-programme-supply-chain-technical-uk-port-"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Undergraduate Energetic Materials Scientist",
+    "categories": [
+      "Process Chemistry"
+    ],
+    "location": "Glascoed, Monmouthshire, Wales, UK",
+    "city": "Glascoed",
+    "region": "Wales",
+    "date_posted": "2026-09-11",
+    "closing_date": "2026-09-30",
+    "url": "https://jobsearch.baesystems.com/job/undergraduate-energetic-materials-scientist-v06352-11476?src=JB-13240",
+    "role_bullets": [
+      "Work alongside subject matter experts on R&D activities for energetic materials (propellants and explosives) manufactured at the Glascoed site, including experimentation, testing, data analysis and technical reporting.",
+      "Gain exposure to live factory processes and support bid preparation, safety compliance and continuous improvement work within a highly regulated, security-controlled manufacturing environment."
+    ],
+    "requirements_bullets": [
+      "Undergraduate studying towards a recognised science degree (Chemistry, Materials Science, Chemical Engineering or related), undertaking a sandwich placement year; onsite attendance required 4 days per week with hybrid flexibility.",
+      "Must be able to obtain UK security clearance (nationality/residency restrictions apply under export-control regulations); strong attention to detail and safety-conscious mindset essential."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "bae-systems-undergraduate-energetic-materials-scientist-glascoed-monmouthshire-w"
+  },
+  {
+    "company": "GSK",
+    "title": "Analytical Chemistry Industrial Placement, 2027",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-06",
+    "url": "https://biotechnologyjobs.co.uk/jobs/analytical-and-synthetic-chemistry-multiple-roles-industrial-placement-2027-gsk-stevenage",
+    "role_bullets": [
+      "Gains hands-on exposure to a full analytical toolkit \u2014 HPLC, GC, dissolution testing, mass spectrometry, NMR, vibrational spectroscopy, Karl Fischer titration and IC-MS \u2014 generating data that informs live drug-development project decisions.",
+      "Supports method development, validation and continuous improvement within a GMP environment, including batch analysis, stability testing, root-cause investigations and technical reporting."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates who have completed at least two years of a Chemistry or Analytical Chemistry degree at a UK/ROI university and remain enrolled throughout the 2027/28 placement year.",
+      "Looks for strong laboratory fundamentals plus the ability to work independently on an assigned project while collaborating across cross-functional scientific teams."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-analytical-chemistry-industrial-placement-2027-stevenage-east-of-england-uk"
+  },
+  {
+    "company": "GSK",
+    "title": "Synthetic Chemistry Industrial Placement, 2027",
+    "categories": [
+      "Organic Chemistry",
+      "Medicinal Chemistry"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-06",
+    "url": "https://biotechnologyjobs.co.uk/jobs/analytical-and-synthetic-chemistry-multiple-roles-industrial-placement-2027-gsk-stevenage",
+    "role_bullets": [
+      "Designs and runs synthetic chemistry experiments to make molecules of interest, then applies advanced isolation and characterisation techniques to confirm structure and purity.",
+      "Generates and interprets experimental data that directly supports go/no-go decisions on live drug-discovery projects, working alongside medicinal and process chemists."
+    ],
+    "requirements_bullets": [
+      "Requires an MChem or MSci in Chemistry, with at least two years of undergraduate study completed and continued enrolment at a UK/ROI university throughout the placement.",
+      "Seeks strong practical laboratory skills in organic/synthetic chemistry alongside good experimental planning, prioritisation and communication within multidisciplinary teams."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-synthetic-chemistry-industrial-placement-2027-stevenage-east-of-england-uk"
+  },
+  {
+    "company": "Johnson & Johnson (Janssen)",
+    "title": "Regulatory Affairs Placement Student, 2027",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Leeds, North of England, UK",
+    "city": "Leeds",
+    "region": "North of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-11-15",
+    "url": "https://www.brightnetwork.co.uk/graduate-jobs/johnson-johnson/regulatory-affairs-placement-leeds-2027-ame2",
+    "role_bullets": [
+      "Supports worldwide product registration and regulatory compliance activities, maintaining regulatory databases and preparing documentation across multiple therapeutic and business areas.",
+      "Collaborates with regulatory colleagues across different countries and functions, gaining exposure to how varying regulatory environments shape drug development and approval."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates with at least two years of degree-level study completed (first-year results of 2:1 or above), ideally from a scientific, life sciences, engineering, healthcare or pharmacy background.",
+      "No prior regulatory affairs experience required, but strong organisational skills, attention to detail and confident written/verbal communication are essential."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "johnson-johnson-janssen-regulatory-affairs-placement-student-2027-leeds-north-of"
+  },
+  {
+    "company": "Mitsubishi Chemical UK",
+    "title": "Industrial Placement - Chemical Engineer",
+    "categories": [
+      "Fine & Speciality Chemicals",
+      "Process Chemistry"
+    ],
+    "location": "Teesside, North of England, UK",
+    "city": "Teesside",
+    "region": "North of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-12",
+    "url": "https://www.gradcracker.com/hub/352/mitsubishi-chemical/work-placement-internship/82597/industrial-placement-chemical-engineer",
+    "role_bullets": [
+      "Works within the Methacrylates Strategic Projects Group on pilot-plant and lab-scale projects, supporting process design and scale-up at a large speciality chemicals manufacturing site.",
+      "Collaborates day-to-day with process engineers and R&D scientists on live plant-improvement projects, becoming a full working team member from day one."
+    ],
+    "requirements_bullets": [
+      "Open to chemical or process engineering undergraduates who have completed at least two years of study (Master's-level course strongly preferred) and are on track for a 2:1 or above.",
+      "Looks for a strong team ethic, personal accountability and genuine motivation to build a career in the chemical industry."
+    ],
+    "salary": "\u00a327,500 per annum plus benefits",
+    "status": "active",
+    "id": "mitsubishi-chemical-uk-industrial-placement-chemical-engineer-teesside-north-of-"
+  },
+  {
+    "company": "Sellafield Ltd",
+    "title": "2027 Cumbria - Technical Industrial Placement (Chemistry)",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Sellafield, North West, UK",
+    "city": "Sellafield",
+    "region": "North West",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-23",
+    "url": "https://www.gradcracker.com/hub/67/sellafield-ltd/work-placement-internship/83078/2027-cumbria-technical-industrial-placement",
+    "role_bullets": [
+      "Joins Sellafield's Chemistry discipline stream within a 600-strong technical specialist team, applying academic chemistry knowledge to real nuclear decommissioning and waste-management projects.",
+      "Works alongside experienced nuclear-industry chemists on live technical challenges, building both laboratory/technical skills and an understanding of a highly regulated, safety-critical environment."
+    ],
+    "requirements_bullets": [
+      "Open to Chemistry undergraduates on track for a 2:1 or above who are willing to relocate to West Cumbria and can obtain security clearance.",
+      "Successful completion can lead to a conditional graduate-scheme offer, so problem-solving ability, curiosity and a strong safety mindset are valued."
+    ],
+    "salary": "\u00a327,043 per annum (plus \u00a31,200 relocation allowance if applicable)",
+    "status": "active",
+    "id": "sellafield-ltd-2027-cumbria-technical-industrial-placement-chemistry-sellafield-"
+  },
+  {
+    "company": "Airbus",
+    "title": "Laboratory Specialist Placement (12.5 months)",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Broughton, Wales, UK",
+    "city": "Broughton",
+    "region": "Wales",
+    "date_posted": "2026-09-08",
+    "closing_date": "2026-09-27",
+    "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Broughton/Laboratory-Specialist-Placement--125-months-_JR10429797",
+    "role_bullets": [
+      "Carries out chemical analysis and surface-treatment monitoring alongside mechanical testing (heat-treatment coupons, fastened-joint testing) and metallurgical failure investigation on aerospace materials.",
+      "Works hands-on with analytical instrumentation in a materials laboratory, supporting quality and process investigations for aircraft component manufacturing at the Broughton wing site."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Chemistry, Materials Engineering, Chemical Engineering or another related degree who remain enrolled as students throughout the full 12.5-month placement.",
+      "Laboratory experience and familiarity with analytical instruments are preferred; applicants must confirm their expected graduation date to prove ongoing undergraduate status."
+    ],
+    "salary": "\u00a324,246 per annum",
+    "status": "active",
+    "id": "airbus-laboratory-specialist-placement-12-5-months-broughton-wales-uk"
+  },
+  {
+    "company": "Domino Printing Sciences",
+    "title": "Industrial Student Placement",
+    "categories": [
+      "Formulation Chemistry"
+    ],
+    "location": "Bar Hill, Cambridge, East of England, UK",
+    "city": "Bar Hill",
+    "region": "East of England",
+    "date_posted": "2026-09-18",
+    "closing_date": "2026-10-16",
+    "url": "https://www.domino-printing.com/en-gb/careers/vacancy-details.aspx?vacancyNum=VN2116",
+    "role_bullets": [
+      "Works alongside experienced formulation scientists in Domino's R&D laboratory to design and test new inkjet ink formulations for industrial coding and marking systems, using established test methods to check performance against customer specifications.",
+      "Analyses experimental formulation data and prepares reports and presentations that feed directly into ongoing R&D projects, while keeping the lab organised and safety-compliant."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates currently studying towards a Chemistry or related science degree, in the penultimate or final year of a sandwich placement year.",
+      "Looks for solid theoretical chemistry knowledge, basic laboratory practice and safe chemical handling experience, plus good written/spoken English and problem-solving skills."
+    ],
+    "salary": "\u00a325,000",
+    "status": "active",
+    "id": "domino-printing-sciences-industrial-student-placement-bar-hill-cambridge-east-of"
+  },
+  {
+    "company": "RWE",
+    "title": "Chemistry & Environmental Engineering Placement Programme",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Pembroke, Wales, UK",
+    "city": "Pembroke",
+    "region": "Wales",
+    "date_posted": "2026-09-18",
+    "closing_date": "2026-10-30",
+    "url": "https://jobs.rwe.com/RWE/job/Pembroke-Chemistry-&-Environmental-Engineering-Placement-Programme-Pemb-SA71-5SS/1439348333/",
+    "role_bullets": [
+      "Monitors the water and steam cycle chemistry of Pembroke's combined-cycle gas turbine power station, investigating anomalies that could affect plant performance or environmental compliance.",
+      "Supports environmental permitting and monitoring activities to keep site operations compliant and sustainable, alongside a personal development project and on-the-job training with the operations team."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates pursuing a degree in Chemical and/or Environmental Engineering with an accredited industrial placement year built into their course.",
+      "Involves some shift-based work alongside the power station's operations team, so flexibility and willingness to engage with live plant operations is expected."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "rwe-chemistry-environmental-engineering-placement-programme-pembroke-wales-uk"
+  },
+  {
+    "company": "PepsiCo",
+    "title": "Research & Development Industrial Placement - Ingredient Science 2027",
+    "categories": [
+      "Fine & Speciality Chemicals"
+    ],
+    "location": "Leicester, Midlands, UK",
+    "city": "Leicester",
+    "region": "Midlands",
+    "date_posted": "2026-09-18",
+    "closing_date": "2026-10-20",
+    "url": "https://www.pepsicojobs.com/main/jobs/475858",
+    "role_bullets": [
+      "Joins PepsiCo's R&D Ingredient Science team in Leicester, supporting the evaluation and characterisation of raw materials and ingredients used across its food and snack product ranges.",
+      "Contributes to ingredient-related project work that feeds into product development and reformulation decisions, working alongside R&D scientists on live projects."
+    ],
+    "requirements_bullets": [
+      "Open to current undergraduates on a sandwich placement year, typically studying Chemistry, Food Science or a related science degree.",
+      "Exact eligibility criteria, application deadline and salary weren't extractable from the listing (JS-rendered page) \u2014 check the PepsiCo application portal directly before applying."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "pepsico-research-development-industrial-placement-ingredient-science-2027-leices"
+  },
+  {
+    "company": "Croda International",
+    "title": "Industrial Placement Student",
+    "categories": [
+      "Fine & Speciality Chemicals"
+    ],
+    "location": "Goole, East Yorkshire, North of England, UK",
+    "city": "Goole",
+    "region": "North of England",
+    "date_posted": "2026-09-18",
+    "closing_date": "2026-10-30",
+    "url": "https://croda.csod.com/ux/ats/careersite/5/home/requisition/6446?c=croda",
+    "role_bullets": [
+      "Designs and performs experiments screening Croda's ingredients across different skin care applications, generating data and incorporating products into personal-care formulations within the Skin Care Applications group at Cowick Hall.",
+      "Collects and reviews results both independently and with the team, writes technical reports for internal use, and supports new product launches alongside existing product ranges."
+    ],
+    "requirements_bullets": [
+      "Requires an A-Level in Chemistry and undergraduate study towards a 2:1 in Chemistry, Cosmetic Science, Biochemistry or a related degree, with project work set at a level suited to a university industrial placement course.",
+      "Looks for good laboratory skills, self-motivation, strong report-writing and verbal communication, and solid teamwork, attention to detail and problem-analysis skills; prior chemical-industry experience is desirable but not essential."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "croda-international-industrial-placement-student-goole-east-yorkshire-north-of-e"
+  },
+  {
+    "company": "GSK",
+    "title": "Analytical Chemistry Industrial Placement, 2027",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-06",
+    "url": "https://jobs.gsk.com/gb/en/job/446640/Analytical-and-Synthetic-Chemistry-Multiple-Roles-Industrial-Placement-2027#analytical-chemistry",
+    "role_bullets": [
+      "Gains hands-on exposure to a full analytical toolkit \u2014 HPLC, GC, dissolution testing, mass spectrometry, NMR, vibrational spectroscopy, Karl Fischer titration and IC-MS \u2014 generating data that informs live drug-development project decisions.",
+      "Supports method development, validation and continuous improvement within a GMP environment, including batch analysis, stability testing, root-cause investigations and technical reporting."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates who have completed at least two years of a Chemistry or Analytical Chemistry degree at a UK/ROI university and remain enrolled throughout the 2027/28 placement year.",
+      "Looks for strong laboratory fundamentals plus the ability to work independently on an assigned project while collaborating across cross-functional scientific teams."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-analytical-chemistry-industrial-placement-2027-stevenage-east-of-england-uk"
+  },
+  {
+    "company": "GSK",
+    "title": "Synthetic Chemistry Industrial Placement, 2027",
+    "categories": [
+      "Organic Chemistry",
+      "Medicinal Chemistry"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-01",
+    "closing_date": "2026-10-06",
+    "url": "https://jobs.gsk.com/gb/en/job/446640/Analytical-and-Synthetic-Chemistry-Multiple-Roles-Industrial-Placement-2027#synthetic-chemistry",
+    "role_bullets": [
+      "Designs and runs synthetic chemistry experiments to make molecules of interest, then applies advanced isolation and characterisation techniques to confirm structure and purity.",
+      "Generates and interprets experimental data that directly supports go/no-go decisions on live drug-discovery projects, working alongside medicinal and process chemists."
+    ],
+    "requirements_bullets": [
+      "Requires an MChem or MSci in Chemistry, with at least two years of undergraduate study completed and continued enrolment at a UK/ROI university throughout the placement.",
+      "Seeks strong practical laboratory skills in organic/synthetic chemistry alongside good experimental planning, prioritisation and communication within multidisciplinary teams."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-synthetic-chemistry-industrial-placement-2027-stevenage-east-of-england-uk"
+  },
+  {
+    "company": "GSK",
+    "title": "Structural and Biophysical Sciences Industrial Placement, 2027",
+    "categories": [
+      "Chemical Biology",
+      "Biology"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445770/Chemistry-Multiple-Roles-Industrial-Placement-2027#structural-biophysical-sciences",
+    "role_bullets": [
+      "Supports early-stage drug discovery within a 20-person biophysics/structural team, assisting with techniques such as Surface Plasmon Resonance, protein crystallisation and X-ray crystallography.",
+      "Gets hands-on exposure to mass spectrometry (mass photometry, native MS) and electron microscopy sample preparation, while delivering an independent project with results presented to the team."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates with at least two years of study completed in Chemistry, Biochemistry, Physics or Natural Sciences, still enrolled at a UK/ROI university throughout the placement.",
+      "Requires completion of GSK's Connectr eligibility activity before applying, plus a GSK Digital Assessment and virtual interview/assessment centre."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-structural-and-biophysical-sciences-industrial-placement-2027-stevenage-east"
+  },
+  {
+    "company": "GSK",
+    "title": "Process Chemistry Industrial Placement, 2027",
+    "categories": [
+      "Process Chemistry"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445770/Chemistry-Multiple-Roles-Industrial-Placement-2027#process-chemistry",
+    "role_bullets": [
+      "Designs and runs laboratory experiments supporting chemical process development for pharmaceutical manufacturing, optimising reaction performance and investigating impurity profiles and process robustness.",
+      "Supports scale-up activities and technology transfer, preparing technical reports and keeping compliant laboratory documentation in electronic laboratory notebooks alongside analytical, engineering and manufacturing teams."
+    ],
+    "requirements_bullets": [
+      "Requires an undergraduate Chemistry degree with at least two years of study completed and continued enrolment at a UK/ROI university throughout the placement.",
+      "Looks for solid experimental technique, clear technical report-writing and the ability to collaborate across cross-functional process development teams."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-process-chemistry-industrial-placement-2027-stevenage-east-of-england-uk"
+  },
+  {
+    "company": "GSK",
+    "title": "Analytical Development \u2013 High Throughput Automation Industrial Placement, 2027",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445770/Chemistry-Multiple-Roles-Industrial-Placement-2027#analytical-development-hta",
+    "role_bullets": [
+      "Operates advanced automated laboratory equipment \u2014 liquid and solid handlers, multifunctional platforms and analytical instruments \u2014 within GSK's Analytical Platforms and Platform Modernisation team.",
+      "Develops and optimises automated analytical workflows, plans and executes experiments, and extracts insights from large datasets while receiving structured training in analytical techniques."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates in Chemistry, Analytical Chemistry, Chemical Engineering or Pharmaceutical Science with at least two years of study completed.",
+      "Full-time on-site presence is required, and candidates must complete GSK's Connectr eligibility activity before applying."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-analytical-development-high-throughput-automation-industrial-placement-2027-"
+  },
+  {
+    "company": "GSK",
+    "title": "Systems Toxicology and Data Industrial Placement, 2027",
+    "categories": [
+      "Biochemistry & DMPK",
+      "Data Science & AI"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445775/Computational-Sciences-Multiple-Roles-Industrial-Placement-2027#systems-toxicology-and-data",
+    "role_bullets": [
+      "Investigates toxicity mechanisms using omics-based techniques in molecular biology laboratories, running experiments including cell culture, NGS library preparation, single-cell RNA sequencing, qPCR and lab automation.",
+      "Applies coding and bioinformatics to analyse complex biological datasets that inform drug safety evaluations, working across biology, toxicology, bioinformatics and data science teams."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Biomedical/Life Sciences, Genetics, Genomics, Molecular Biology or Toxicology, with at least two years of study completed.",
+      "Full-time on-site role; looks for comfort with lab automation and an interest in combining wet-lab and computational skills."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-systems-toxicology-and-data-industrial-placement-2027-stevenage-east-of-engl"
+  },
+  {
+    "company": "GSK",
+    "title": "Quantitative Toxicologist Industrial Placement, 2027",
+    "categories": [
+      "Data Science & AI",
+      "Biochemistry & DMPK"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445775/Computational-Sciences-Multiple-Roles-Industrial-Placement-2027#quantitative-toxicologist",
+    "role_bullets": [
+      "Applies computational methods for dose-response modelling that support drug safety assessments, analysing and integrating toxicology data from multiple study types.",
+      "Builds data visualisations to identify trends and safety risks using R, Python or MATLAB, documenting methodology and communicating findings clearly to toxicologists."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates in Physical Sciences (maths, statistics, chemistry, engineering, physics, computing) or Biological Sciences with A-level maths/physics.",
+      "Flexible working (office and home) is available; strong programming and data-handling skills are valued."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-quantitative-toxicologist-industrial-placement-2027-stevenage-east-of-englan"
+  },
+  {
+    "company": "GSK",
+    "title": "Cheminformatics Industrial Placement, 2027",
+    "categories": [
+      "Computational Chemistry"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445775/Computational-Sciences-Multiple-Roles-Industrial-Placement-2027#cheminformatics",
+    "role_bullets": [
+      "Applies computational techniques \u2014 2D/3D modelling, quantum mechanics and molecular simulation \u2014 to small-molecule drug discovery projects.",
+      "Contributes code to GSK's machine learning platforms and helps implement and evaluate novel automated molecule design methods, working across bioactivity, physical chemistry, DMPK and toxicology datasets."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Chemistry, Physics, Pharmacy, Mathematics or Computer Science, with at least two years of study completed.",
+      "Full-time on-site role; looks for programming ability and genuine interest in machine learning/generative AI applied to chemistry."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-cheminformatics-industrial-placement-2027-stevenage-east-of-england-uk"
+  },
+  {
+    "company": "GSK",
+    "title": "Microbiology Industrial Placement, 2027 (Barnard Castle)",
+    "categories": [
+      "Analytical Chemistry",
+      "Biology"
+    ],
+    "location": "Barnard Castle, North of England, UK",
+    "city": "Barnard Castle",
+    "region": "North of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445791/Microbiology-Industrial-Placement-2027#microbiology-barnard-castle",
+    "role_bullets": [
+      "Supports a microbiological quality control laboratory at a major pharmaceutical manufacturing site, using techniques such as high-throughput robotic screening, aseptic technique, environmental monitoring, endotoxin/bioburden testing and sterility testing.",
+      "Prepares samples and standard solutions, leads laboratory investigations, writes technical reports and delivers a continuous improvement project."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Biomedical Sciences, Life Sciences, Chemistry or Pharmacy, with at least two years of study completed.",
+      "Full-time on-site role requiring good laboratory practice and comfort working in a regulated manufacturing environment."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-microbiology-industrial-placement-2027-barnard-castle-barnard-castle-north-o"
+  },
+  {
+    "company": "GSK",
+    "title": "Microbiology Industrial Placement, 2027 (Ware)",
+    "categories": [
+      "Analytical Chemistry",
+      "Biology"
+    ],
+    "location": "Ware, East of England, UK",
+    "city": "Ware",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445791/Microbiology-Industrial-Placement-2027#microbiology-ware",
+    "role_bullets": [
+      "Carries out environmental monitoring (swabbing and sample collection) and prepares/processes microbiological samples for incubation and testing, supporting Quality Control across GSK's Ware manufacturing site.",
+      "Assists with product, process and equipment validation projects and supports microbiology specialists on laboratory and site-wide continuous improvement and lean initiatives."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying a Life Science or Chemistry degree, with at least two years of study completed.",
+      "Full-time on-site role in a regulated GMP manufacturing environment; comfort with routine lab testing and documentation is expected."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-microbiology-industrial-placement-2027-ware-ware-east-of-england-uk"
+  },
+  {
+    "company": "GSK",
+    "title": "Biological & Biomedical Sciences Industrial Placement, 2027",
+    "categories": [
+      "Biology"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445711/Biological-Biomedical-Sciences-Multiple-Roles-Industrial-Placement-2027",
+    "role_bullets": [
+      "Covers nine distinct research streams \u2014 including Human Biology & Omics, Discovery Biology, Genetic Toxicology, Biomarkers & Automation, Large Molecule Research, Extracellular-Targeted Cancer Therapeutics and Bioimaging \u2014 each running an independent project within GSK's early discovery labs.",
+      "Depending on stream, involves hands-on work with flow cytometry, high-content imaging, ELISAs, genome editing, iPSC-derived models, mass spectrometry imaging or spatial biology techniques, culminating in data analysis, a written report and a presentation."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates from a wide range of life-science backgrounds (Biology, Biochemistry, Biomedical Science, Pharmacology, Immunology, Genetics or related) \u2014 the specific requirement varies by stream, so check the individual stream description before applying.",
+      "Most streams are full-time on-site, though a few (Discovery Biology, Human Biology & Omics, ETCT, Bioimaging-Histology) offer a hybrid office/home working pattern."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-biological-biomedical-sciences-industrial-placement-2027-stevenage-east-of-e"
+  },
+  {
+    "company": "GSK",
+    "title": "Global Clinical Operations Industrial Placement, 2027 (Stevenage)",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445780/Global-Clinical-Operations-Multiple-Roles-and-Locations-Industrial-Placement-2027#global-clinical-operations-stevenage",
+    "role_bullets": [
+      "As Clinical Study Project Manager, builds and manages project plans in Planisware aligned to GSK's evidence-generation strategies, tracking timelines, budgets and resources.",
+      "As Clinical Study Delivery Lead, supports generation of evidence for regulatory and payer submissions, working closely with cross-functional study teams."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Project Management, Business, Finance, Life Sciences, Biomedical Sciences or a related discipline, with at least two years of study completed.",
+      "Requires GSK's Connectr eligibility activity, Digital Assessment and a virtual interview/assessment centre before an offer."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-global-clinical-operations-industrial-placement-2027-stevenage-stevenage-eas"
+  },
+  {
+    "company": "GSK",
+    "title": "ViiV Clinical Sciences, Operations & Supply Industrial Placement, 2027",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "London, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445780/Global-Clinical-Operations-Multiple-Roles-and-Locations-Industrial-Placement-2027#viiv-clinical-sciences-operations-supply",
+    "role_bullets": [
+      "Supports ViiV's (GSK's HIV specialist business) clinical development programmes from protocol through regulatory submission, or ensures compliant, seamless delivery of investigational medicinal products across the supply chain.",
+      "Builds critical thinking and data literacy working with real clinical trial data, or manages supply data and compliance against cGMP/GDP/GCP standards, depending on the specific role."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Biomedical Sciences, Pharmacology, Biochemistry or any science-related field, with at least two years of study completed.",
+      "Based at GSK HQ, London; requires GSK's Connectr eligibility activity and Digital Assessment before interview."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-viiv-clinical-sciences-operations-supply-industrial-placement-2027-london-lo"
+  },
+  {
+    "company": "GSK",
+    "title": "Data Generation and Scientific Communication Industrial Placement, 2027",
+    "categories": [],
+    "location": "London, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/447045/Data-Generation-and-Scientific-Communication-Multiple-Roles-Industrial-Placement-UK-2027",
+    "role_bullets": [
+      "Covers four roles spanning Business Performance & Operations, Study Delivery Lead Support, Global Medical Information & Content Approval, and Global Scientific Communications, each supporting how GSK generates and communicates clinical evidence.",
+      "Depending on the role, involves developing strategic communications materials, coordinating clinical funding proposals and data management, reviewing medical content for compliance in Oncology/Specialty areas, or supporting pipeline congress communications."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates in a Life Sciences, Pharmacy, Biomedical Sciences, Healthcare Sciences or Business Management-related degree, depending on the specific role, with at least two years of study completed.",
+      "Based at GSK HQ, London, with flexible office/home working; strong written communication is valued across all four roles."
+    ],
+    "salary": "\u00a328,900 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-data-generation-and-scientific-communication-industrial-placement-2027-londo"
+  },
+  {
+    "company": "GSK",
+    "title": "Global Patient Safety and Pharmacovigilance Industrial Placement, 2027",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "London, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/446653/Global-Patient-Safety-and-Pharmacovigilance-Industrial-Placement-UK-2027",
+    "role_bullets": [
+      "Contributes to GSK's Clinical Safety & Pharmacovigilance department, monitoring the safety of medicines across HIV, Neurology, Anti-Infective and Respiratory treatment areas post-marketing.",
+      "Collects, analyses and helps communicate product safety information to healthcare professionals and patients, and supports benefit-risk assessments during clinical trials and post-marketing surveillance."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates in a Life or Health Sciences degree (Biology, Biochemistry, Biomedical Sciences, Medicine, Chemistry, Pharmacology or Pharmaceutical Sciences), with at least two years of study completed.",
+      "Office-based at GSK HQ, London; requires GSK's Connectr eligibility activity and Digital Assessment before interview."
+    ],
+    "salary": "\u00a328,900 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-global-patient-safety-and-pharmacovigilance-industrial-placement-2027-london"
+  },
+  {
+    "company": "GSK",
+    "title": "Pharmaceutical Science (MSAT) Industrial Placement, 2027 (Worthing)",
+    "categories": [
+      "Process Chemistry",
+      "Formulation Chemistry"
+    ],
+    "location": "Worthing, West Sussex, South East, UK",
+    "city": "Worthing",
+    "region": "South East",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445803/Pharmaceutical-Science-Multiple-Roles-and-Locations-Industrial-Placement-2027#pharmaceutical-science-msat-worthing",
+    "role_bullets": [
+      "Joins GSK's Manufacturing Science and Analytical Technology (MSAT) team, providing technical support and troubleshooting for commercial drug products through investigations and root-cause analysis.",
+      "Supports product quality through validation activities and data analysis, manages GMP compliance documentation and deviations, and helps identify process optimisation opportunities."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates in Biomedical Sciences, Engineering, Life Sciences or another science-based degree, with at least two years of study completed.",
+      "Full-time, site-based role at Worthing; develops expertise in manufacturing science, quality systems and critical quality attributes."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-pharmaceutical-science-msat-industrial-placement-2027-worthing-worthing-west"
+  },
+  {
+    "company": "GSK",
+    "title": "Pharmaceutical Science (MSAT) Industrial Placement, 2027 (Ware)",
+    "categories": [
+      "Process Chemistry",
+      "Formulation Chemistry"
+    ],
+    "location": "Ware, East of England, UK",
+    "city": "Ware",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445803/Pharmaceutical-Science-Multiple-Roles-and-Locations-Industrial-Placement-2027#pharmaceutical-science-msat-ware",
+    "role_bullets": [
+      "Troubleshoots manufacturing and testing of commercial drug products (oral solid dose, respiratory and micronised products) within GSK's Ware MSAT team, including product transfers, validation projects and cleaning validation.",
+      "Leads deviation and manufacturing investigations, writes technical protocols and impact assessments, and uses digital data and analytics tools to support new product development trials."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates in Life Sciences or Pharmaceutical Sciences, with at least two years of study completed.",
+      "Full-time, site-based role at Ware; involves close collaboration with manufacturing and quality teams across the commercial drug product lifecycle."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-pharmaceutical-science-msat-industrial-placement-2027-ware-ware-east-of-engl"
+  },
+  {
+    "company": "GSK",
+    "title": "Analytical Chemistry Industrial Placement, 2027 (Montrose)",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Montrose, Angus, Scotland, UK",
+    "city": "Montrose",
+    "region": "Scotland",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445742/Chemical-Sciences-Industrial-Placement-2027#analytical-chemistry-montrose",
+    "role_bullets": [
+      "Builds spectroscopic (IR/NMR/MS), chromatographic (HPLC/GC) and materials science (SEM/XRPD) analysis skills, carrying out instrumental analysis to support new process introductions and improve existing manufacturing processes at the Montrose site.",
+      "Resolves analytical issues disrupting operating units and performs spectroscopic characterisation of novel and unknown entities, gaining exposure to method validation and GMP within a pharmaceutical manufacturing setting."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Chemistry or Analytical Chemistry, with at least two years of study completed and continued enrolment at a UK/ROI university throughout the placement.",
+      "Full-time, site-based role within the Montrose MSAT group; requires GSK's Connectr eligibility activity before applying."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-analytical-chemistry-industrial-placement-2027-montrose-montrose-angus-scotl"
+  },
+  {
+    "company": "GSK",
+    "title": "Synthetic Organic Chemistry Industrial Placement, 2027 (Montrose)",
+    "categories": [
+      "Organic Chemistry"
+    ],
+    "location": "Montrose, Angus, Scotland, UK",
+    "city": "Montrose",
+    "region": "Scotland",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445742/Chemical-Sciences-Industrial-Placement-2027#synthetic-organic-chemistry-montrose",
+    "role_bullets": [
+      "Carries out organic synthesis experiments to support new process introductions and improve existing chemical processes at the Montrose manufacturing site, using a range of classical and automated synthetic organic chemistry equipment.",
+      "Isolates, characterises and synthesises novel impurities and chemical entities, resolving organic chemistry issues that affect the efficient running of operating units, while building spectroscopic characterisation skills."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Chemistry, Organic Chemistry or Synthetic Chemistry, with at least two years of study completed and continued enrolment at a UK/ROI university throughout the placement.",
+      "Full-time, site-based role within the Montrose MSAT group; requires GSK's Connectr eligibility activity before applying."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-synthetic-organic-chemistry-industrial-placement-2027-montrose-montrose-angu"
+  },
+  {
+    "company": "GSK",
+    "title": "Materials Science Industrial Placement, 2027 (Ware)",
+    "categories": [
+      "Analytical Chemistry"
+    ],
+    "location": "Ware, Hertfordshire, East of England, UK",
+    "city": "Ware",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445742/Chemical-Sciences-Industrial-Placement-2027#materials-science-ware",
+    "role_bullets": [
+      "Leads and supports characterisation-focused projects across a range of physical property techniques for small-molecule (and some large-molecule/vaccine) products, measuring, interpreting, reporting and presenting data to stakeholders.",
+      "Supports analytical method development, transfer and troubleshooting, proactive risk assessment for material changes (e.g. API changes), and Continuous Improvement/'Green Lab' sustainability activities, while maintaining Good Documentation and Good Laboratory Practice."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Chemistry, Chemical Engineering, Materials Science, Pharmaceutical Science or Pharmacy, with at least two years of study completed.",
+      "Full-time, site-based role at Ware within Global Supply Chain MSAT; may include lab equipment procurement/calibration and safety/compliance duties (waste management, airflow and balance checks)."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-materials-science-industrial-placement-2027-ware-ware-hertfordshire-east-of-"
+  },
+  {
+    "company": "GSK",
+    "title": "Biostatistics & Data Science Industrial Placement, 2027",
+    "categories": [
+      "Data Science & AI",
+      "Clinical & Regulatory"
+    ],
+    "location": "London, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/446656/Programming-Statistics-Data-Science-Multiple-Roles-Industrial-Placement-2027#biostatistics-data-science",
+    "role_bullets": [
+      "Supports professional statisticians in the Respiratory, Immunology and Inflammation Biostatistics team on study and clinical trial design \u2014 sample size determination, randomisation strategies \u2014 and helps prepare statistical analysis plans and output QC.",
+      "Develops statistical programming skills in R and other software, and learns statistical methods used throughout drug development, including Bayesian dynamic borrowing and dose-response modelling, through project work and internal training."
+    ],
+    "requirements_bullets": [
+      "Requires a Mathematics, Statistics or Data Sciences BSc, with at least two years of study completed and continued enrolment at a UK/ROI university throughout the placement.",
+      "Based at GSK HQ, London, with flexible office/home working; requires GSK's Connectr eligibility activity before applying."
+    ],
+    "salary": "\u00a328,900 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-biostatistics-data-science-industrial-placement-2027-london-london-uk"
+  },
+  {
+    "company": "GSK",
+    "title": "Clinical Programming and Business Excellence Industrial Placement, 2027",
+    "categories": [
+      "Data Science & AI",
+      "Clinical & Regulatory"
+    ],
+    "location": "London, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/446656/Programming-Statistics-Data-Science-Multiple-Roles-Industrial-Placement-2027#clinical-programming-business-excellence",
+    "role_bullets": [
+      "Collaborates with statisticians and professional programmers to develop datasets, tables, listings and figures for clinical trial reporting, programming in SAS and/or R while adhering to data standards and regulatory requirements.",
+      "Runs quality control checks on clinical trial data and outputs, flags discrepancies to stakeholders, and helps prepare standard documentation such as dataset specifications and reviewer guides."
+    ],
+    "requirements_bullets": [
+      "Preferably studying Computer Science, Mathematics, Statistics or another Science/Technology discipline, with at least two years of study completed.",
+      "Based at GSK HQ, London, with flexible office/home working; requires GSK's Connectr eligibility activity before applying."
+    ],
+    "salary": "\u00a328,900 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-clinical-programming-and-business-excellence-industrial-placement-2027-londo"
+  },
+  {
+    "company": "GSK",
+    "title": "Quantitative Sciences Innovation Industrial Placement, 2027",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "London, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/446656/Programming-Statistics-Data-Science-Multiple-Roles-Industrial-Placement-2027#quantitative-sciences-innovation",
+    "role_bullets": [
+      "Develops and explores novel methods for handling prediction problems within GSK's Quantitative Sciences Innovation group, gaining hands-on coding experience building machine learning and predictive modelling pipelines in R and Python.",
+      "Works closely with professional methodologists and scientists on medicine and vaccine development projects, using GitHub version control and delivering work in agile sprints across potentially several therapeutic areas."
+    ],
+    "requirements_bullets": [
+      "Requires a Mathematics, Statistics or Data Sciences degree, with at least two years of study completed and continued enrolment at a UK/ROI university throughout the placement.",
+      "Based at GSK HQ, London; involves learning new statistical/ML methodology through training courses and collaboration with highly skilled statisticians."
+    ],
+    "salary": "\u00a328,900 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-quantitative-sciences-innovation-industrial-placement-2027-london-london-uk"
+  },
+  {
+    "company": "GSK",
+    "title": "Smart Manufacturing Analytics Industrial Placement, 2027 (Montrose)",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "Montrose, Angus, Scotland, UK",
+    "city": "Montrose",
+    "region": "Scotland",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/446647/Data-Analytics-Multiple-Roles-and-Locations-Industrial-Placement-UK-2027#smart-manufacturing-analytics-montrose",
+    "role_bullets": [
+      "Supports GSK's Manufacturing Science & Technology (MSAT) team with process monitoring and performance analysis, helping evaluate new or modified equipment and map processes to drive continuous improvement across pharmaceutical manufacturing.",
+      "Contributes to deviation investigations, root cause analysis and risk assessment, using data-driven decision-making to improve efficiency, throughput and reliability at the Montrose site."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Manufacturing Engineering, Electrical Engineering, Digital/Computer Science or Automation, with at least two years of study completed.",
+      "Full-time, site-based role at Montrose; requires GSK's Connectr eligibility activity before applying."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-smart-manufacturing-analytics-industrial-placement-2027-montrose-montrose-an"
+  },
+  {
+    "company": "GSK",
+    "title": "Digital, Data & Analytics Industrial Placement, 2027 (Worthing)",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "Worthing, West Sussex, South East, UK",
+    "city": "Worthing",
+    "region": "South East",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/446647/Data-Analytics-Multiple-Roles-and-Locations-Industrial-Placement-UK-2027#digital-data-analytics-worthing",
+    "role_bullets": [
+      "Joins the GSK Production System (GPS) and Strategy team at Worthing, supporting business analytics that drive site KPIs and helping embed a Digital, Data & Analytics culture across the whole site.",
+      "Learns and develops digital solutions as part of SMART Manufacturing \u2014 using AI, Power BI, Power Apps and Machine Learning \u2014 while supporting Lean Manufacturing and Six Sigma improvement frameworks."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Computer Science, Mathematics, Engineering or Data Analytics, with at least two years of study completed.",
+      "Full-time, site-based role at Worthing; works closely with production areas across the whole site to support improvement plans."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-digital-data-analytics-industrial-placement-2027-worthing-worthing-west-suss"
+  },
+  {
+    "company": "GSK",
+    "title": "Scientific Data Engineering Industrial Placement, 2027 (Stevenage)",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "Stevenage, East of England, UK",
+    "city": "Stevenage",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/446647/Data-Analytics-Multiple-Roles-and-Locations-Industrial-Placement-UK-2027#scientific-data-engineering-stevenage",
+    "role_bullets": [
+      "Works within GSK R&D's Data Automation and Predictive Sciences (DAPS) team, gaining experience with APIs, data pipelines and integration patterns that support predictive modelling and decision-support tools for the medicine portfolio.",
+      "Owns a personal project or defined work package contributing to a real R&D initiative \u2014 such as predictive modelling for target identification, compound profiling or translational biomarker discovery \u2014 while learning data governance and reproducibility practices in a regulated environment."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Mathematics, Data Science, Computer Science, Computational Biology, Computational Chemistry, or Life Sciences/Chemistry with a strong computational component.",
+      "Full-time, site-based role at Stevenage; requires GSK's Connectr eligibility activity before applying."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-scientific-data-engineering-industrial-placement-2027-stevenage-stevenage-ea"
+  },
+  {
+    "company": "GSK",
+    "title": "Informatics & Data Science Industrial Placement, 2027 (Ware)",
+    "categories": [
+      "Data Science & AI"
+    ],
+    "location": "Ware, East of England, UK",
+    "city": "Ware",
+    "region": "East of England",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/446647/Data-Analytics-Multiple-Roles-and-Locations-Industrial-Placement-UK-2027#informatics-data-science-ware",
+    "role_bullets": [
+      "Joins the Ware Informatics and Data Science team, using scientific, manufacturing and process-performance data to develop automated data processes, datasets, dashboards and visualisations with tools such as Python, R, SAS and Power BI.",
+      "Analyses product and process data to identify trends and support root-cause analysis, translating business and scientific requirements into practical data solutions that support GSK's zero-waste and zero-defect ambitions."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Data Science, Computer Science, Mathematics, Statistics, Engineering, Chemistry, Pharmaceutical/Biological Sciences or another highly numerate subject.",
+      "Full-time, site-based role at Ware in a regulated GMP manufacturing environment; develops understanding of data integrity, validation and Agile working."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-informatics-data-science-industrial-placement-2027-ware-ware-east-of-england"
+  },
+  {
+    "company": "GSK",
+    "title": "Pharmaceutical Science (Production Support) Industrial Placement, 2027 (Worthing)",
+    "categories": [
+      "Process Chemistry",
+      "Formulation Chemistry"
+    ],
+    "location": "Worthing, West Sussex, South East, UK",
+    "city": "Worthing",
+    "region": "South East",
+    "date_posted": "2026-09-22",
+    "closing_date": "2026-10-13",
+    "url": "https://jobs.gsk.com/gb/en/job/445800/Pharmaceutical-Business-and-Supply-Chain-Multiple-Roles-and-Locations-Industrial-Placement-2027",
+    "role_bullets": [
+      "Provides technical support to manufacturing operations within GSK's Production Support team at Worthing, investigating operational challenges and supporting process and technical investigations including corrective and preventative actions.",
+      "Supports (and in some cases owns) key compliance processes such as Self Inspections, deviation management, safety sampling, Risk Management, Laboratory/Plant Investigations, CAPA and customer/vendor complaints, within a highly regulated pharmaceutical manufacturing environment."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates studying Biomedical Sciences, Engineering or Life Sciences, with at least two years of study completed.",
+      "Full-time, site-based role at Worthing; involves supporting inspection readiness, audit activities, and maintaining production documentation and procedures."
+    ],
+    "salary": "\u00a326,400 plus annual performance bonus",
+    "status": "active",
+    "id": "gsk-pharmaceutical-science-production-support-industrial-placement-2027-worthing"
+  }
+];
+
+async function initWorkbench() {
+  let liveData = null;
+  if (window.location.protocol.startsWith('http')) {
+    try {
+      const res = await fetch('placements.json?t=' + Date.now());
+      if (res.ok) liveData = await res.json();
+    } catch (e) {}
+  }
+  if (!liveData) {
+    const cached = localStorage.getItem('ddr_live_placements');
+    if (cached) { try { liveData = JSON.parse(cached); } catch(e){} }
+  }
+  LIVE_ROLES = liveData || DEFAULT_VERIFIED_ROLES;
+
+  let stagingData = null;
+  if (window.location.protocol.startsWith('http')) {
+    try {
+      const res2 = await fetch('placements_staging.json?t=' + Date.now());
+      if (res2.ok) stagingData = await res2.json();
+    } catch (e) {}
+  }
+  if (!stagingData) {
+    const cachedStaging = localStorage.getItem('ddr_staging_placements');
+    if (cachedStaging) { try { stagingData = JSON.parse(cachedStaging); } catch(e){} }
+  }
+  STAGING_ROLES = stagingData || [];
+
+  updateUI();
+}
+
+function updateUI() {
+  document.getElementById('statStagingCount').textContent = STAGING_ROLES.length;
+  document.getElementById('statLiveCount').textContent = LIVE_ROLES.length;
+  document.getElementById('badgeStaging').textContent = STAGING_ROLES.length;
+  document.getElementById('badgeLive').textContent = LIVE_ROLES.length;
+
+  const cats = new Set();
+  LIVE_ROLES.forEach(r => (r.categories || []).forEach(c => cats.add(c)));
+  document.getElementById('statCategoriesCount').textContent = cats.size;
+
+  renderStagingList();
+  renderLiveList();
+}
+
+function switchTab(tab) {
+  document.getElementById('tabBtnStaging').classList.toggle('active', tab === 'staging');
+  document.getElementById('tabBtnLive').classList.toggle('active', tab === 'live');
+  document.getElementById('tabBtnIngest').classList.toggle('active', tab === 'ingest');
+
+  document.getElementById('viewStaging').style.display = tab === 'staging' ? 'block' : 'none';
+  document.getElementById('viewLive').style.display = tab === 'live' ? 'block' : 'none';
+  document.getElementById('viewIngest').style.display = tab === 'ingest' ? 'block' : 'none';
+}
+
+function renderStagingList() {
+  const container = document.getElementById('stagingList');
+  if (STAGING_ROLES.length === 0) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <h3>🎉 Staging Queue is Empty!</h3>
+        <p>No candidate roles are awaiting review. When your daily AI searches or email alerts discover new potential placements, they will appear here for you to verify.</p>
+      </div>`;
+    return;
+  }
+
+  container.innerHTML = STAGING_ROLES.map((r, idx) => `
+    <div class="role-curate-card">
+      <div class="card-top">
+        <div>
+          <div class="card-company">${escapeHtml(r.company)}</div>
+          <div class="card-title">${escapeHtml(r.title)}</div>
+          <div class="card-meta">
+            <span class="meta-tag">📍 ${escapeHtml(r.location)}</span>
+            <span class="meta-tag">📅 Closes: ${escapeHtml(r.closing_date || 'Rolling')}</span>
+            <span class="meta-tag">🕒 Posted: ${escapeHtml(r.date_posted || 'Recent')}</span>
+          </div>
+        </div>
+        <div class="category-pills">
+          ${(r.categories || ['Organic Chemistry']).map(c => `<span class="pill">${escapeHtml(c)}</span>`).join('')}
+        </div>
+      </div>
+
+      <div class="card-bullets">
+        <div class="bullet-col">
+          <h4>🔬 Key Aspects of the Role</h4>
+          <ul>${(r.role_bullets || []).map(b => `<li>${escapeHtml(b)}</li>`).join('')}</ul>
+        </div>
+        <div class="bullet-col">
+          <h4>🎓 Requirements & Skills</h4>
+          <ul>${(r.requirements_bullets || []).map(b => `<li>${escapeHtml(b)}</li>`).join('')}</ul>
+        </div>
+      </div>
+
+      <div class="card-actions-bar">
+        <div class="action-group">
+          <a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="color:#0284c7; font-weight:700;">
+            🌐 Test & Verify URL ↗
+          </a>
+          <button class="btn btn-outline" onclick="openEditModal('staging', ${idx})">✏️ Edit Details</button>
+        </div>
+        <div class="action-group">
+          <button class="btn btn-danger" onclick="discardStagingRole(${idx})">🗑️ Discard</button>
+          <button class="btn btn-success" onclick="approveRole(${idx})">✅ Approve & Publish</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderLiveList() {
+  const container = document.getElementById('liveList');
+  if (LIVE_ROLES.length === 0) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <h3>No Published Roles</h3>
+        <p>Approve roles from the Staging Queue to publish them to the live public site.</p>
+      </div>`;
+    return;
+  }
+
+  container.innerHTML = LIVE_ROLES.map((r, idx) => `
+    <div class="role-curate-card">
+      <div class="card-top">
+        <div>
+          <div class="card-company">${escapeHtml(r.company)}</div>
+          <div class="card-title">${escapeHtml(r.title)}</div>
+          <div class="card-meta">
+            <span class="meta-tag">📍 ${escapeHtml(r.location)}</span>
+            <span class="meta-tag">📅 Closes: ${escapeHtml(r.closing_date || 'Rolling')}</span>
+            <span class="meta-tag">🟢 Status: ${escapeHtml(r.status || 'active')}</span>
+          </div>
+        </div>
+        <div class="category-pills">
+          ${(r.categories || []).map(c => `<span class="pill">${escapeHtml(c)}</span>`).join('')}
+        </div>
+      </div>
+
+      <div class="card-actions-bar">
+        <div class="action-group">
+          <a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            🌐 Visit Live Application Page ↗
+          </a>
+          <button class="btn btn-outline" onclick="openEditModal('live', ${idx})">✏️ Edit</button>
+        </div>
+        <div class="action-group">
+          <button class="btn btn-outline" onclick="unpublishRole(${idx})">⏸️ Move to Staging</button>
+          <button class="btn btn-danger" onclick="deleteLiveRole(${idx})">🗑️ Delete</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function approveRole(stagingIdx) {
+  const role = STAGING_ROLES[stagingIdx];
+  const cd = (role.closing_date || '').trim();
+  if (!cd || /rolling|ongoing|unknown|n\/a/i.test(cd)) {
+    return alert(`Cannot approve "${role.title}": only roles with an explicit future closing date can be published.\n\nPlease click "Edit Details" to add a specific closing date first.`);
+  }
+  const d = new Date(cd + 'T23:59:59');
+  if (isNaN(d.getTime()) || new Date() > d) {
+    return alert(`Cannot approve "${role.title}": closing date "${cd}" is either in the past or invalid.\n\nPlease click "Edit Details" to set a valid future closing date.`);
+  }
+  role.status = 'active';
+  LIVE_ROLES.unshift(role);
+  STAGING_ROLES.splice(stagingIdx, 1);
+  saveState();
+  updateUI();
+  alert(`✓ Approved & Published "${role.company} - ${role.title}"! Click "Download placements.json" to commit.`);
+}
+
+function discardStagingRole(stagingIdx) {
+  const r = STAGING_ROLES[stagingIdx];
+  if (confirm(`Discard "${r.company} - ${r.title}"?`)) {
+    STAGING_ROLES.splice(stagingIdx, 1);
+    saveState();
+    updateUI();
+  }
+}
+
+function unpublishRole(liveIdx) {
+  const role = LIVE_ROLES[liveIdx];
+  role.status = 'pending_review';
+  STAGING_ROLES.unshift(role);
+  LIVE_ROLES.splice(liveIdx, 1);
+  saveState();
+  updateUI();
+}
+
+function deleteLiveRole(liveIdx) {
+  const r = LIVE_ROLES[liveIdx];
+  if (confirm(`Permanently delete "${r.company} - ${r.title}" from live website?`)) {
+    LIVE_ROLES.splice(liveIdx, 1);
+    saveState();
+    updateUI();
+  }
+}
+
+function openEditModal(source, idx) {
+  const list = source === 'staging' ? STAGING_ROLES : LIVE_ROLES;
+  const r = list[idx];
+  EDITING_TARGET = { source, idx };
+
+  document.getElementById('editModalHeading').textContent = `Edit: ${r.company}`;
+  document.getElementById('editCompany').value = r.company || '';
+  document.getElementById('editTitle').value = r.title || '';
+  document.getElementById('editUrl').value = r.url || '';
+  document.getElementById('editLocation').value = r.location || '';
+  document.getElementById('editClosing').value = r.closing_date || '';
+  document.getElementById('editRoleBullets').value = (r.role_bullets || []).join('\n');
+  document.getElementById('editReqBullets').value = (r.requirements_bullets || []).join('\n');
+
+  document.getElementById('editModal').classList.add('open');
+}
+
+function closeEditModal() {
+  document.getElementById('editModal').classList.remove('open');
+  EDITING_TARGET = null;
+}
+
+function saveRoleEdit() {
+  if (!EDITING_TARGET) return;
+  const list = EDITING_TARGET.source === 'staging' ? STAGING_ROLES : LIVE_ROLES;
+  const r = list[EDITING_TARGET.idx];
+
+  r.company = document.getElementById('editCompany').value.trim();
+  r.title = document.getElementById('editTitle').value.trim();
+  r.url = document.getElementById('editUrl').value.trim();
+  r.location = document.getElementById('editLocation').value.trim();
+  r.closing_date = document.getElementById('editClosing').value.trim() || 'Rolling / Ongoing';
+  r.categories = document.getElementById('editCategories').value.split(',').map(s=>s.trim()).filter(Boolean);
+  r.role_bullets = document.getElementById('editRoleBullets').value.split('\n').map(s=>s.trim()).filter(Boolean);
+  r.requirements_bullets = document.getElementById('editReqBullets').value.split('\n').map(s=>s.trim()).filter(Boolean);
+
+  saveState();
+  closeEditModal();
+  updateUI();
+}
+
+function processJsonPaste() {
+  const raw = document.getElementById('pasteJsonInput').value.trim();
+  if (!raw) return alert('Please paste JSON content');
+  try {
+    let parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) parsed = [parsed];
+    let count = 0;
+    parsed.forEach(item => {
+      item.status = 'pending_review';
+      if (!item.id) {
+        item.id = (item.company + '-' + item.title + '-' + (item.location||'')).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0,80);
+      }
+      STAGING_ROLES.push(item);
+      count++;
+    });
+    saveState();
+    updateUI();
+    switchTab('staging');
+    document.getElementById('pasteJsonInput').value = '';
+    alert(`Successfully staged ${count} role(s) for review! Check the Staging Queue.`);
+  } catch (e) {
+    alert('Invalid JSON: ' + e.message);
+  }
+}
+
+function processManualStage() {
+  const company = document.getElementById('addCompany').value.trim();
+  const title = document.getElementById('addTitle').value.trim();
+  const url = document.getElementById('addUrl').value.trim();
+  if (!company || !title) return alert('Company and Title are required');
+
+  const role = {
+    id: (company + '-' + title).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0,80),
+    company,
+    title,
+    url: url || '#',
+    location: document.getElementById('addLocation').value.trim() || 'United Kingdom',
+    closing_date: document.getElementById('addClosing').value.trim() || 'Rolling / Ongoing',
+    categories: document.getElementById('addCats').value.split(',').map(c => c.trim()).filter(Boolean),
+    role_bullets: document.getElementById('addRoleBullets').value.split('\n').map(b => b.trim()).filter(Boolean),
+    requirements_bullets: document.getElementById('addReqBullets').value.split('\n').map(b => b.trim()).filter(Boolean),
+    status: 'pending_review'
+  };
+
+  STAGING_ROLES.push(role);
+  saveState();
+  updateUI();
+  switchTab('staging');
+  alert(`✓ Staged "${company} - ${title}" for review!`);
+}
+
+function saveState() {
+  try {
+    localStorage.setItem('ddr_live_placements', JSON.stringify(LIVE_ROLES));
+    localStorage.setItem('ddr_placements_cache', JSON.stringify(LIVE_ROLES));
+    localStorage.setItem('ddr_staging_placements', JSON.stringify(STAGING_ROLES));
+  } catch (e) {}
+}
+
+function exportData(type) {
+  const data = type === 'live' ? LIVE_ROLES : STAGING_ROLES;
+  const filename = type === 'live' ? 'placements.json' : 'placements_staging.json';
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+}
+
+function escapeHtml(s) {
+  if (!s) return '';
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  })[c]);
+}
+
+initWorkbench();
+</script>
+</body>
+</html>

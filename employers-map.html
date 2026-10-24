@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>U.K. Drug Discovery Employers</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;display:flex;flex-direction:column;height:100vh;color:#1a2744}
+
+  /* Header */
+  .site-header{background:linear-gradient(135deg,#0d3a54,#1a7a9a);color:#fff;padding:14px 22px;display:flex;align-items:center;gap:14px;flex-shrink:0}
+  .back-link{color:#bae6fd;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;transition:color .15s}
+  .back-link:hover{color:#fff}
+  .site-header h1{font-family:Georgia,serif;font-size:18px;font-weight:700;line-height:1.2}
+  .site-header .count{margin-left:auto;font-size:12px;color:#bae6fd;white-space:nowrap}
+
+  /* Controls */
+  #controls{padding:12px 22px;background:#f8fafc;border-bottom:1px solid #e2e8f0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;flex-shrink:0}
+  #controls input,#controls select{padding:8px 12px;border:1px solid #cbd5e0;border-radius:8px;font-size:14px;font-family:inherit;color:#2d3748;background:#fff;outline:none}
+  #controls input:focus,#controls select:focus{border-color:#0f4d6b}
+  #controls input[type="text"]{flex-grow:1;min-width:180px}
+  #resetBtn{padding:8px 14px;border:1px solid #cbd5e0;border-radius:8px;background:#fff;cursor:pointer;font-size:13px;color:#4a5568;font-family:inherit}
+  #resetBtn:hover{background:#f1f5f9}
+  .export-btn{padding:8px 14px;border:1px solid #0f4d6b;border-radius:8px;background:#0f4d6b;cursor:pointer;font-size:13px;color:#fff;font-family:inherit;font-weight:600;white-space:nowrap}
+  .export-btn:hover{background:#0d3a54}
+  .export-btn:disabled{opacity:.45;cursor:not-allowed}
+
+  /* Map */
+  #map{flex-grow:1;width:100%;z-index:1}
+
+  /* Legend */
+  .legend{background:#fff;padding:10px 12px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.15);font-size:12px;line-height:1.8}
+  .legend .legend-title{font-weight:700;margin-bottom:4px;color:#1a2744}
+  .legend-item{display:flex;align-items:center;gap:7px}
+  .legend-dot{width:13px;height:13px;border-radius:50%;flex-shrink:0;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.2)}
+
+  /* Popup */
+  .leaflet-popup-content{margin:14px 16px;min-width:200px}
+  .leaflet-popup-content h3{margin:0 0 6px;font-size:15px;color:#0f4d6b;font-family:Georgia,serif}
+  .leaflet-popup-content p{margin:4px 0;font-size:13px;color:#2d3748}
+  .leaflet-popup-content .desc{font-style:italic;color:#555;margin:8px 0}
+  .leaflet-popup-content .sector-pill{display:inline-block;padding:2px 9px;border-radius:11px;font-size:11px;font-weight:700;color:#fff;text-transform:capitalize}
+  .leaflet-popup-content a{color:#0f4d6b;text-decoration:none;font-weight:700}
+  .leaflet-popup-content a:hover{text-decoration:underline}
+
+  @media (max-width:640px){
+    .site-header{padding:12px 14px;gap:10px}
+    .site-header h1{font-size:15px}
+    .site-header .count{display:none}
+    #controls{padding:10px 14px;gap:6px}
+    #controls input,#controls select{font-size:16px;padding:8px 10px} /* 16px stops iOS zoom */
+  }
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <a class="back-link" href="index.html">← Resources</a>
+    <h1>U.K. Drug Discovery Employers</h1>
+    <span class="count" id="count"></span>
+  </div>
+
+  <div id="controls">
+    <input type="text" id="searchBar" placeholder="🔍 Search by employer name…" onkeyup="filterMap()"/>
+    <select id="sectorFilter" onchange="filterMap()"><option value="all">All sectors</option></select>
+    <select id="disciplineFilter" onchange="filterMap()"><option value="all">All disciplines</option></select>
+    <select id="regionFilter" onchange="filterMap()"><option value="all">All regions</option></select>
+    <button id="resetBtn" onclick="resetFilters()">Reset</button>
+    <button id="csvBtn" class="export-btn" onclick="downloadCSV()">⬇ CSV</button>
+    <button id="pdfBtn" class="export-btn" onclick="downloadPDF()">⬇ PDF</button>
+  </div>
+
+  <div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+  // Sector colours
+  const SECTOR_COLORS = {
+    pharma:"#0f4d6b", biotech:"#1a7a5c", cro:"#8a4f0e", academic:"#6b3f9a"
+  };
+  // Pretty labels for discipline codes
+  const DISCIPLINE_LABELS = {
+    med_chem:"Medicinal Chemistry", synth_chem:"Synthetic Chemistry", biology:"Biology",
+    biochem:"Biochemistry", computational:"Computational", dmpk:"DMPK",
+    structural_bio:"Structural Biology"
+  };
+  const prettyDisc = d => DISCIPLINE_LABELS[d] || d;
+  const prettySector = s => s ? s.charAt(0).toUpperCase()+s.slice(1) : "";
+
+  const map = L.map('map').setView([54.2,-2.8],6);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
+    maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  let employers = [];
+  let displayedEmployers = [];   // currently visible set (after filtering)
+  let mapLayerGroup = L.layerGroup().addTo(map);
+
+  function makeIcon(color){
+    return L.divIcon({
+      className:"",
+      html:`<div style="width:18px;height:18px;border-radius:50%;background:${color};border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)"></div>`,
+      iconSize:[18,18], iconAnchor:[9,9], popupAnchor:[0,-9]
+    });
+  }
+
+  fetch('data.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(r=>r.json())
+    .then(data=>{ employers=data; populateDropdowns(); renderMarkers(employers); })
+    .catch(e=>console.error('Error loading JSON:',e));
+
+  function populateDropdowns(){
+    const sectors=new Set(), disciplines=new Set(), regions=new Set();
+    employers.forEach(emp=>{
+      if(emp.sector) sectors.add(emp.sector);
+      if(emp.region) regions.add(emp.region);
+      (emp.disciplines||[]).forEach(d=>disciplines.add(d));
+    });
+    const sSel=document.getElementById('sectorFilter');
+    [...sectors].sort().forEach(s=>sSel.innerHTML+=`<option value="${s}">${prettySector(s)}</option>`);
+    const dSel=document.getElementById('disciplineFilter');
+    [...disciplines].sort((a,b)=>prettyDisc(a).localeCompare(prettyDisc(b))).forEach(d=>dSel.innerHTML+=`<option value="${d}">${prettyDisc(d)}</option>`);
+    const rSel=document.getElementById('regionFilter');
+    [...regions].sort().forEach(r=>rSel.innerHTML+=`<option value="${r}">${r}</option>`);
+  }
+
+  function popupContent(emp){
+    const color=SECTOR_COLORS[emp.sector]||"#4a5568";
+    const discList=(emp.disciplines||[]).map(prettyDisc).join(', ');
+    return `
+      <h3>${emp.name}</h3>
+      <p><span class="sector-pill" style="background:${color}">${prettySector(emp.sector)}</span></p>
+      <p><strong>Disciplines:</strong> ${discList}</p>
+      <p><strong>Location:</strong> ${emp.city}, ${emp.region}${emp.postcode && emp.postcode!=="N/A" ? " ("+emp.postcode+")" : ""}</p>
+      ${emp.description ? `<p class="desc">${emp.description}</p>` : ""}
+      ${emp.website ? `<p><a href="${emp.website}" target="_blank" rel="noopener">Visit website →</a></p>` : ""}
+    `;
+  }
+
+  function renderMarkers(data){
+    displayedEmployers = data;   // keep export in sync with what's shown
+    mapLayerGroup.clearLayers();
+    data.forEach(emp=>{
+      if(emp.lat && emp.lng){
+        const color=SECTOR_COLORS[emp.sector]||"#4a5568";
+        L.marker([emp.lat,emp.lng],{icon:makeIcon(color)})
+          .bindPopup(popupContent(emp))
+          .addTo(mapLayerGroup);
+      }
+    });
+    document.getElementById('count').textContent = data.length + " of " + employers.length + " sites";
+  }
+
+  function filterMap(){
+    const q=document.getElementById('searchBar').value.toLowerCase();
+    const sv=document.getElementById('sectorFilter').value;
+    const dv=document.getElementById('disciplineFilter').value;
+    const rv=document.getElementById('regionFilter').value;
+    const filtered=employers.filter(emp=>
+      emp.name.toLowerCase().includes(q) &&
+      (sv==='all'||emp.sector===sv) &&
+      (rv==='all'||emp.region===rv) &&
+      (dv==='all'||(emp.disciplines&&emp.disciplines.includes(dv)))
+    );
+    renderMarkers(filtered);
+  }
+
+  function resetFilters(){
+    document.getElementById('searchBar').value='';
+    document.getElementById('sectorFilter').value='all';
+    document.getElementById('disciplineFilter').value='all';
+    document.getElementById('regionFilter').value='all';
+    renderMarkers(employers);
+  }
+
+  // ─── Export: shared helpers ──────────────────────────────────────────────
+  // Columns exported, in order. [header, accessor]
+  const EXPORT_COLS = [
+    ["Name",        e => e.name || ""],
+    ["Sector",      e => prettySector(e.sector)],
+    ["Disciplines", e => (e.disciplines||[]).map(prettyDisc).join("; ")],
+    ["City",        e => e.city || ""],
+    ["Region",      e => e.region || ""],
+    ["Postcode",    e => (e.postcode && e.postcode!=="N/A") ? e.postcode : ""],
+    ["Employees",   e => (e.employees && e.employees!=="Unknown") ? e.employees : ""],
+    ["Description", e => e.description || ""],
+    ["Website",     e => e.website || ""],
+    ["Latitude",    e => (e.lat!=null) ? e.lat : ""],
+    ["Longitude",   e => (e.lng!=null) ? e.lng : ""]
+  ];
+
+  function exportRows(){ return displayedEmployers || []; }
+
+  function activeFilterSummary(){
+    const sv=document.getElementById('sectorFilter').value;
+    const dv=document.getElementById('disciplineFilter').value;
+    const rv=document.getElementById('regionFilter').value;
+    const q=document.getElementById('searchBar').value.trim();
+    const bits=[];
+    if(q) bits.push(`search: "${q}"`);
+    if(sv!=='all') bits.push(`sector: ${prettySector(sv)}`);
+    if(dv!=='all') bits.push(`discipline: ${prettyDisc(dv)}`);
+    if(rv!=='all') bits.push(`region: ${rv}`);
+    return bits.length ? bits.join(' · ') : 'All employers (no filters)';
+  }
+
+  function timestamp(){ return new Date().toISOString().slice(0,10); }
+
+  // ─── Export: CSV ─────────────────────────────────────────────────────────
+  function csvCell(v){
+    const s = String(v==null ? "" : v);
+    // Quote if it contains comma, quote, or newline; escape inner quotes.
+    return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g,'""') + '"' : s;
+  }
+
+  function downloadCSV(){
+    const rows = exportRows();
+    if(!rows.length){ alert('No employers to export — adjust your filters.'); return; }
+    const lines = [];
+    lines.push(EXPORT_COLS.map(c=>csvCell(c[0])).join(','));
+    rows.forEach(e=>lines.push(EXPORT_COLS.map(c=>csvCell(c[1](e))).join(',')));
+    // BOM so Excel reads UTF-8 (é, —, etc.) correctly.
+    const blob = new Blob(["\uFEFF" + lines.join('\r\n')], {type:'text/csv;charset=utf-8;'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `uk-drug-discovery-employers_${timestamp()}.csv`;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+
+  // ─── Export: PDF (via styled print window → Save as PDF) ─────────────────
+  function esc(v){
+    return String(v==null ? "" : v)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  function downloadPDF(){
+    const rows = exportRows();
+    if(!rows.length){ alert('No employers to export — adjust your filters.'); return; }
+
+    const bodyRows = rows.map(e=>{
+      const color = SECTOR_COLORS[e.sector] || "#4a5568";
+      const disc = (e.disciplines||[]).map(prettyDisc).join(', ');
+      const loc = [e.city, e.region].filter(Boolean).join(', ');
+      const site = e.website ? `<a href="${esc(e.website)}">${esc(e.website)}</a>` : '';
+      return `<tr>
+        <td class="nm">${esc(e.name)}</td>
+        <td><span class="pill" style="background:${color}">${esc(prettySector(e.sector))}</span></td>
+        <td>${esc(disc)}</td>
+        <td>${esc(loc)}</td>
+        <td class="ds">${esc(e.description||'')}</td>
+        <td class="wb">${site}</td>
+      </tr>`;
+    }).join('');
+
+    const html = `<!DOCTYPE html><html><head><meta charset="UTF-8"/>
+      <title>UK Drug Discovery Employers</title>
+      <style>
+        @page{size:A4 landscape;margin:14mm}
+        *{box-sizing:border-box}
+        body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1a2744;margin:0}
+        h1{font-family:Georgia,serif;font-size:20px;color:#0f4d6b;margin:0 0 4px}
+        .meta{font-size:12px;color:#555;margin-bottom:14px}
+        .meta strong{color:#1a2744}
+        table{width:100%;border-collapse:collapse;font-size:11px}
+        thead{display:table-header-group}
+        th{background:#0f4d6b;color:#fff;text-align:left;padding:6px 8px;font-size:11px}
+        td{padding:5px 8px;border-bottom:1px solid #e2e8f0;vertical-align:top}
+        tr{page-break-inside:avoid}
+        .nm{font-weight:700;color:#0f4d6b;width:14%}
+        .ds{color:#444;width:30%}
+        .wb{width:16%;word-break:break-all}
+        .wb a{color:#0f4d6b;text-decoration:none}
+        .pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:10px;font-weight:700;color:#fff}
+        @media print{.hint{display:none}}
+        .hint{background:#eff6ff;border:1px solid #bfdbfe;padding:8px 12px;border-radius:6px;font-size:12px;margin-bottom:14px}
+      </style></head><body>
+      <div class="hint">Use your browser's print dialog (it should open automatically) and choose <strong>“Save as PDF”</strong> as the destination.</div>
+      <h1>U.K. Drug Discovery Employers</h1>
+      <div class="meta">
+        <strong>${rows.length}</strong> employer site${rows.length===1?'':'s'} &nbsp;·&nbsp;
+        Filters — ${esc(activeFilterSummary())} &nbsp;·&nbsp;
+        Generated ${esc(new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}))}
+      </div>
+      <table>
+        <thead><tr>
+          <th>Name</th><th>Sector</th><th>Disciplines</th><th>Location</th><th>Description</th><th>Website</th>
+        </tr></thead>
+        <tbody>${bodyRows}</tbody>
+      </table>
+      <script>window.onload=function(){setTimeout(function(){window.print();},250);};<\/script>
+      </body></html>`;
+
+    const w = window.open('', '_blank');
+    if(!w){ alert('Please allow pop-ups to export as PDF.'); return; }
+    w.document.open(); w.document.write(html); w.document.close();
+  }
+
+  // Legend
+  const legend=L.control({position:'bottomright'});
+  legend.onAdd=function(){
+    const div=L.DomUtil.create('div','legend');
+    let html='<div class="legend-title">Sector</div>';
+    for(const [s,c] of Object.entries(SECTOR_COLORS)){
+      html+=`<div class="legend-item"><span class="legend-dot" style="background:${c}"></span>${prettySector(s)}</div>`;
+    }
+    div.innerHTML=html;
+    return div;
+  };
+  legend.addTo(map);
+</script>
+</body>
+</html>

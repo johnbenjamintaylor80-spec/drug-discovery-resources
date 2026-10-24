@@ -1,0 +1,5 @@
+{
+  "webhook_url": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL",
+  "site_url": "https://drug-discovery-resources.web.app/medchem-webinars-viewer.html",
+  "channel_mention": ""
+}

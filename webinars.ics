@@ -1,0 +1,694 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Drug Discovery Resources//Med Chem Webinars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Free Med Chem & Drug Discovery Webinars
+X-WR-CALDESC:Curated schedule of free webinars, symposia, and flash talks in medicinal chemistry, computational chemistry, and drug discovery.
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:20261027-87faa00e1d341452@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261027T100000
+DTEND;TZID=Europe/London:20261027T110000
+SUMMARY:Your infinite program team: How AI agents are accelerating R&D
+DESCRIPTION:Free DDW-hosted\, Benchling-sponsored webinar on using AI agen
+ ts to accelerate pharma R&D programs\; separate Europe and Americas sessi
+ on times.\n\nSpeaker(s): Nicholas Larus-Stone and Clare Young (Benchling)
+ \n\nOrganiser: Drug Discovery World (DDW) / Benchling\n\nTags: Drug Disco
+ very\, Machine Learning\n\nRegistration Link: https://www.ddw-online.com/
+ new-webinar-your-infinite-program-team-how-ai-agents-are-accelerating-rd-
+ 44057-202610/\n\n(Times shown in London local time. Check registration pa
+ ge to confirm details.)
+URL:https://www.ddw-online.com/new-webinar-your-infinite-program-team-how-
+ ai-agents-are-accelerating-rd-44057-202610/
+ORGANIZER;CN=Drug Discovery World (DDW) / Benchling:mailto:noreply@drugdis
+ coveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261027-eb24ce52ad5adff8@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261027T140000
+DTEND;TZID=Europe/London:20261027T150000
+SUMMARY:The Road to First-in-Human\, Part 2: Confidence Before the First D
+ ose
+DESCRIPTION:Second part of the three-part series\, focused on building con
+ fidence in dose-selection decisions ahead of first-in-human trials.\n\nSp
+ eaker(s): Kevin Hershberger\, Colin Callaghan\, Marc Presler (Certara)\n\
+ nOrganiser: Certara\n\nTags: DMPK\, Drug Discovery\n\nRegistration Link: 
+ https://www.certara.com/webinar/the-road-to-first-in-human-model-informed
+ -decisions-from-discovery-to-first-dose/\n\n(Times shown in London local 
+ time. Check registration page to confirm details.)
+URL:https://www.certara.com/webinar/the-road-to-first-in-human-model-infor
+ med-decisions-from-discovery-to-first-dose/
+ORGANIZER;CN=Certara:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261027-65599a36ddb8e486@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Effect of PFAS Regulation on High Value Chemical Manufacturing
+DESCRIPTION:Live Zoom symposium with five speakers on the regulatory impac
+ t of PFAS restrictions on high-value/pharma chemical manufacturing\, plus
+  panel discussion. Cost not stated on the registration page\; RSC PCTG we
+ binars are routinely free.\n\nSpeaker(s): Michael Kilkelly (Biopharmchem 
+ Ireland)\, Ian Cousins (Stockholm University)\, Matt Osborne (AstraZeneca
+ )\, Ed Latter (DEFRA)\, Martyn Shenton (Blue Frog Scientific)\n\nOrganise
+ r: RSC Process Chemistry and Technology Group (PCTG)\n\nTags: Process Che
+ mistry\, Organic Chemistry\n\nRegistration Link: https://eu01web.zoom.us/
+ meeting/register/anRBsSjqS7qzDzELXFnk6Q\n\n(Times shown in London local t
+ ime. Check registration page to confirm details.)
+URL:https://eu01web.zoom.us/meeting/register/anRBsSjqS7qzDzELXFnk6Q
+ORGANIZER;CN=RSC Process Chemistry and Technology Group (PCTG):mailto:nore
+ ply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261028-0d74d9a2ef4a484e@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261028T143000
+DTEND;TZID=Europe/London:20261028T153000
+SUMMARY:Automated X-Ray Fragment and Ligand Screening for Therapeutic Inno
+ vation in Infection Biology
+DESCRIPTION:Covers fully automated\, large-scale X-ray fragment/ligand scr
+ eening methods for target validation and structure-based design of small-
+ molecule inhibitors\, with a focus on infection biology.\n\nSpeaker(s): J
+ osé Márquez (EMBL Grenoble)\n\nOrganiser: EMBL-EBI\n\nTags: Drug Design
+ \, Biophysics\, AMR\n\nRegistration Link: https://www.ebi.ac.uk/training/
+ events/automated-x-ray-fragment-and-ligand-screening-therapeutic-discover
+ y-infection-biology/\n\n(Times shown in London local time. Check registra
+ tion page to confirm details.)
+URL:https://www.ebi.ac.uk/training/events/automated-x-ray-fragment-and-lig
+ and-screening-therapeutic-discovery-infection-biology/
+ORGANIZER;CN=EMBL-EBI:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261028-90d571e0c2b1f90c@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261028T150000
+DTEND;TZID=Europe/London:20261028T160000
+SUMMARY:Advances and challenges in cell & gene therapies
+DESCRIPTION:Advances and challenges in cell and gene therapy: lessons for 
+ advancing cell therapies in rare disease\, in vivo CAR-T\, and TIL therap
+ ies for solid tumours. Free\, live + on-demand.\n\nSpeaker(s): Hans Scham
+ bye (CEO\, BOOST Pharma)\; Lucas Arruda (CSO\, CuraCell)\; Brandon Cienie
+ wicz (Director R&D\, CERo Therapeutics)\n\nOrganiser: Drug Discovery Worl
+ d (DDW)\, supported by Bio-Techne\n\nTags: Drug Discovery\, Oncology\, Bi
+ ology\n\nRegistration Link: https://cYgDq04.na1.hubspotlinks.com/Ctc/OQ+1
+ 13/cYgDq04/VVQWP23-HdJjW1grqC75wbCB7W6TYKFS5VMR63N5SJSm03lcq-W6N1vHY6lZ3n
+ YW4y3-sr4N--2pN1hdp0hGPMpmN3H5gZ3srf9XVf5WBn18K7PsW3R69sq7NRf3vN2lrP1Q654
+ tnW2dBn6R37ScD0W40zBgr85_VG1VH_78W2LFb8yW31trBm7ND4FBW9lpdwl4BR9wNW98GhMm
+ 8VV2zsW4BKP2g7yn1cHN9c1dRTSlbwSN6zzqqfLJ53bW3fGrB83YwCFJW4hmWVT3nqBrWW6lL
+ L6T4Rsk73N3-wgbBnY19XW3GZ1w927w1pdN2BB5KpL0qPdW3rSKXG2bZrYjf6fq96s04\n\n(
+ Times shown in London local time. Check registration page to confirm deta
+ ils.)
+URL:https://cYgDq04.na1.hubspotlinks.com/Ctc/OQ+113/cYgDq04/VVQWP23-HdJjW1
+ grqC75wbCB7W6TYKFS5VMR63N5SJSm03lcq-W6N1vHY6lZ3nYW4y3-sr4N--2pN1hdp0hGPMp
+ mN3H5gZ3srf9XVf5WBn18K7PsW3R69sq7NRf3vN2lrP1Q654tnW2dBn6R37ScD0W40zBgr85_
+ VG1VH_78W2LFb8yW31trBm7ND4FBW9lpdwl4BR9wNW98GhMm8VV2zsW4BKP2g7yn1cHN9c1dR
+ TSlbwSN6zzqqfLJ53bW3fGrB83YwCFJW4hmWVT3nqBrWW6lLL6T4Rsk73N3-wgbBnY19XW3GZ
+ 1w927w1pdN2BB5KpL0qPdW3rSKXG2bZrYjf6fq96s04
+ORGANIZER;CN=Drug Discovery World (DDW)\, supported by Bio-Techne:mailto:n
+ oreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-c35c2c379a8026f8@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261029T010000
+DTEND;TZID=Europe/London:20261029T020000
+SUMMARY:Application of PBPK Modeling Tools in Biopharmaceutics
+DESCRIPTION:Free Certara webinar on applying PBPK modelling tools to bioph
+ armaceutics questions\, timed for the Japan/APAC audience.\n\nOrganiser: 
+ Certara\n\nTags: DMPK\, ADMET\n\nRegistration Link: https://www.certara.c
+ om/webinar/application-of-pbpk-modeling-tools-in-biopharmaceutics/\n\n(Ti
+ mes shown in London local time. Check registration page to confirm detail
+ s.)
+URL:https://www.certara.com/webinar/application-of-pbpk-modeling-tools-in-
+ biopharmaceutics/
+ORGANIZER;CN=Certara:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-f5b2d51776117827@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261029T090000
+DTEND;TZID=Europe/London:20261029T100000
+SUMMARY:Webinar: Getting More From Your Cryo-EM Data
+DESCRIPTION:OpenEye webinar on extracting more structural insight from cry
+ o-EM data using the OpenEye CMS Structural Biology Floes in Orion®\, whi
+ ch combine weighted ensemble molecular dynamics with real-space compariso
+ n to experimental density. Covers simulation-based structure fitting acro
+ ss heterogeneous maps\, PCA-based conformational landscape exploration (K
+ RAS-SOS and HER2 case studies)\, and going from map to ligand-bound struc
+ ture with FLYNN for cryo-EM.\n\nSpeaker(s): David Wych\, Ph.D. (Scientifi
+ c Developer II\, Target Exploration\, OpenEye)\n\nOrganiser: OpenEye Scie
+ ntific (Cadence Molecular Sciences)\n\nTags: Computational Chemistry\, Pr
+ otein Science\, Biophysics\, Drug Design\n\nRegistration Link: https://ww
+ w.eyesopen.com/webinars/upcoming/webinar-getting-more-from-your-cryo-em-d
+ ata\n\n(Times shown in London local time. Check registration page to conf
+ irm details.)
+URL:https://www.eyesopen.com/webinars/upcoming/webinar-getting-more-from-y
+ our-cryo-em-data
+ORGANIZER;CN=OpenEye Scientific (Cadence Molecular Sciences):mailto:norepl
+ y@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-0e3907f910daef07@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261029T150000
+DTEND;TZID=Europe/London:20261029T160000
+SUMMARY:Improving the predictive power of GPCR assays: Revealing hidden ph
+ armacology
+DESCRIPTION:Free. Same webinar reported last week under the title 'Tuning 
+ GPCR system sensitivity' — DDW has since re-promoted it under this new 
+ title. Explores 'functional volume control' to reveal true ligand affinit
+ y/efficacy at GPCRs.\n\nSpeaker(s): Dr Terry Kenakin (UNC School of Medic
+ ine\, Chapel Hill)\n\nOrganiser: Drug Discovery World (DDW)\, supported b
+ y Eurofins DiscoverX\n\nTags: Drug Discovery\, Biology\, Protein Science\
+ n\nRegistration Link: https://www.ddw-online.com/improving-the-predictive
+ -power-of-gpcr-assays-revealing-hidden-pharmacology-43971-202609/\n\n(Tim
+ es shown in London local time. Check registration page to confirm details
+ .)
+URL:https://www.ddw-online.com/improving-the-predictive-power-of-gpcr-assa
+ ys-revealing-hidden-pharmacology-43971-202609/
+ORGANIZER;CN=Drug Discovery World (DDW)\, supported by Eurofins DiscoverX:
+ mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-435eba434b9d9a4c@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261029T150000
+DTEND;TZID=Europe/London:20261029T160000
+SUMMARY:Design Better Routes\, Connect Smarter Workflows: Introducing SYNT
+ HIA® for Process Chemistry
+DESCRIPTION:Free. SYNTHIA® Retrosynthesis Software for early route scouti
+ ng in process chemistry\, plus an introduction to SYNTHIA® Agentic AI.\n
+ \nSpeaker(s): Dr Angelo Lanzilotto\, Merck KGaA\, Darmstadt\n\nOrganiser:
+  Scientific Update / Merck KGaA\n\nTags: Process Chemistry\, Organic Chem
+ istry\, Machine Learning\n\nRegistration Link: https://www.scientificupda
+ te.com/webinars/design-better-routes-connect-smarter-workflows-introducin
+ g-synthia-for-process-chemistry/\n\n(Times shown in London local time. Ch
+ eck registration page to confirm details.)
+URL:https://www.scientificupdate.com/webinars/design-better-routes-connect
+ -smarter-workflows-introducing-synthia-for-process-chemistry/
+ORGANIZER;CN=Scientific Update / Merck KGaA:mailto:noreply@drugdiscoveryre
+ sources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-6c03cada75814046@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261029T150000
+DTEND;TZID=Europe/London:20261029T160000
+SUMMARY:Accelerating Synthetic Biology and Microbial Screening with Acoust
+ ic Liquid Handling
+DESCRIPTION:Free SLAS sponsored webinar on using acoustic liquid handling 
+ to speed up synthetic biology strain engineering and microbial screening 
+ workflows.\n\nSpeaker(s): Paola Randazzo\, PhD (Toulouse White Biotechnol
+ ogy)\n\nOrganiser: SLAS\n\nTags: Biology\, Drug Discovery\n\nRegistration
+  Link: https://us02web.zoom.us/webinar/register/1317891467578/WN_HLWGmx3G
+ SYi_pDMeZzF5Gg\n\n(Times shown in London local time. Check registration p
+ age to confirm details.)
+URL:https://us02web.zoom.us/webinar/register/1317891467578/WN_HLWGmx3GSYi_
+ pDMeZzF5Gg
+ORGANIZER;CN=SLAS:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-29b1e31d0ccaaab7@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261029T150000
+DTEND;TZID=Europe/London:20261029T160000
+SUMMARY:Drug Hunter Flash Talk: Hit-to-Lead in a Single Iteration: Compres
+ sing the Early Drug Discovery Timeline
+DESCRIPTION:In this Flash Talk\, Rebecca Paul\, VP\, Head of Drug Design a
+ t Isomorphic Labs\, will share how the Isomorphic Labs Drug Design Engine
+  (IsoDDE) can collapse early discovery to hit-to-lead in a single design 
+ round. Through a case study highlighting agent-first workflows\, she will
+  demonstrate how IsoDDE can be leveraged to jump straight to hit-to-lead-
+ like chemical matter in one step.\n\nSpeaker(s): Rebecca Paul\, Ph.D.\n\n
+ Organiser: Drug Hunter\n\nTags: Drug Discovery\, Medicinal Chemistry\, Dr
+ ug Design\n\nRegistration Link: https://us02web.zoom.us/webinar/register/
+ WN_EBAj_CQpQZiw2WzoPUJ5FQ\n\n(Times shown in London local time. Check reg
+ istration page to confirm details.)
+URL:https://us02web.zoom.us/webinar/register/WN_EBAj_CQpQZiw2WzoPUJ5FQ
+ORGANIZER;CN=Drug Hunter:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-0fb86b13528df59a@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261029T183000
+DTEND;TZID=Europe/London:20261029T193000
+SUMMARY:ACS MEDI Webinar: Macrocycles and Peptides
+DESCRIPTION:Free virtual ACS Division of Medicinal Chemistry webinar on cu
+ tting-edge macrocycle and peptide research\, open to academic\, industry 
+ and student attendees at no cost.\n\nSpeaker(s): Gaurav Bhardwaj (Univers
+ ity of Washington)\, Petr Vachal (Merck)\n\nOrganiser: American Chemical 
+ Society (ACS MEDI)\n\nTags: Peptides\, Medicinal Chemistry\, Chemical Bio
+ logy\n\nRegistration Link: https://www.acsmediwebinars.org/registration\n
+ \n(Times shown in London local time. Check registration page to confirm d
+ etails.)
+URL:https://www.acsmediwebinars.org/registration
+ORGANIZER;CN=American Chemical Society (ACS MEDI):mailto:noreply@drugdisco
+ veryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261030-7e02f061d63fdd1d@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261030T150000
+DTEND;TZID=Europe/London:20261030T160000
+SUMMARY:Green Flow Chemistry
+DESCRIPTION:Reviews the safety and scalability advantages of continuous fl
+ ow chemistry for high-hazard transformations (reactive gases\, exothermic
+  organometallics\, ozonations\, fluorinations\, photochemistry)\, includi
+ ng commercialisation at multi-ton scale.\n\nSpeaker(s): Dr Johannes Platz
+ ek (Apeloa)\n\nOrganiser: Scientific Update (sponsored by Apeloa)\n\nTags
+ : Process Chemistry\, Organic Chemistry\n\nRegistration Link: https://dkd
+ hMj04.eu1.hubspotlinks.com/Ctc/RN+113/dkdhMj04/VW-pht92-F31W18sGHn5Gc5kbW
+ 31NlPp5TG5MCN8pR4B45n4LbW50kH_H6lZ3nzN1KswVzLzJXsW74rHgQ8mnxfkW7t-BCt3q2K
+ JxW87ZHf16CdmqpW89DhN16zCkCqW7HSNTp3YCFptW8n5HWY2bPVWtW6N7Krv526HTZW4JVj5
+ 72rBSpPW6frBmq3PK3DgW3mDDG38ZMpPYW7rN08Y5Jd4rsW6yBJG77C_-DXW2yRG3x9j-5F7N
+ 4yL1dmHbhsjW4rSfjS3pXCc_Vjb_z07-fsFwW4FjY8d18wHyXW6QgGkr1bfwb_W5WVT912dRs
+ VCW6k7K6_4zPg-5W65ylm173p6D-W1wT1v-95bJhjW4lYr_l5D3RK6W6YQd3f33z_PZN3ZjJ4
+ tVbpkhW6zp9By9c0pGyW4g3TD42Nh2TZW5NfwqN7xq3MhW7zQXVF6qK0gbW4nZmDH6GtGYFW1
+ -585x3kKcgYf7yfLgM04\n\n(Times shown in London local time. Check registra
+ tion page to confirm details.)
+URL:https://dkdhMj04.eu1.hubspotlinks.com/Ctc/RN+113/dkdhMj04/VW-pht92-F31
+ W18sGHn5Gc5kbW31NlPp5TG5MCN8pR4B45n4LbW50kH_H6lZ3nzN1KswVzLzJXsW74rHgQ8mn
+ xfkW7t-BCt3q2KJxW87ZHf16CdmqpW89DhN16zCkCqW7HSNTp3YCFptW8n5HWY2bPVWtW6N7K
+ rv526HTZW4JVj572rBSpPW6frBmq3PK3DgW3mDDG38ZMpPYW7rN08Y5Jd4rsW6yBJG77C_-DX
+ W2yRG3x9j-5F7N4yL1dmHbhsjW4rSfjS3pXCc_Vjb_z07-fsFwW4FjY8d18wHyXW6QgGkr1bf
+ wb_W5WVT912dRsVCW6k7K6_4zPg-5W65ylm173p6D-W1wT1v-95bJhjW4lYr_l5D3RK6W6YQd
+ 3f33z_PZN3ZjJ4tVbpkhW6zp9By9c0pGyW4g3TD42Nh2TZW5NfwqN7xq3MhW7zQXVF6qK0gbW
+ 4nZmDH6GtGYFW1-585x3kKcgYf7yfLgM04
+ORGANIZER;CN=Scientific Update (sponsored by Apeloa):mailto:noreply@drugdi
+ scoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261030-aba95f46f0099fe1@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261030T150000
+DTEND;TZID=Europe/London:20261030T160000
+SUMMARY:The Expanding Peptide Conjugate Landscape: Strategies for Complex 
+ Peptide Synthesis
+DESCRIPTION:Free live webinar on practical strategies for synthesizing com
+ plex peptide conjugates (radionuclide-drug\, peptide-drug\, antibody-pept
+ ide conjugates)\, illustrated with case studies.\n\nSpeaker(s): Dr Yuyan 
+ Chen\, Senior Director of Chemistry\, BioDuro\n\nOrganiser: Xtalks (hoste
+ d by BioDuro)\n\nTags: Peptides\, ADC\, Organic Chemistry\n\nRegistration
+  Link: https://xtalks.com/webinars/the-expanding-peptide-conjugate-landsc
+ ape-strategies-for-complex-peptide-synthesis/\n\n(Times shown in London l
+ ocal time. Check registration page to confirm details.)
+URL:https://xtalks.com/webinars/the-expanding-peptide-conjugate-landscape-
+ strategies-for-complex-peptide-synthesis/
+ORGANIZER;CN=Xtalks (hosted by BioDuro):mailto:noreply@drugdiscoveryresour
+ ces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261103-a5cc701a95b2765e@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261103T130000
+DTEND;TZID=Europe/London:20261103T170000
+SUMMARY:BMCS Hot Topics: AI in Drug Discovery 2026 (£)
+DESCRIPTION:Half-day virtual RSC BMCS meeting on AI-driven drug discovery\
+ , covering target discovery\, molecular design\, protein modeling and cli
+ nical development from both industry and academic perspectives. Paid: RSC
+  member £55 / non-member £75 / student £40–£50.\n\nSpeaker(s): Kenn
+ eth Atz (Roche)\, Alex Rich (Inductive Bio)\, Andreas Bender (Khalifa Uni
+ versity)\, Astrid Stroobants (Novartis)\, Keishi Kohara (AstraZeneca)\n\n
+ Organiser: RSC / BMCS\n\nTags: Machine Learning\, Drug Discovery\, Drug D
+ esign\n\nRegistration Link: https://www.rscbmcs.org/events/hottopicsai26/
+ \n\n(Times shown in London local time. Check registration page to confirm
+  details.)
+URL:https://www.rscbmcs.org/events/hottopicsai26/
+ORGANIZER;CN=RSC / BMCS:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261103-6d09ba8521dcb2d8@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261103T133000
+DTEND;TZID=Europe/London:20261103T151500
+SUMMARY:Free Virtual Workshop: Discover New Mercury Features for Crystal O
+ ptimisation and Interaction Networks
+DESCRIPTION:Hands-on workshop on new Mercury software features for crystal
+  structure optimisation and interaction-network analysis (requires Mercur
+ y and a valid CSD licence).\n\nOrganiser: CCDC (Cambridge Crystallographi
+ c Data Centre)\n\nTags: Computational Chemistry\n\nRegistration Link: htt
+ ps://www.ccdc.cam.ac.uk/community/events/virtual-workshops/mercury-crysta
+ l-structure-optimisation-workshop/\n\n(Times shown in London local time. 
+ Check registration page to confirm details.)
+URL:https://www.ccdc.cam.ac.uk/community/events/virtual-workshops/mercury-
+ crystal-structure-optimisation-workshop/
+ORGANIZER;CN=CCDC (Cambridge Crystallographic Data Centre):mailto:noreply@
+ drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-53866b832c9572ee@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261105T150000
+DTEND;TZID=Europe/London:20261105T160000
+SUMMARY:How Do You Know You Have the Right Dose? Using Exposure-Response E
+ vidence to Justify and Defend Dose Decisions
+DESCRIPTION:Free Certara webinar on using exposure-response evidence to ju
+ stify and defend clinical dose decisions.\n\nOrganiser: Certara\n\nTags: 
+ DMPK\, Drug Discovery\n\nRegistration Link: https://www.certara.com/webin
+ ar/how-do-you-know-you-have-the-right-dose-using-exposure-response-eviden
+ ce-to-justify-and-defend-dose-decisions/\n\n(Times shown in London local 
+ time. Check registration page to confirm details.)
+URL:https://www.certara.com/webinar/how-do-you-know-you-have-the-right-dos
+ e-using-exposure-response-evidence-to-justify-and-defend-dose-decisions/
+ORGANIZER;CN=Certara:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-853d8a4ff04da0be@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261105T160000
+DTEND;TZID=Europe/London:20261105T170000
+SUMMARY:Drug Hunter Flash Talk: Lenacapavir\, a First-in-Class HIV Capsid 
+ Inhibitor for the Treatment and Prevention of HIV-1 Infection
+DESCRIPTION:Drug Hunter Flash Talk on the discovery of lenacapavir\, a fir
+ st-in-class HIV capsid inhibitor for HIV-1 treatment and prevention. Free
+ .\n\nSpeaker(s): Gediminas Brizgys\n\nOrganiser: Drug Hunter\n\nTags: Med
+ icinal Chemistry\, Drug Discovery\, Drug Design\n\nRegistration Link: htt
+ ps://us02web.zoom.us/webinar/register/WN_G0BunfSvQzi77pcOoIad8g\n\n(Times
+  shown in London local time. Check registration page to confirm details.)
+URL:https://us02web.zoom.us/webinar/register/WN_G0BunfSvQzi77pcOoIad8g
+ORGANIZER;CN=Drug Hunter:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-9f3fc5e0cb5d57ed@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261105T170000
+DTEND;TZID=Europe/London:20261105T180000
+SUMMARY:Targeted Protein Degradation Webinar Series: Extracellular Targete
+ d Protein Degradation
+DESCRIPTION:Free live Dana-Farber Targeted Protein Degradation webinar ser
+ ies talk on extracellular targeted protein degradation approaches.\n\nSpe
+ aker(s): Jim Wells (UCSF)\n\nOrganiser: Dana-Farber Cancer Institute\n\nT
+ ags: Protein Degradation\, Chemical Biology\, Biology\n\nRegistration Lin
+ k: https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ\n\n(Ti
+ mes shown in London local time. Check registration page to confirm detail
+ s.)
+URL:https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ
+ORGANIZER;CN=Dana-Farber Cancer Institute:mailto:noreply@drugdiscoveryreso
+ urces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-89a2107c77874728@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261106T130000
+DTEND;TZID=Europe/London:20261106T140000
+SUMMARY:November 2026 webinar on protein and peptide science
+DESCRIPTION:Free RSC webinar: flexizyme-enabled fluorogenic peptide chemic
+ al tools (Calder)\, and bioprocess optimisation of oxidase enzymes (Cosgr
+ ove).\n\nSpeaker(s): Dr. Ewen Calder (University of Edinburgh)\; Dr. Seba
+ stian Cosgrove (Keele University)\n\nOrganiser: Royal Society of Chemistr
+ y\n\nTags: Peptides\, Protein Science\, Chemical Biology\n\nRegistration 
+ Link: https://eu01web.zoom.us/meeting/register/Cv3yHapJSRGxAM_ywSTjtg#/re
+ gistration\n\n(Times shown in London local time. Check registration page 
+ to confirm details.)
+URL:https://eu01web.zoom.us/meeting/register/Cv3yHapJSRGxAM_ywSTjtg#/regis
+ tration
+ORGANIZER;CN=Royal Society of Chemistry:mailto:noreply@drugdiscoveryresour
+ ces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-910991a987f73065@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261106T160000
+DTEND;TZID=Europe/London:20261106T170000
+SUMMARY:Successes and Failures on the RAS Pathway
+DESCRIPTION:Dr. McCormick reflects on decades of research into RAS signall
+ ing and RAS-targeted cancer therapies\, covering both breakthroughs and s
+ etbacks in one of oncology's hardest target classes.\n\nSpeaker(s): Dr. F
+ rank McCormick\, Professor\, UCSF\n\nOrganiser: Hallmarks of Cancer Semin
+ ar Series (Brown University)\n\nTags: Oncology\, Drug Design\, Drug Disco
+ very\n\nRegistration Link: https://hallmarksofcancer.org/events\n\n(Times
+  shown in London local time. Check registration page to confirm details.)
+URL:https://hallmarksofcancer.org/events
+ORGANIZER;CN=Hallmarks of Cancer Seminar Series (Brown University):mailto:
+ noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-f05d93f49703fa4d@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261110T150000
+DTEND;TZID=Europe/London:20261110T160000
+SUMMARY:The Road to First-in-Human\, Part 3: Every Cohort Is a Decision Po
+ int
+DESCRIPTION:Third part of the series\, on using model-informed approaches 
+ to make dose-escalation decisions cohort by cohort during first-in-human 
+ trials.\n\nSpeaker(s): Kevin Hershberger\, Colin Callaghan\, Marc Presler
+  (Certara)\n\nOrganiser: Certara\n\nTags: DMPK\, Drug Discovery\n\nRegist
+ ration Link: https://www.certara.com/webinar/the-road-to-first-in-human-m
+ odel-informed-decisions-from-discovery-to-first-dose/\n\n(Times shown in 
+ London local time. Check registration page to confirm details.)
+URL:https://www.certara.com/webinar/the-road-to-first-in-human-model-infor
+ med-decisions-from-discovery-to-first-dose/
+ORGANIZER;CN=Certara:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-d29ba58da3b0047b@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261111T143000
+DTEND;TZID=Europe/London:20261111T153000
+SUMMARY:Exploring proteins in infection biology with EMBL-EBI resources
+DESCRIPTION:Hands-on demonstration of accessing protein functional and str
+ uctural data across UniProt\, EMDB\, PDBe and the AlphaFold Database\, us
+ ing influenza haemagglutinin as a case study for infection research and p
+ andemic preparedness.\n\nSpeaker(s): Stephanie Lo\n\nOrganiser: EMBL-EBI\
+ n\nTags: Protein Science\, Biology\, Computational Chemistry\n\nRegistrat
+ ion Link: https://www.ebi.ac.uk/training/events/exploring-proteins-infect
+ ion-biology-embl-ebi-resources/\n\n(Times shown in London local time. Che
+ ck registration page to confirm details.)
+URL:https://www.ebi.ac.uk/training/events/exploring-proteins-infection-bio
+ logy-embl-ebi-resources/
+ORGANIZER;CN=EMBL-EBI:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261117-31c1108cb116b838@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261117T150000
+DTEND;TZID=Europe/London:20261117T160000
+SUMMARY:ChemSpider Webinar 6: Data Reuse
+DESCRIPTION:Focuses on data quality\, AI-readiness\, and the value of reus
+ ing scientific and chemical data.\n\nSpeaker(s): Kathryn Cowtan (Universi
+ ty of York)\n\nOrganiser: Royal Society of Chemistry / ChemSpider\n\nTags
+ : Computational Chemistry\n\nRegistration Link: https://rsc.zoom.us/webin
+ ar/register/8017847914972/WN__XGtDTg2RkCMsMU9VS3_Kw\n\n(Times shown in Lo
+ ndon local time. Check registration page to confirm details.)
+URL:https://rsc.zoom.us/webinar/register/8017847914972/WN__XGtDTg2RkCMsMU9
+ VS3_Kw
+ORGANIZER;CN=Royal Society of Chemistry / ChemSpider:mailto:noreply@drugdi
+ scoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261117-eb5281f830741840@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261117T153000
+DTEND;TZID=Europe/London:20261117T163000
+SUMMARY:25th EFMC-YSN MedChemBioOnline
+DESCRIPTION:Free. Virtual medicinal chemistry/chemical biology webinar ser
+ ies for young scientists\; this installment's specific topic/speakers not
+  yet published.\n\nOrganiser: EFMC-YSN (European Federation for Medicinal
+  Chemistry and Chemical Biology\, Young Scientist Network)\n\nTags: Medic
+ inal Chemistry\, Chemical Biology\n\nRegistration Link: https://www.medch
+ embio.online/\n\n(Times shown in London local time. Check registration pa
+ ge to confirm details.)
+URL:https://www.medchembio.online/
+ORGANIZER;CN=EFMC-YSN (European Federation for Medicinal Chemistry and Che
+ mical Biology\, Young Scientist Network):mailto:noreply@drugdiscoveryreso
+ urces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261118-d1809933c6f09100@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261118T123000
+DTEND;TZID=Europe/London:20261118T133000
+SUMMARY:ChemCareers 2026: Salary Insights for Chemists
+DESCRIPTION:Presents RSC salary survey findings across qualification level
+ s\, sectors and career stages\, with guidance on using the data for caree
+ r planning and negotiation.\n\nOrganiser: Royal Society of Chemistry\n\nT
+ ags: Careers\n\nRegistration Link: https://www.rsc.org/events/detail/8274
+ 1/chemcareers-2026-salary-insights-for-chemists\n\n(Times shown in London
+  local time. Check registration page to confirm details.)
+URL:https://www.rsc.org/events/detail/82741/chemcareers-2026-salary-insigh
+ ts-for-chemists
+ORGANIZER;CN=Royal Society of Chemistry:mailto:noreply@drugdiscoveryresour
+ ces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261119-68193fe79e3b2b7b@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261119T170000
+DTEND;TZID=Europe/London:20261119T180000
+SUMMARY:Targeted Protein Degradation Webinar Series: Proteasomal Surveilla
+ nce & STING-Autophagy
+DESCRIPTION:Free live Dana-Farber Targeted Protein Degradation webinar ser
+ ies session on proteasomal surveillance and STING-autophagy pathway topic
+ s relevant to degrader biology.\n\nSpeaker(s): Elijah Mena (UT Southweste
+ rn)\, Will Rosencrans (NIH)\n\nOrganiser: Dana-Farber Cancer Institute\n\
+ nTags: Protein Degradation\, Chemical Biology\, Biology\n\nRegistration L
+ ink: https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ\n\n(
+ Times shown in London local time. Check registration page to confirm deta
+ ils.)
+URL:https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ
+ORGANIZER;CN=Dana-Farber Cancer Institute:mailto:noreply@drugdiscoveryreso
+ urces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261127-069f6cf749dbdff7@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261127T090000
+DTEND;TZID=Europe/London:20261127T123000
+SUMMARY:Standing Up for Science Workshop – EU (Focus) Online
+DESCRIPTION:Free live online workshop for early-career researchers on enga
+ ging with media\, policy and public debate about science. Same free serie
+ s as the UK-focus online session already on the site\, but a separate EU-
+ focus edition with its own date and registration link.\n\nOrganiser: Sens
+ e about Science\n\nTags: Careers\n\nRegistration Link: https://senseabout
+ science.org/activities/standing-up-for-science-workshop-eu-focus-online-2
+ /\n\n(Times shown in London local time. Check registration page to confir
+ m details.)
+URL:https://senseaboutscience.org/activities/standing-up-for-science-works
+ hop-eu-focus-online-2/
+ORGANIZER;CN=Sense about Science:mailto:noreply@drugdiscoveryresources.inv
+ alid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202-c4c3e6f776c422ac@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261202T123000
+DTEND;TZID=Europe/London:20261202T133000
+SUMMARY:ChemCareers 2026: Careers in Fast-Moving Consumer Goods
+DESCRIPTION:Explores the variety of chemist roles within the fast-moving c
+ onsumer goods sector through conversations with industry professionals.\n
+ \nOrganiser: Royal Society of Chemistry\n\nTags: Careers\n\nRegistration 
+ Link: https://www.rsc.org/events/detail/82742/chemcareers-2026-careers-in
+ -fast-moving-consumer-goods\n\n(Times shown in London local time. Check r
+ egistration page to confirm details.)
+URL:https://www.rsc.org/events/detail/82742/chemcareers-2026-careers-in-fa
+ st-moving-consumer-goods
+ORGANIZER;CN=Royal Society of Chemistry:mailto:noreply@drugdiscoveryresour
+ ces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-6f4cb1ebbcbcef64@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261203T170000
+DTEND;TZID=Europe/London:20261203T180000
+SUMMARY:Targeted Protein Degradation Webinar Series: CRBN Reprogramming & 
+ Degron-Degrader Interaction Mapping
+DESCRIPTION:Free live Dana-Farber Targeted Protein Degradation webinar ser
+ ies talk on CRBN reprogramming and mapping degron-degrader interactions.\
+ n\nSpeaker(s): Angel Ni & Simon Shen (Harvard)\n\nOrganiser: Dana-Farber 
+ Cancer Institute\n\nTags: Protein Degradation\, Chemical Biology\, Bioche
+ mistry\n\nRegistration Link: https://dfci.zoom.us/webinar/register/WN_m7J
+ Jaw52T8yZYt8-ykL6UQ\n\n(Times shown in London local time. Check registrat
+ ion page to confirm details.)
+URL:https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ
+ORGANIZER;CN=Dana-Farber Cancer Institute:mailto:noreply@drugdiscoveryreso
+ urces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-872a57389d14491a@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261208T160000
+DTEND;TZID=Europe/London:20261208T170000
+SUMMARY:Integrating Computational Systems Biology and Experimental NAMs fo
+ r Endometriosis Drug Development
+DESCRIPTION:Free. NIH NCATS webinar on integrating computational systems b
+ iology with experimental New Approach Methodologies (NAMs) for endometrio
+ sis drug development.\n\nSpeaker(s): Linda G. Griffith\, PhD (MIT)\n\nOrg
+ aniser: NCATS (NIH) AGM Preclinical Translational Science Webinar Series\
+ n\nTags: Drug Discovery\, Biology\n\nRegistration Link: https://sites.goo
+ gle.com/ncats.nih.gov/agm-webinar-series/registration\n\n(Times shown in 
+ London local time. Check registration page to confirm details.)
+URL:https://sites.google.com/ncats.nih.gov/agm-webinar-series/registration
+ORGANIZER;CN=NCATS (NIH) AGM Preclinical Translational Science Webinar Ser
+ ies:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-832b859c5c53d9d3@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;TZID=Europe/London:20261210T160000
+DTEND;TZID=Europe/London:20261210T170000
+SUMMARY:Drug Hunter Flash Talk: The Myricx Bio Story: From Not-For-Profit 
+ Discovery Science to Biotech Acquisition
+DESCRIPTION:Drug Hunter Flash Talk tracing the Myricx Bio story\, from not
+ -for-profit discovery science through to biotech acquisition. Free.\n\nSp
+ eaker(s): Edward Tate\n\nOrganiser: Drug Hunter\n\nTags: Drug Discovery\,
+  Chemical Biology\, Careers\n\nRegistration Link: https://us02web.zoom.us
+ /webinar/register/WN_QoeoOu4KQkinexJH03PXpw\n\n(Times shown in London loc
+ al time. Check registration page to confirm details.)
+URL:https://us02web.zoom.us/webinar/register/WN_QoeoOu4KQkinexJH03PXpw
+ORGANIZER;CN=Drug Hunter:mailto:noreply@drugdiscoveryresources.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-265658da186c522b@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Algorithmic optimisation as a tool to accelerate process developme
+ nt
+DESCRIPTION:Free(?) RSC live Zoom webinar on using algorithmic optimisatio
+ n to speed up process development.\n\nSpeaker(s): Michael Crockett (Cambr
+ ex\, US)\n\nOrganiser: Royal Society of Chemistry\n\nTags: Process Chemis
+ try\n\nRegistration Link: https://eu01web.zoom.us/meeting/register/RZKHHd
+ bhRk2EE8b_Q6XVSQ\n\n(Times shown in London local time. Check registration
+  page to confirm details.)
+URL:https://eu01web.zoom.us/meeting/register/RZKHHdbhRk2EE8b_Q6XVSQ
+ORGANIZER;CN=Royal Society of Chemistry:mailto:noreply@drugdiscoveryresour
+ ces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270223-04a9403d02ecf7fc@drugdiscoveryresources.web.app
+DTSTAMP:20261024T120526Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Innovation on the critical path: from SAR enabling chemistry to GM
+ P deliveries
+DESCRIPTION:Free(?) RSC live Zoom webinar on taking SAR-enabling chemistry
+  through to GMP deliveries.\n\nSpeaker(s): Matthieu Jouffroy (Johnson & J
+ ohnson\, Belgium)\n\nOrganiser: Royal Society of Chemistry\n\nTags: Proce
+ ss Chemistry\, Organic Chemistry\n\nRegistration Link: https://eu01web.zo
+ om.us/meeting/register/bz2wXKhVTZiWvASPzSOlCw\n\n(Times shown in London l
+ ocal time. Check registration page to confirm details.)
+URL:https://eu01web.zoom.us/meeting/register/bz2wXKhVTZiWvASPzSOlCw
+ORGANIZER;CN=Royal Society of Chemistry:mailto:noreply@drugdiscoveryresour
+ ces.invalid
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

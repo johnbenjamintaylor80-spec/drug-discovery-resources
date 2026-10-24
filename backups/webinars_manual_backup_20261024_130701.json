@@ -1,0 +1,1510 @@
+{
+  "generated": "2026-10-24",
+  "webinars": [
+    {
+      "title": "Redefining Oral and Brain-Penetrant Drug Design for PROTACs",
+      "organiser": "Drug Hunter",
+      "speakers": "Keith Hornberger",
+      "date": "2026-09-03",
+      "timeLocal": "16:00",
+      "summary": "A Flash Talk on strategies for achieving oral bioavailability and brain penetrance in PROTAC-based protein degraders, addressing the physicochemical challenges unique to bifunctional degrader design.",
+      "url": "https://drughunter.com/flashtalks",
+      "tags": [
+        "Protein Degradation",
+        "Drug Design",
+        "Medicinal Chemistry"
+      ]
+    },
+    {
+      "title": "Maximising the Impact of Your Scientific Poster",
+      "organiser": "ELRIG (Early Career Professionals)",
+      "speakers": "Jasmine Trigg (Sartorius / ELRIG ECP Workgroup), Frank Barker (AZoNetwork), Brian Hudson (University of Glasgow)",
+      "date": "2026-09-09",
+      "timeLocal": "12:30",
+      "summary": "A soft-skills webinar for early-career drug discovery scientists on designing and presenting scientific posters, avoiding common mistakes, and using digital platforms to extend a poster's visibility beyond a single conference.",
+      "url": "https://elrig.org/portfolio/maximising-the-impact-of-your-scientific-poster/",
+      "tags": [
+        "Careers",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Lessons from Recently Approved Oral Small Molecules: Dose Regimens, PK, and Safety",
+      "organiser": "Drug Hunter",
+      "speakers": "Dean Brown",
+      "date": "2026-09-10",
+      "timeLocal": "16:00",
+      "summary": "A case-study review of recently approved oral small-molecule drugs, examining how dose regimen, pharmacokinetics, and safety margins shaped their clinical success.",
+      "url": "https://drughunter.com/flashtalks",
+      "tags": [
+        "Medicinal Chemistry",
+        "DMPK",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "Is structure-based drug design and toxicology ready for ion channels and transporters?",
+      "organiser": "Schr\u00f6dinger",
+      "speakers": "Schr\u00f6dinger Science Team",
+      "date": "2026-09-10",
+      "timeLocal": "16:00",
+      "summary": "Presents findings from large-scale potency and selectivity prediction studies across clinically relevant ion channels and transporters leveraging cryo-EM structures and physics-based free energy calculations.",
+      "url": "https://www.schrodinger.com/life-science/resources/webinar/is-structure-based-drug-design-and-toxicology-ready-for-ion-channels-and-transporters/",
+      "tags": [
+        "Computational Chemistry",
+        "Drug Design",
+        "Drug Discovery",
+        "Biophysics"
+      ]
+    },
+    {
+      "title": "Standing Up for Science Workshop \u2013 UK Online",
+      "organiser": "Sense About Science (with CaSE and the Science Media Centre)",
+      "speakers": "Dr Bushra Abu-Helil (BIOME9); Dr Tina Joshi (University of Limerick); Prof. Anna Scaife (University of Manchester); Saskia Hervey (Earlham Institute); Dr Rebecca Hill (Sense about Science/CaSE); Freya Robb (Science Media Centre)",
+      "date": "2026-09-11",
+      "timeLocal": "10:00\u201313:30",
+      "summary": "Trains early-career researchers (several from biotech/molecular pathology backgrounds) in media and policy engagement and public science communication skills, alongside academic scientists and journalists.",
+      "url": "https://senseaboutscience.org/activities/standing-up-for-science-workshop-uk-focus-online/",
+      "tags": [
+        "Careers"
+      ]
+    },
+    {
+      "title": "Rethinking Protein Purification: Increase Throughput with Chromatography and Automation",
+      "organiser": "Drug Discovery World (DDW) / Cytiva",
+      "speakers": "TBC (Cytiva applications specialists)",
+      "date": "2026-09-15",
+      "timeLocal": "16:00",
+      "summary": "Covers how automation, parallel chromatography and workflow software can increase purification throughput and consistency, illustrated with an antibody purification case study.",
+      "url": "https://info.edifydigitalmedia.com/webinar-rethinking-protein-purification-how-to-increase-throughput-with-parallel-chromatography-and-automation-sept-15th-2026",
+      "tags": [
+        "Protein Science",
+        "Biochemistry",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Rethinking Industrial Chiral Manufacturing: Why Chromatography Deserves a Second Look",
+      "organiser": "Scientific Update (sponsored by Axplora)",
+      "speakers": "Laurence Pegon and Jean-Baptiste Guillermin (Axplora)",
+      "date": "2026-09-15",
+      "timeLocal": "15:00",
+      "summary": "Free webinar reviewing manufacturing-strategy options for chiral APIs and when industrial preparative chromatography is a viable, cost-competitive alternative to asymmetric synthesis or diastereoselective crystallisation.",
+      "url": "https://dkdhMj04.eu1.hubspotlinks.com/Ctc/RN+113/dkdhMj04/VWnHwT378yH7W8KH5pl2DLPqgW6rg8CD5TxBw3N6R-B-b3pyd0W95jsWP6lZ3pgW9cB_Zq3kgCd-W3BZ61r6-rF7VVrjx9Z8wzLHqW4rGmjN2NkzNrW3BN0fS8fDJ-DW4rryTB5ctkslW1GvBBl4nP_sXW27TGtk6S2WbmW94_z545C__BwW3Yjb5-3VfkhcW8VlNvF5wB_SsW8mKB8m7BhsV7W6ZXsb83D-bR_W6Zht_D4R7JLxW28sHVg2jr8PjW4n4BHt7fxHV4N6D9FjbGz4lnN5yN1VlcspwzW76s1QL6Fjf_SW78GF5n6PMkDfW1kDls397ZwdMVSyB2z448-rtVNhn4-67Y26yW8TkV7z1CcVnQW22Tj7w68v6R5W47YcvP3kRr3mW6dLtDr3DzzWfW6cv83C4bl9cxW1bY1Y330j8p-N2SKYYBWzDqzf4XHcZ204",
+      "tags": [
+        "Process Chemistry",
+        "Organic Chemistry"
+      ]
+    },
+    {
+      "title": "Advancing CNS Drug Development: Integrated Strategies Across Discovery, DMPK, and Non-Clinical Safety",
+      "organiser": "WuXi AppTec",
+      "speakers": "Mengnan Tian (WuXi AppTec), Ying Zhou (WuXi AppTec), Rui Wu (WuXi AppTec)",
+      "date": "2026-09-16",
+      "timeLocal": "16:00",
+      "summary": "Experts cover integrated preclinical strategies for CNS drug development, including target validation, brain exposure/distribution, DMPK, and non-clinical safety pharmacology from discovery through IND-enabling studies.",
+      "url": "https://connect.discoveracs.org/WuXiAppTec_CNSdrugdevelopment?partnerref=WuXiAppTec",
+      "tags": [
+        "DMPK",
+        "Neuroscience",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "AI-Guided Molecular Design: From Biological Programming to Drug Discovery",
+      "organiser": "American Chemical Society / ACS Publications",
+      "speakers": "Pranam Chatterjee (University of Pennsylvania), Alexey Zakharov (NCATS / NIH), Moderated by Jon Stokes (McMaster University)",
+      "date": "2026-09-16",
+      "timeLocal": "16:00\u201317:30",
+      "summary": "Explores how generative AI, protein language models, and automated computational workflows accelerate biologics design, ultra-large chemical space screening, and hit identification.",
+      "url": "https://www.acs.org/acs-webinars/library/ai-guided-molecular-design.html",
+      "tags": [
+        "Machine Learning",
+        "Drug Discovery",
+        "Computational Chemistry",
+        "Peptides"
+      ]
+    },
+    {
+      "title": "ChemCareers 2026: Mid-career advice for academics",
+      "organiser": "Royal Society of Chemistry",
+      "speakers": "TBC",
+      "date": "2026-09-16",
+      "timeLocal": "12:30\u201313:30",
+      "summary": "RSC careers webinar on what UK universities look for in permanent academic chemists, building visibility, and navigating promotion pathways, with insight from recently-promoted academics.",
+      "url": "https://www.rsc.org/events/detail/82738/chemcareers-2026-mid-career-advice-for-academics",
+      "tags": [
+        "Careers"
+      ]
+    },
+    {
+      "title": "From Dosimetry to Dose Decisions: How Clinical Pharmacology and Model-Informed Approaches Are Shaping TRT Development",
+      "organiser": "Certara",
+      "speakers": "Amandine Manon, Diane-Charlotte Imbs, Joshuaine Grant, Hunter Stephens, Mirjam Trame (all Certara)",
+      "date": "2026-09-16",
+      "timeLocal": "15:00\u201316:00",
+      "summary": "Panel on how dosimetry, pharmacometrics/QSP modeling, and regulatory strategy (Project Optimus alignment) combine to support dose optimization and first-in-human dose selection for targeted radionuclide therapies.",
+      "url": "https://www.certara.com/webinar/from-dosimetry-to-dose-decisions-how-clinical-pharmacology-and-model-informed-approaches-are-shaping-trt-development/",
+      "tags": [
+        "DMPK",
+        "Oncology"
+      ]
+    },
+    {
+      "title": "Regulatory Shifts Ahead: Preparing for FDA Changes and EU Pharmaceutical Reform",
+      "organiser": "BioDuro",
+      "speakers": "William Lian, Director of Filing and Regulatory Affairs, BioDuro; Miranda van Bodegom, Senior Consultant Regulatory Affairs, DADA Consultancy",
+      "date": "2026-09-16",
+      "timeLocal": "16:00",
+      "summary": "BioDuro and DADA Consultancy webinar on shifting FDA IND expectations and the proposed EU pharmaceutical reform, and how early CMC planning can help teams prepare. Free to attend.",
+      "url": "https://www.europeanpharmaceuticalreview.com/webinars/regulatory-shifts-ahead-preparing-for-eu-pharmaceutical-reform-and-fda-changes/2135954.article",
+      "tags": [
+        "Drug Discovery",
+        "Process Chemistry"
+      ]
+    },
+    {
+      "title": "Next-Gen Utrophin Modulators for DMD: Learning from Clinical Setbacks",
+      "organiser": "Drug Hunter",
+      "speakers": "Angela Russell",
+      "date": "2026-09-17",
+      "timeLocal": "16:00",
+      "summary": "A discussion of next-generation utrophin modulator design for Duchenne muscular dystrophy, drawing lessons from earlier clinical setbacks to inform improved chemical strategies.",
+      "url": "https://drughunter.com/flashtalks",
+      "tags": [
+        "Medicinal Chemistry",
+        "Drug Design",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Transitioning from Academia to Industry",
+      "organiser": "ScientifyResearch",
+      "speakers": "Judy Mielke, PhD (ScientifyResearch), G\u00fclhis Sarap Lindau (Research Funding Consultant & Coach), Dr. Aleena Baby, Dr. Jennifer Polk",
+      "date": "2026-09-17",
+      "timeLocal": "14:00",
+      "summary": "An interactive career webinar for STEM researchers (including life sciences/drug discovery) on translating an academic CV, activating a professional network, and preparing for industry interviews.",
+      "url": "https://www.scientifyresearch.org/event/transitioning-from-academia-to-industry-september-2026-webinar/",
+      "tags": [
+        "Careers"
+      ]
+    },
+    {
+      "title": "What Makes a Good ADME Study? Key Considerations for Radiolabelled and 14C Studies",
+      "organiser": "Pharmaron (DMPK Webinar 37)",
+      "speakers": "James Travers, Philip Bond, Ray Cooke (Pharmaron); Iain Shaw (Quotient Sciences)",
+      "date": "2026-09-22",
+      "timeLocal": "16:00",
+      "summary": "DMPK panel on designing radiolabelled/14C ADME studies, covering radiosynthesis feasibility, non-clinical/clinical mass balance, and clinical metabolism study parameters.",
+      "url": "https://pharmaron.zoom.us/webinar/register/4216303323801/WN_oB4VM0WyQCCkptIQ8JqqOQ",
+      "tags": [
+        "DMPK",
+        "ADMET"
+      ]
+    },
+    {
+      "title": "Selecting Rodent Models in Metabolic Disease: Aligning Model Choice with Disease Complexity",
+      "organiser": "Charles River Laboratories",
+      "speakers": "Hayley Noh, Jutta Davidson (Charles River)",
+      "date": "2026-09-22",
+      "timeLocal": "17:00",
+      "summary": "Guidance on matching rodent model choice to metabolic disease stage and complexity (diet, age, sex variables), with case-study data for experimental design.",
+      "url": "https://www.criver.com/education-training/webinar-pi-rm-selecting-rodent-models-metabolic-disease-aligning-model-choice-disease-complexity",
+      "tags": [
+        "Biology",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Unlocking Challenging Targets with Macrocycle DNA-Encoded Libraries",
+      "organiser": "X-Chem",
+      "speakers": "TBC",
+      "date": "2026-09-22",
+      "timeLocal": "16:00",
+      "summary": "Webinar on how macrocycle DNA-encoded libraries (DELs) identify novel starting points and reveal structure-activity relationships against challenging, hard-to-drug targets.",
+      "url": "https://event.on24.com/wcc/r/5238107/A1B7989B7540BB9D6055084C2C116554",
+      "tags": [
+        "Drug Discovery",
+        "Chemical Biology",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "ChemSpider Webinar 4: AI & Tools in Chemistry",
+      "organiser": "Royal Society of Chemistry / ChemSpider",
+      "speakers": "Ewa Gajewska (Merck KGaA); Alan Kenwright (Durham University)",
+      "date": "2026-09-22",
+      "timeLocal": "15:00",
+      "summary": "Part of ChemSpider's Autumn 2026 series, covering how AI and digital tools are being applied in chemistry workflows and data handling.",
+      "url": "https://rsc.zoom.us/webinar/register/5117841126683/WN_w2kwfKuYRy-LWYJ8G2kZGA",
+      "tags": [
+        "Machine Learning",
+        "Computational Chemistry"
+      ]
+    },
+    {
+      "title": "ChemCareers 2026: Applying for RSC Fellow",
+      "organiser": "Royal Society of Chemistry",
+      "speakers": "TBC",
+      "date": "2026-09-23",
+      "timeLocal": "12:30\u201313:30",
+      "summary": "RSC webinar explaining eligibility for RSC Fellow status and how to present a CV and demonstrate professional impact as a chemist.",
+      "url": "https://www.rsc.org/events/detail/82739/chemcareers-2026-applying-for-rsc-fellow",
+      "tags": [
+        "Careers"
+      ]
+    },
+    {
+      "title": "Bunsen: Where Validated Scientific Workflows Meet Agentic AI",
+      "organiser": "Schr\u00f6dinger",
+      "speakers": "Pat Lorton (CTO, Schr\u00f6dinger)",
+      "date": "2026-09-23",
+      "timeLocal": "16:00",
+      "summary": "Introduces Schr\u00f6dinger's new AI agent 'Bunsen' for setting up, running and troubleshooting multi-stage computational drug-discovery workflows without manual command-line setup.",
+      "url": "https://www.schrodinger.com/life-science/resources/webinar/bunsen-where-validated-scientific-workflows-meet-agentic-ai/",
+      "tags": [
+        "Machine Learning",
+        "Computational Chemistry",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Reduce ADC Conjugation Risk with Consistent Antibody Quality",
+      "organiser": "Xtalks",
+      "speakers": "Dave Briggs (Avid Bioservices)",
+      "date": "2026-09-24",
+      "timeLocal": "17:00",
+      "summary": "Examines how consistent antibody quality across cell line development, purification, and scale-up reduces conjugation variability and supports predictable ADC payload attachment and performance.",
+      "url": "https://xtalks.com/webinars/reduce-adc-conjugation-risk-with-consistent-antibody-quality/",
+      "tags": [
+        "ADC",
+        "Drug Discovery",
+        "Biochemistry"
+      ]
+    },
+    {
+      "title": "Chemical Rewiring of Biological Circuits for Cancer Therapy",
+      "organiser": "Drug Hunter",
+      "speakers": "Georg Winter",
+      "date": "2026-09-24",
+      "timeLocal": "16:00",
+      "summary": "A talk on using small-molecule chemistry to rewire disease-relevant biological circuits, with a focus on targeted protein degradation approaches for cancer therapy.",
+      "url": "https://drughunter.com/flashtalks",
+      "tags": [
+        "Chemical Biology",
+        "Protein Degradation",
+        "Oncology"
+      ]
+    },
+    {
+      "title": "Alkynes in Organic Synthesis",
+      "organiser": "Thieme Group / Synlett (via Cassyni)",
+      "speakers": "Johannes Teichert, Manuel van Gemmeren (chair), Gwilherm Evano, Antonio M. Echavarren",
+      "date": "2026-09-24",
+      "timeLocal": "13:00",
+      "summary": "Showcases modern synthetic methodologies involving alkynes, including copper hydride catalysis coupling reactions, the unique reactivity of ynamides, and the generation and synthetic applications of gold(I) carbene intermediates.",
+      "url": "https://cassyni.com/events/L6DfXkciFsPBzY5m7TgPS5",
+      "tags": [
+        "Organic Chemistry",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Tackling drug discovery challenges in cancer research",
+      "organiser": "Drug Discovery World (DDW) / Sartorius & BioIVT",
+      "speakers": "Dr Sudha Rao (CSO, Kazia Therapeutics), Karol Budzik, PhD (Vyriad Therapeutics), Lars van der Veen (CSO, iOnctura)",
+      "date": "2026-09-24",
+      "timeLocal": "15:00\u201316:00",
+      "summary": "Explores opportunities and translational hurdles in oncology drug discovery, highlighting strategies to reprogram tumor-driving biology, in vivo CAR-T therapeutic trajectories, and methods to overcome stroma-burdened and immune-resistant tumors.",
+      "url": "https://info.edifydigitalmedia.com/webinar-tackling-drug-discovery-challenges-in-cancer-research-sept-24th-2026",
+      "tags": [
+        "Drug Discovery",
+        "Oncology",
+        "Biology"
+      ]
+    },
+    {
+      "title": "Webinar: Exploring the Manufacturing Classification System (MCS) with Particle Informatics",
+      "organiser": "CCDC (Cambridge Crystallographic Data Centre)",
+      "speakers": "Andy Maloney (CCDC); Gavin Reynolds (AstraZeneca)",
+      "date": "2026-09-24",
+      "timeLocal": "16:00",
+      "summary": "Explores how particle informatics and the Manufacturing Classification System link crystallographic structure data (via the CSD) to pharmaceutical development decisions in synthesis, analytics and formulation.",
+      "url": "https://www.ccdc.cam.ac.uk/community/events/webinars/particle-informatics-pharmaceutical-development-manufacturing/",
+      "tags": [
+        "Computational Chemistry",
+        "Process Chemistry"
+      ]
+    },
+    {
+      "title": "Integrated Mechanistic Modeling Approaches in Oncology Drug Development",
+      "organiser": "Certara",
+      "speakers": "Piet van der Graaf (Certara); Amitava Mitra (Kura Oncology)",
+      "date": "2026-09-24",
+      "timeLocal": "15:00",
+      "summary": "How QSP and PBPK modeling combine to inform oncology dose justification and patient stratification, illustrated with a tipifarnib case study.",
+      "url": "https://www.certara.com/webinar/integrated-mechanistic-modeling-approaches-in-oncology-drug-development/",
+      "tags": [
+        "Computational Chemistry",
+        "Oncology",
+        "DMPK"
+      ]
+    },
+    {
+      "title": "Targeted Protein Degradation Webinar Series: DCAF11 Molecular Glue Degraders & E3 Ligase Ligand Discovery",
+      "organiser": "Dana-Farber Cancer Institute",
+      "speakers": "Hojong Yoon (MD Anderson) \u2013 DCAF11-dependent molecular glue degrader; Franziska Wachter (Dana-Farber); Michelle Estrada (AbbVie) \u2013 E3 ligase ligand discovery",
+      "date": "2026-09-24",
+      "timeLocal": "17:00",
+      "summary": "Free live Dana-Farber Targeted Protein Degradation webinar series session on a glutathionylation-activated DCAF11 molecular glue degrader and E3 ligase ligand discovery.",
+      "url": "https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ",
+      "tags": [
+        "Protein Degradation",
+        "Chemical Biology",
+        "Biochemistry"
+      ]
+    },
+    {
+      "title": "Generative AI for Structure-Based Molecular Design",
+      "organiser": "MolSoft LLC",
+      "speakers": "Andrew Orry and the MolSoft team (announced via LinkedIn; full presenter roster not otherwise published)",
+      "date": "2026-09-24",
+      "timeLocal": "17:00 (9 AM PDT)",
+      "summary": "Free live MolSoft webinar demonstrating groupGen, a structure-aware generative neural network for R-group optimization guided by 3D binding-pocket geometry, electrostatics and shape complementarity, and Ligand AIDE, an iterative de novo design workflow that grows fragments across generations using docking, RTCNN and physics-based scoring, drug-likeness and synthesizability.",
+      "url": "https://us06web.zoom.us/webinar/register/WN_qcHIZHSHS9ygVlab6uafmw#/registration",
+      "tags": [
+        "Computational Chemistry",
+        "Machine Learning",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "Advancing Metabolic Disease Drug Development: Integrated Preclinical Strategies from Discovery to IND-Enabling Studies",
+      "organiser": "WuXi AppTec",
+      "speakers": "Bin Liu (WuXi Biology/WuXi AppTec), Mengqi Zhang (WuXi AppTec)",
+      "date": "2026-09-29",
+      "timeLocal": "16:00",
+      "summary": "Covers integrated preclinical strategies for metabolic disease candidates, including DMPK and toxicology program design to meet US/EU regulatory expectations from discovery through IND-enabling studies.",
+      "url": "https://connect.discoveracs.org/WuXiAppTec_discoverytoIND?partnerref=WuXiAppTec",
+      "tags": [
+        "DMPK",
+        "Drug Discovery",
+        "ADMET"
+      ]
+    },
+    {
+      "title": "What Large Cell Panel Profiling Reveals About Your ADC",
+      "organiser": "Symeres (Oncolines)",
+      "speakers": "Janneke Melis (Oncolines/Symeres), Mandy Drossaert-Smeets, PhD (Oncolines/Symeres)",
+      "date": "2026-09-29",
+      "timeLocal": "14:00",
+      "summary": "Explores how large cell panel profiling combined with bioinformatics can identify predictive ADC response markers, improve patient selection, and generate hypotheses for payload resistance mechanisms.",
+      "url": "https://symeres.com/adc-large-cell-panel-profiling-webinar/",
+      "tags": [
+        "ADC",
+        "Oncology",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "How to Choose Your First-in-Human Dose Approach",
+      "organiser": "Certara",
+      "speakers": "Elliot Offman, Martin Beliveau, Britta Wagenhuber, Alex MacDonald (Certara)",
+      "date": "2026-09-29",
+      "timeLocal": "15:00",
+      "summary": "Practical comparison of five first-in-human dose-selection methodologies (MABEL, PK/PD, mPAD, PBPK, QSP) and a framework for matching method to molecule/program constraints.",
+      "url": "https://www.certara.com/webinar/how-to-choose-your-first-in-human-dose-approach/",
+      "tags": [
+        "DMPK",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Adaptive Chemistry Team: Accelerating Early Oncology Discovery Programs",
+      "organiser": "Royal Society of Chemistry (Process Chemistry & Technology Group)",
+      "speakers": "Liam McLean (AstraZeneca)",
+      "date": "2026-09-29",
+      "timeLocal": "14:00",
+      "summary": "AstraZeneca's Adaptive Chemistry Team describes its integrated approach to route design, high-throughput experimentation and biocatalysis to accelerate delivery of small-molecule candidates in early oncology discovery.",
+      "url": "https://www.rsc.org/events/find-an-event/adaptive-chemistry-team-accelerating-early-oncology-discovery-programs",
+      "tags": [
+        "Process Chemistry",
+        "Oncology",
+        "Organic Chemistry"
+      ]
+    },
+    {
+      "title": "The 6th Virtual ChemBioTalks 2026",
+      "organiser": "EFMC-sponsored chemical biology community event (Leiden University)",
+      "speakers": "Michelle Chang (Princeton University); Giulio Superti-Furga (CeMM & Medical University of Vienna); plus early-career flash talks",
+      "date": "2026-09-29",
+      "timeLocal": "11:00\u201317:00",
+      "summary": "Half-day virtual chemical biology conference with keynote lectures spanning sub-disciplines of chemical biology, plus flash talks selected from an abstract challenge.",
+      "url": "https://events.zoom.us/ev/Ag1AUcW3na5A41QrjNWSZWRUKyRwSHfOoiOn4IquWizCMeRiAjgh~Au5PUgcEX3eYbO5aOfQX7A2BKk8qDQ9-CyLxi0WFQ4W5fTDbz-cUwLKVZQ",
+      "tags": [
+        "Chemical Biology",
+        "Biology"
+      ]
+    },
+    {
+      "title": "Drug Discovery Innovators & Investors (DDII) Digital Forum",
+      "organiser": "Drug Discovery World (DDW), lead sponsor Curia",
+      "speakers": "TBC",
+      "date": "2026-09-30",
+      "timeLocal": "TBC",
+      "summary": "Four-session virtual forum on ecosystem collaboration, lab effectiveness, emerging modalities (cell therapy, gene editing, RNA) and investment trends in early-stage drug discovery.",
+      "url": "https://www.ddw-online.com/join-the-ddii-digital-forum-and-receive-a-certificate-of-attendance-43710-202609/",
+      "tags": [
+        "Drug Discovery",
+        "Biology"
+      ]
+    },
+    {
+      "title": "Beyond Trial and Error: Model-Informed Formulation Development in Practice",
+      "organiser": "Certara",
+      "speakers": "Siri Kalyan Chirumamilla, David B. Turner (Certara)",
+      "date": "2026-10-01",
+      "timeLocal": "15:00\u201316:00",
+      "summary": "Covers mechanistic PBPK modeling for formulation development, including pH-modifying excipients, framed around a peer-reviewed Molecular Pharmaceutics case study.",
+      "url": "https://www.certara.com/webinar/beyond-trial-and-error-model-informed-formulation-development-in-practice/",
+      "tags": [
+        "DMPK",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Improve Tau Tangle Detection with Emerging Plasma eMTBR-Tau",
+      "organiser": "Xtalks",
+      "speakers": "Thomas Karikari, PhD (University of Pittsburgh); Dr Tracy Liu (Spear Bio)",
+      "date": "2026-10-02",
+      "timeLocal": "16:00",
+      "summary": "Free. Blood-based biomarker (eMTBR-Tau) for tau tangle pathology in Alzheimer's disease \u2014 assay methodology and implications for therapeutic development. Dated today \u2014 check it hasn't already run.",
+      "url": "https://xtalks.com/webinars/improve-tau-tangle-detection-with-emerging-plasma-emtbr-tau/",
+      "tags": [
+        "Neuroscience",
+        "Biology",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Oncology Drug Development in 2026: From Scientific Innovation to Global Execution (Broadcast 1)",
+      "organiser": "Xtalks, in partnership with Syneos Health",
+      "speakers": "Catarina Ribeiro (Syneos Health); Alberto Puccini (Humanitas Cancer Center); Martin Forster (UCL); Paul Nathan (Mount Vernon Cancer Centre)",
+      "date": "2026-10-06",
+      "timeLocal": "10:00",
+      "summary": "Panel on translating emerging oncology science (precision medicine, biomarkers, AI) into scalable global clinical development strategy, informed by a pre-ESMO 2026 survey.",
+      "url": "https://xtalks.com/webinars/oncology-drug-development-in-2026-from-scientific-innovation-to-global-execution-broadcast-1/",
+      "tags": [
+        "Oncology",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Free Virtual Workshop: Investigating Crystal Structures Online with WebCSD",
+      "organiser": "CCDC (Cambridge Crystallographic Data Centre)",
+      "speakers": "TBC",
+      "date": "2026-10-06",
+      "timeLocal": "09:30\u201311:15",
+      "summary": "Hands-on, no-install-required session on searching and retrieving structural data from the Cambridge Structural Database (substructure, similarity and bibliographic searches).",
+      "url": "https://www.ccdc.cam.ac.uk/community/events/virtual-workshops/free-virtual-workshop-investigating-crystal-structures-online-with-webcsd/",
+      "tags": [
+        "Computational Chemistry"
+      ]
+    },
+    {
+      "title": "The Road to First-in-Human, Part 1: Strategy Starts at Discovery",
+      "organiser": "Certara",
+      "speakers": "Kevin Hershberger, Colin Callaghan, Marc Presler (Certara)",
+      "date": "2026-10-06",
+      "timeLocal": "15:00",
+      "summary": "First part of a three-part series on model-informed decision-making from early discovery through first-in-human dosing and dose escalation. (Repeated Oct 8, 08:00 London, for other time zones.)",
+      "url": "https://www.certara.com/webinar/the-road-to-first-in-human-model-informed-decisions-from-discovery-to-first-dose/",
+      "tags": [
+        "DMPK",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Oncology Drug Development in 2026: From Scientific Innovation to Global Execution (Broadcast 2)",
+      "organiser": "Syneos Health",
+      "speakers": "Catarina Ribeiro, MD (Syneos Health); Alberto Puccini, MD (IRCCS Humanitas Research Hospital); Martin Forster, MD (University College London); Paul Nathan, MBBS, PhD, FRCP (Mount Vernon Cancer Centre); Elena \u00c9lez, MD, PhD (Vall d'Hebron Institute of Oncology)",
+      "date": "2026-10-06",
+      "timeLocal": "17:00",
+      "summary": "Second broadcast of this Xtalks/Syneos Health series on oncology drug development, covering scientific innovation and global execution strategy across a panel of oncologists. Free to attend.",
+      "url": "https://xtalks.com/webinars/oncology-drug-development-in-2026-from-scientific-innovation-to-global-execution-broadcast-2/",
+      "tags": [
+        "Oncology",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Scaling Amidation Reactions via Flow Mechanochemistry",
+      "organiser": "GDCh \u2013 Liebig-Vereinigung f\u00fcr Organische Chemie",
+      "speakers": "C. Oliver Kappe (University of Graz)",
+      "date": "2026-10-06",
+      "timeLocal": "17:00\u201318:00 (timezone TBC, likely CEST)",
+      "summary": "Free (presumed) online webinar on scaling mechanochemical amidation/peptide bond formation to multikilogram scale using reactive extrusion and continuous bead milling; green-chemistry/solvent-reduction angle.",
+      "url": "https://gdch.app/event/scaling-amidation-reactions-via-flow-mechanochemistry-2026",
+      "tags": [
+        "Organic Chemistry",
+        "Process Chemistry"
+      ]
+    },
+    {
+      "title": "Leveraging NGS Adventitious Agent Testing: Pacira's Quality Control Strategy and Lessons Learned",
+      "organiser": "Charles River",
+      "speakers": "Po-Yi Ho, Associate Director of Analytical Development, Cell & Gene Therapies, Pacira BioSciences",
+      "date": "2026-10-06",
+      "timeLocal": "16:00",
+      "summary": "Free. Case study on how Pacira integrated next-generation sequencing for adventitious agent detection into gene therapy QC.",
+      "url": "https://www.criver.com/education-training/leveraging-ngs-adventitious-agent-testing-paciras-quality-control-strategy-and-lessons-learned",
+      "tags": [
+        "Biology",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "AI-based structural modelling of host-pathogen protein interactions",
+      "organiser": "EMBL-EBI",
+      "speakers": "Jan Kosinski",
+      "date": "2026-10-07",
+      "timeLocal": "14:30",
+      "summary": "Examines how AlphaFold and AI methods predict host-pathogen protein complex structures, why evolutionary data matters for these predictions, and improvement strategies (sampling, alignments, experimental data integration), illustrated with influenza A virus examples.",
+      "url": "https://www.ebi.ac.uk/training/events/ai-based-structural-modelling-host-pathogen-protein-interactions/",
+      "tags": [
+        "Machine Learning",
+        "Protein Science",
+        "Biophysics"
+      ]
+    },
+    {
+      "title": "Using AlphaFold Protein Models for Structure-Based Virtual Screening of Chemical Libraries",
+      "organiser": "EMBL-EBI",
+      "speakers": "Albert Ros-Lucas (Barcelona Institute for Global Health)",
+      "date": "2026-10-07",
+      "timeLocal": "10:00\u201311:00",
+      "summary": "Demonstrates applying AlphaFold structural models to structure-based drug discovery, using a Chagas disease case study relevant to neglected tropical disease drug discovery.",
+      "url": "https://embl-org.zoom.us/webinar/register/WN_TxPseWqtTRSHWylCB8wKCA",
+      "tags": [
+        "Machine Learning",
+        "Drug Design",
+        "Computational Chemistry"
+      ]
+    },
+    {
+      "title": "Unlocking DIDB In Vitro Dataset: Metabolism and Transporter Data Overview, Query Functions, and Practical Applications",
+      "organiser": "Certara",
+      "speakers": "Ichiko Petrie, Xiaolin Xu, Arne van Schanke (Certara)",
+      "date": "2026-10-07",
+      "timeLocal": "16:00",
+      "summary": "Free educational Certara webinar on searching and interpreting in vitro drug-drug interaction (metabolism and transporter) data and applying it to clinical development; part of a recurring quarterly series (further sessions Nov 4 and Dec 2, 2026).",
+      "url": "https://www.certara.com/webinar/transforming-drug-interaction-evaluation-workflows-with-didb/",
+      "tags": [
+        "DMPK",
+        "ADMET",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "AI in MIDD: From Hype to Practical Application",
+      "organiser": "Simulations Plus",
+      "speakers": "John Mondick (Incyte), Mohamed Shahin (Pfizer), Anna Kondic (BMS), Amparo de la Pe\u00f1a (Simulations Plus), Jonathan Chauvin (Simulations Plus); moderated by Viera Lukacova (Simulations Plus)",
+      "date": "2026-10-07",
+      "timeLocal": "16:00",
+      "summary": "Free cross-industry panel webinar on where AI genuinely adds value in model-informed drug development (MIDD), build/buy/partner decisions, and how pharmacometrics roles are evolving.",
+      "url": "https://www.simulations-plus.com/events/ai-in-midd-from-hype-to-practical-application/",
+      "tags": [
+        "Computational Chemistry",
+        "Machine Learning",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Lost in Translation: Nonclinical Toxicology Lessons from the IND Front Lines",
+      "organiser": "Charles River Laboratories",
+      "speakers": "Bradley Saville, PhD; Paul Baldrick, PhD; Samuel S Chuang, PhD",
+      "date": "2026-10-07",
+      "timeLocal": "16:00",
+      "summary": "Free Charles River webinar (hosted via LabRoots, CE credits available) on nonclinical toxicology lessons for IND/CTA submissions, drawn from first-in-human program case studies.",
+      "url": "https://www.labroots.com/webinar/lost-translation-nonclinical-toxicology-lessons-ind-front-lines",
+      "tags": [
+        "DMPK",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "AI in Biology Seminar | Professor James Zou",
+      "organiser": "Francis Crick Institute",
+      "speakers": "Professor James Zou",
+      "date": "2026-10-07",
+      "timeLocal": "15:00\u201316:00",
+      "summary": "Free talk in the Crick's 'AI for Biological Discovery' seminar series, open to scientists with graduate-level background.",
+      "url": "https://www.eventbrite.co.uk/e/ai-in-biology-seminar-professor-james-zou-tickets-1998477454865",
+      "tags": [
+        "Biology",
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Targeted Protein Degradation Webinar Series: Rewiring Cancer Drivers to Activate Programmed Cell Death",
+      "organiser": "Dana-Farber Cancer Institute",
+      "speakers": "Gerald Crabtree (Stanford)",
+      "date": "2026-10-08",
+      "timeLocal": "17:00",
+      "summary": "Free live Dana-Farber Targeted Protein Degradation webinar series talk on using chemically induced proximity to rewire cancer drivers and activate programmed cell death.",
+      "url": "https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ",
+      "tags": [
+        "Protein Degradation",
+        "Chemical Biology",
+        "Oncology"
+      ]
+    },
+    {
+      "title": "Whatever It Takes: Parallel Paths to Reversible and Covalent PARG Inhibitors",
+      "organiser": "GDCh Division of Medicinal Chemistry (MedChemCASES series)",
+      "speakers": "Dr Ulrich Luecking, FoRx Therapeutics",
+      "date": "2026-10-08",
+      "timeLocal": "15:00 (CET/CEST, exact timezone not stated on page)",
+      "summary": "Free live GDCh MedChemCASES webinar on parallel paths to reversible and covalent PARG inhibitors for oncology, including FORX-428, which entered clinical evaluation in 2025.",
+      "url": "https://us06web.zoom.us/webinar/register/WN_LSPWN9wMQdCAZLvwm_mVmQ",
+      "tags": [
+        "Medicinal Chemistry",
+        "Oncology",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "Drug Hunter Flash Talk: Overcoming Bioavailability Challenges in KRAS G12D Inhibitor Design",
+      "organiser": "Drug Hunter",
+      "speakers": "Alexander Sokolsky",
+      "date": "2026-10-08",
+      "timeLocal": "TBC",
+      "summary": "Free. Medicinal chemistry strategies to overcome bioavailability limitations in KRAS G12D inhibitor design.",
+      "url": "https://us02web.zoom.us/webinar/register/WN_G21mWtFqRpqLNX9g-FdtTw",
+      "tags": [
+        "Medicinal Chemistry",
+        "Oncology",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "Sponsored Webinar: Compound Storage Practices",
+      "organiser": "SLAS",
+      "speakers": "TBC",
+      "date": "2026-10-08",
+      "timeLocal": "14:00",
+      "summary": "Cost not stated. SLAS-hosted sponsored webinar on best practices for compound management/storage relevant to HTS and drug discovery labs; minimal detail published so far.",
+      "url": "https://www.slas.org/events-calendar/sponsored-webinar-compound-storage-practices/",
+      "tags": [
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "The Next Wave of ADC Innovation: Dual-Payload Bioconjugates and the Science Behind",
+      "organiser": "WuXi XDC",
+      "speakers": "Cindy Cheng (WuXi XDC)",
+      "date": "2026-10-09",
+      "timeLocal": "16:00",
+      "summary": "Covers mechanism-driven payload pairing in dual-payload ADCs to counter resistance, plus linker properties and payload release kinetics for next-generation bioconjugates.",
+      "url": "https://www.genengnews.com/multimedia/webinars/the-next-wave-of-adc-innovation-the-science-behind-dual-payload-bioconjugates/",
+      "tags": [
+        "ADC",
+        "Oncology"
+      ]
+    },
+    {
+      "title": "DMPK Webinar 38: DMPK for Monoclonal Antibodies: An Introduction to the Core Concepts",
+      "organiser": "Pharmaron",
+      "speakers": "Michael Bestwick, DMPK Director, Pharmaron",
+      "date": "2026-10-13",
+      "timeLocal": "16:00",
+      "summary": "Free. Introduction to ADME properties of monoclonal antibodies \u2014 absorption/distribution mechanisms, FcRn biology, TMDD and anti-drug antibody impacts on PK.",
+      "url": "https://www.pharmaron.com/knowledge-center/dmpk-webinar-38-monoclonal-antibodies/",
+      "tags": [
+        "DMPK",
+        "ADMET"
+      ]
+    },
+    {
+      "title": "Unlocking PTSD: From Single Cells to Improved Therapeutics",
+      "organiser": "Brain & Behavior Research Foundation",
+      "speakers": "Matthew J. Girgenti, PhD (Yale School of Medicine); moderated by Jeffrey Borenstein, MD (BBRF)",
+      "date": "2026-10-13",
+      "timeLocal": "19:00",
+      "summary": "Free. How single-cell and 3D genome organization technologies are revealing new insights into PTSD biology and potential treatments.",
+      "url": "https://bbrfoundation.org/event/unlocking-ptsd-single-cells-improved-therapeutics",
+      "tags": [
+        "Neuroscience",
+        "Biology"
+      ]
+    },
+    {
+      "title": "Where AI Creates Value in Drug Discovery",
+      "organiser": "BioPharma Dive (sponsored by Nebius)",
+      "speakers": "TBC",
+      "date": "2026-10-13",
+      "timeLocal": "19:00",
+      "summary": "Free. Panel on where AI is creating tangible value across the drug discovery process. Sponsored content \u2014 flagging in case it leans more promotional than scientific.",
+      "url": "http://resources.industrydive.com/Where-AI-Creates-Value-in-Drug-Discovery?utm_source=BP&utm_medium=Event&utm_campaign=Nebius",
+      "tags": [
+        "Drug Discovery",
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "How do parasites evade immune clearance? A structural perspective",
+      "organiser": "EMBL-EBI",
+      "speakers": "Matt Higgins",
+      "date": "2026-10-14",
+      "timeLocal": "14:30",
+      "summary": "Structural biology perspective on how parasites such as African trypanosomes and malaria-causing organisms evade immune detection through antigenic variation and surface proteins that suppress immune cells.",
+      "url": "https://www.ebi.ac.uk/training/events/how-do-parasites-evade-immune-clearance-structural-perspective/",
+      "tags": [
+        "Biology",
+        "Protein Science",
+        "Biophysics"
+      ]
+    },
+    {
+      "title": "DOC Virtual Symposium Series: Radicals/Diradicals Reactivity Prediction & Predicting Chiral Catalysts",
+      "organiser": "ACS Division of Organic Chemistry",
+      "speakers": "Robert Paton (Colorado State University); Jolene Reid (University of British Columbia)",
+      "date": "2026-10-14",
+      "timeLocal": "17:00\u201318:30",
+      "summary": "Free ACS Division of Organic Chemistry virtual symposium session, also livestreamed on YouTube: computational prediction of radical reactivity/selectivity, and predicting chiral-catalyst selectivity in asymmetric catalysis.",
+      "url": "https://www.organicdivision.org/doc-virtual-symposium-series/",
+      "tags": [
+        "Organic Chemistry",
+        "Computational Chemistry"
+      ]
+    },
+    {
+      "title": "Trusted Cheminformatics, Zero Integration Headaches: ML in Python with Chemaxon",
+      "organiser": "Certara (Chemaxon)",
+      "speakers": "Jan Christopherson, Senior Solutions Consultant, Certara Discovery Portfolio",
+      "date": "2026-10-15",
+      "timeLocal": "15:00",
+      "summary": "Free live-coding webinar demonstrating how to build a machine-learning activity-prediction model from ChEMBL data using Chemaxon's Python APIs in a Jupyter notebook.",
+      "url": "https://www.certara.com/webinar/trusted-cheminformatics-zero-integration-headaches-ml-in-python-with-chemaxon/",
+      "tags": [
+        "Machine Learning",
+        "Computational Chemistry",
+        "Medicinal Chemistry"
+      ]
+    },
+    {
+      "title": "EFMC-YSN Reviewer Academy Powered by Chemistry Europe",
+      "organiser": "EFMC Young Scientist Network / Chemistry Europe (Wiley-VCH)",
+      "speakers": "TBC (Chemistry Europe/Wiley-VCH editors)",
+      "date": "2026-10-15",
+      "timeLocal": "09:00\u201310:00 CET",
+      "summary": "Free training workshop and live Q&A teaching early-career researchers peer-review best practice in medicinal chemistry/chemical biology, including a practice manuscript review with editorial feedback. Page does not state a year for \"October 15\" \u2013 inferred 2026 from context.",
+      "url": "https://www.efmc.info/reviewer-academy",
+      "tags": [
+        "Careers",
+        "Medicinal Chemistry",
+        "Chemical Biology"
+      ]
+    },
+    {
+      "title": "Drug Hunter Flash Talk: The Sulfoximine Paradox: Understanding the Unique Physicochemical Properties of Secondary Sulfonamide Bioisosteres",
+      "organiser": "Drug Hunter",
+      "speakers": "Michael Shultz",
+      "date": "2026-10-15",
+      "timeLocal": "16:00",
+      "summary": "Free. Sulfoximines as sulfonamide bioisosteres and their distinctive physicochemical properties in medicinal chemistry design.",
+      "url": "https://us02web.zoom.us/webinar/register/WN_KCcoaiSeQS6Igy4cvimR2A",
+      "tags": [
+        "Medicinal Chemistry",
+        "Organic Chemistry",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "Interpreting High-Plex Proteomic Data: Same Questions, New Biological Layer",
+      "organiser": "LabRoots (SomaLogic proteomics webinar series, with Illumina)",
+      "speakers": "Meredith Carpenter, PhD (Illumina)",
+      "date": "2026-10-15",
+      "timeLocal": "16:00",
+      "summary": "Educational session on interpreting high-plex proteomic data \u2014 covering affinity reagents, pattern recognition, and connecting proteomics with genomics/transcriptomics. Free to attend.",
+      "url": "https://www.labroots.com/en/webinar/interpreting-high-plex-proteomic-data",
+      "tags": [
+        "Biology",
+        "Biochemistry",
+        "Protein Science"
+      ]
+    },
+    {
+      "title": "Free Virtual Workshop: Automating Protein\u2013Ligand Docking with GOLD Using the CSD Python API",
+      "organiser": "CCDC (Cambridge Crystallographic Data Centre)",
+      "speakers": "TBC",
+      "date": "2026-10-20",
+      "timeLocal": "15:30\u201317:15",
+      "summary": "Hands-on session on automating and scaling protein\u2013ligand docking workflows for drug discovery using GOLD and the CSD Python API (molecule prep, binding-site definition, docking, rescoring).",
+      "url": "https://www.ccdc.cam.ac.uk/community/events/virtual-workshops/protein-ligand-docking-csd-python-api/",
+      "tags": [
+        "Computational Chemistry",
+        "Drug Design",
+        "Protein Science"
+      ]
+    },
+    {
+      "title": "ChemSpider Webinar 5: Empowering Data Management",
+      "organiser": "Royal Society of Chemistry / ChemSpider",
+      "speakers": "Samantha Pearman-Kanza (University of Southampton); Monique Roerdink Lander and Wendy Tseng (JMP)",
+      "date": "2026-10-20",
+      "timeLocal": "15:00",
+      "summary": "Discusses strategies and tools, including JMP, for managing and organising chemical and scientific data effectively.",
+      "url": "https://rsc.zoom.us/webinar/register/4717847914630/WN_kNeTyMJfSyyJxKvehRhxDA",
+      "tags": [
+        "Computational Chemistry"
+      ]
+    },
+    {
+      "title": "Selective HDAC8 Inhibition as a Novel Therapeutic Strategy to Treat Kidney Disease",
+      "organiser": "GDCh Division of Medicinal Chemistry (MedChemCASES series)",
+      "speakers": "Donna M. Huryn, University of Pennsylvania",
+      "date": "2026-10-20",
+      "timeLocal": "15:00 (CET/CEST, exact timezone not stated on page)",
+      "summary": "Free live GDCh MedChemCASES webinar presenting a case study on selective HDAC8 inhibitors as a novel therapeutic strategy for acute kidney injury and progression to chronic kidney disease.",
+      "url": "https://us06web.zoom.us/webinar/register/WN_xUWtnUq9SV-r0aPzFOwb1Q",
+      "tags": [
+        "Medicinal Chemistry",
+        "Drug Design",
+        "Biochemistry"
+      ]
+    },
+    {
+      "title": "From Bench to IND/CTA",
+      "organiser": "PBSS",
+      "speakers": "TBC",
+      "date": "2026-10-20",
+      "timeLocal": "15:00",
+      "summary": "Cost not stated (may require PBSS membership). Overview of the translational path from bench research to IND/CTA filing.",
+      "url": "https://pbss.org/eventDetails/1061",
+      "tags": [
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Webinar - Enabling Membrane Protein CryoEM, and beyond, with Polymer Nanodiscs: A TRPML3 Case Study",
+      "organiser": "One Nucleus",
+      "speakers": "Jim Reid, Domainex",
+      "date": "2026-10-20",
+      "timeLocal": "15:30\u201316:30",
+      "summary": "Case study on using polymer nanodiscs to enable cryo-EM structural work on the membrane protein TRPML3. Free for One Nucleus member organisations; \u00a375 + VAT for non-members.",
+      "url": "https://onenucleus.com/civicrm/event/info?reset=1&id=2002",
+      "tags": [
+        "Protein Science",
+        "Biophysics",
+        "Drug Discovery"
+      ],
+      "status": "past"
+    },
+    {
+      "title": "Explore Smarter, Faster PK/PD with Phoenix",
+      "organiser": "Certara",
+      "speakers": "TBC",
+      "date": "2026-10-20",
+      "timeLocal": "15:00\u201316:00",
+      "summary": "Certara-led session on applying the Phoenix PK/PD modelling platform to speed up pharmacokinetic/pharmacodynamic analysis.",
+      "url": "https://www.certara.com/webinar/explore-smarter-faster-pk-pd-with-phoenix",
+      "tags": [
+        "DMPK",
+        "ADMET"
+      ],
+      "status": "past"
+    },
+    {
+      "title": "ChemCareers 2026: Finding and Applying for an Industry Placement/Internship",
+      "organiser": "Royal Society of Chemistry",
+      "speakers": "TBC",
+      "date": "2026-10-21",
+      "timeLocal": "12:30\u201313:30",
+      "summary": "Covers how to find chemistry internships/placements, what recruiters look for, CV and application tips, with a practical action checklist.",
+      "url": "https://www.rsc.org/events/find-an-event/chemcareers-2026-finding-and-applying-for-an-internship",
+      "tags": [
+        "Careers"
+      ]
+    },
+    {
+      "title": "Using in situ cryoET to investigate intracellular host-pathogen interactions",
+      "organiser": "EMBL-EBI",
+      "speakers": "Leonie Anton",
+      "date": "2026-10-21",
+      "timeLocal": "14:30",
+      "summary": "Covers cryo-electron tomography methods (cryoFIB milling, cryoET, cryo-CLEM) for studying how pathogens interact within host cells, focusing on apicomplexan parasites and gram-negative bacteria.",
+      "url": "https://www.ebi.ac.uk/training/events/using-situ-cryoet-investigate-intracellular-host-pathogen-interactions/",
+      "tags": [
+        "Biophysics",
+        "Protein Science",
+        "Biology"
+      ]
+    },
+    {
+      "title": "Intellectual Property (IP) for Antibody and Related Therapeutics",
+      "organiser": "PBSS",
+      "speakers": "TBC",
+      "date": "2026-10-21",
+      "timeLocal": "15:30",
+      "summary": "Free online webcast. IP strategy considerations specific to antibody and related biologic therapeutics.",
+      "url": "https://pbss.org/eventDetails/1097",
+      "tags": [
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "How Can NAMs Support Decision-making Across Drug Development?",
+      "organiser": "PBSS",
+      "speakers": "TBC",
+      "date": "2026-10-21",
+      "timeLocal": "15:45",
+      "summary": "Cost not stated (may require PBSS membership). New Approach Methodologies (NAMs) and their growing role in drug development decision-making.",
+      "url": "https://pbss.org/eventDetails/1106",
+      "tags": [
+        "Drug Discovery",
+        "ADMET"
+      ]
+    },
+    {
+      "title": "The advances driving immuno-oncology drug discovery",
+      "organiser": "Drug Discovery World (DDW), supported by Sino Biological",
+      "speakers": "TBC (panel discussion)",
+      "date": "2026-10-21",
+      "timeLocal": "15:00",
+      "summary": "Free digital summit. Explores cancer drug resistance, personalised medicine, cytotoxic therapy in the immunotherapy era, cancer vaccines, cancer-cell reprogramming and GSK-3\u03b2 inhibitors.",
+      "url": "https://www.ddw-online.com/the-advances-driving-immuno-oncology-drug-discovery-43952-202609/",
+      "tags": [
+        "Oncology",
+        "Drug Discovery",
+        "Biology"
+      ]
+    },
+    {
+      "title": "Targeted Protein Degradation Webinar Series: A Positive Selection Assay for Molecular Glue Degraders",
+      "organiser": "Dana-Farber Cancer Institute",
+      "speakers": "Michele Pagano & Muzammal Husein (NYU)",
+      "date": "2026-10-22",
+      "timeLocal": "17:00",
+      "summary": "Free live Dana-Farber Targeted Protein Degradation webinar series talk presenting a cell-based positive selection assay for target-centric identification of molecular glue degraders.",
+      "url": "https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ",
+      "tags": [
+        "Protein Degradation",
+        "Chemical Biology",
+        "Biochemistry"
+      ]
+    },
+    {
+      "title": "Drug Hunter Flash Talk: Leveraging Platform Innovation to Tackle Tough Targets",
+      "organiser": "Drug Hunter",
+      "speakers": "Andrea Weston",
+      "date": "2026-10-22",
+      "timeLocal": "16:00",
+      "summary": "Free. Platform technologies applied to difficult/undruggable target classes.",
+      "url": "https://us02web.zoom.us/webinar/register/WN_dgUMJllzSIG_vPpa3qTZ7g",
+      "tags": [
+        "Medicinal Chemistry",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Advanced chemical space exploration for the discovery of mutant-selective EGFR inhibitors",
+      "organiser": "Schr\u00f6dinger",
+      "speakers": "TBC",
+      "date": "2026-10-22",
+      "timeLocal": "TBC",
+      "summary": "Free Schr\u00f6dinger webinar on computational chemical space exploration applied to discovering mutant-selective EGFR inhibitors.",
+      "url": "https://www.schrodinger.com/life-science/resources/webinar/advanced-chemical-space-exploration-for-the-discovery-of-mutant-selective-egfr-inhibitors/",
+      "tags": [
+        "Medicinal Chemistry",
+        "Computational Chemistry",
+        "Drug Design",
+        "Oncology"
+      ]
+    },
+    {
+      "title": "Webinar: DNA-Encoded Chemistry",
+      "organiser": "BOC Sciences",
+      "speakers": "Dr. Ratmir Derda (University of Alberta)",
+      "date": "2026-10-22",
+      "timeLocal": "16:00",
+      "summary": "Free vendor-hosted webinar with an academic speaker (Prof. Derda) on DNA-encoded chemistry methods for library synthesis and screening.",
+      "url": "https://us06web.zoom.us/webinar/register/WN_ovmSa5MQTXi_vcaEQK0kjg",
+      "tags": [
+        "Chemical Biology",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Federated Learning in Drug Discovery: How Lilly TuneLab Integrates with CDD Vault",
+      "organiser": "Collaborative Drug Discovery (CDD) / Eli Lilly",
+      "speakers": "Jonathan Gilbert, PhD (Eli Lilly); Peter Gedeck, PhD (CDD)",
+      "date": "2026-10-22",
+      "timeLocal": "17:00",
+      "summary": "Technical session on Lilly TuneLab's federated-learning AI/ML models (ChemLab for small-molecule ADMET, AbLab for antibody developability) and their integration into CDD Vault.",
+      "url": "https://cddvault.zoom.us/webinar/register/WN_32JWBTLDTk2psOclyirOhQ",
+      "tags": [
+        "Machine Learning",
+        "Drug Discovery",
+        "ADMET",
+        "Protein Science"
+      ],
+      "status": "past"
+    },
+    {
+      "title": "The Road to First-in-Human, Part 2: Confidence Before the First Dose",
+      "organiser": "Certara",
+      "speakers": "Kevin Hershberger, Colin Callaghan, Marc Presler (Certara)",
+      "date": "2026-10-27",
+      "timeLocal": "14:00\u201315:00",
+      "summary": "Second part of the three-part series, focused on building confidence in dose-selection decisions ahead of first-in-human trials.",
+      "url": "https://www.certara.com/webinar/the-road-to-first-in-human-model-informed-decisions-from-discovery-to-first-dose/",
+      "tags": [
+        "DMPK",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Effect of PFAS Regulation on High Value Chemical Manufacturing",
+      "organiser": "RSC Process Chemistry and Technology Group (PCTG)",
+      "speakers": "Michael Kilkelly (Biopharmchem Ireland), Ian Cousins (Stockholm University), Matt Osborne (AstraZeneca), Ed Latter (DEFRA), Martyn Shenton (Blue Frog Scientific)",
+      "date": "2026-10-27",
+      "timeLocal": "TBC",
+      "summary": "Live Zoom symposium with five speakers on the regulatory impact of PFAS restrictions on high-value/pharma chemical manufacturing, plus panel discussion. Cost not stated on the registration page; RSC PCTG webinars are routinely free.",
+      "url": "https://eu01web.zoom.us/meeting/register/anRBsSjqS7qzDzELXFnk6Q",
+      "tags": [
+        "Process Chemistry",
+        "Organic Chemistry"
+      ]
+    },
+    {
+      "title": "Your infinite program team: How AI agents are accelerating R&D",
+      "organiser": "Drug Discovery World (DDW) / Benchling",
+      "speakers": "Nicholas Larus-Stone and Clare Young (Benchling)",
+      "date": "2026-10-27",
+      "timeLocal": "10:00 (Europe session) / 17:00 (Americas session)",
+      "summary": "Free DDW-hosted, Benchling-sponsored webinar on using AI agents to accelerate pharma R&D programs; separate Europe and Americas session times.",
+      "url": "https://www.ddw-online.com/new-webinar-your-infinite-program-team-how-ai-agents-are-accelerating-rd-44057-202610/",
+      "tags": [
+        "Drug Discovery",
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Automated X-Ray Fragment and Ligand Screening for Therapeutic Innovation in Infection Biology",
+      "organiser": "EMBL-EBI",
+      "speakers": "Jos\u00e9 M\u00e1rquez (EMBL Grenoble)",
+      "date": "2026-10-28",
+      "timeLocal": "14:30\u201315:30",
+      "summary": "Covers fully automated, large-scale X-ray fragment/ligand screening methods for target validation and structure-based design of small-molecule inhibitors, with a focus on infection biology.",
+      "url": "https://www.ebi.ac.uk/training/events/automated-x-ray-fragment-and-ligand-screening-therapeutic-discovery-infection-biology/",
+      "tags": [
+        "Drug Design",
+        "Biophysics",
+        "AMR"
+      ]
+    },
+    {
+      "title": "Advances and challenges in cell & gene therapies",
+      "organiser": "Drug Discovery World (DDW), supported by Bio-Techne",
+      "speakers": "Hans Schambye (CEO, BOOST Pharma); Lucas Arruda (CSO, CuraCell); Brandon Cieniewicz (Director R&D, CERo Therapeutics)",
+      "date": "2026-10-28",
+      "timeLocal": "15:00",
+      "summary": "Advances and challenges in cell and gene therapy: lessons for advancing cell therapies in rare disease, in vivo CAR-T, and TIL therapies for solid tumours. Free, live + on-demand.",
+      "url": "https://cYgDq04.na1.hubspotlinks.com/Ctc/OQ+113/cYgDq04/VVQWP23-HdJjW1grqC75wbCB7W6TYKFS5VMR63N5SJSm03lcq-W6N1vHY6lZ3nYW4y3-sr4N--2pN1hdp0hGPMpmN3H5gZ3srf9XVf5WBn18K7PsW3R69sq7NRf3vN2lrP1Q654tnW2dBn6R37ScD0W40zBgr85_VG1VH_78W2LFb8yW31trBm7ND4FBW9lpdwl4BR9wNW98GhMm8VV2zsW4BKP2g7yn1cHN9c1dRTSlbwSN6zzqqfLJ53bW3fGrB83YwCFJW4hmWVT3nqBrWW6lLL6T4Rsk73N3-wgbBnY19XW3GZ1w927w1pdN2BB5KpL0qPdW3rSKXG2bZrYjf6fq96s04",
+      "tags": [
+        "Drug Discovery",
+        "Oncology",
+        "Biology"
+      ]
+    },
+    {
+      "title": "ACS MEDI Webinar: Macrocycles and Peptides",
+      "organiser": "American Chemical Society (ACS MEDI)",
+      "speakers": "Gaurav Bhardwaj (University of Washington), Petr Vachal (Merck)",
+      "date": "2026-10-29",
+      "timeLocal": "18:30",
+      "summary": "Free virtual ACS Division of Medicinal Chemistry webinar on cutting-edge macrocycle and peptide research, open to academic, industry and student attendees at no cost.",
+      "url": "https://www.acsmediwebinars.org/registration",
+      "tags": [
+        "Peptides",
+        "Medicinal Chemistry",
+        "Chemical Biology"
+      ]
+    },
+    {
+      "title": "Improving the predictive power of GPCR assays: Revealing hidden pharmacology",
+      "organiser": "Drug Discovery World (DDW), supported by Eurofins DiscoverX",
+      "speakers": "Dr Terry Kenakin (UNC School of Medicine, Chapel Hill)",
+      "date": "2026-10-29",
+      "timeLocal": "15:00",
+      "summary": "Free. Same webinar reported last week under the title 'Tuning GPCR system sensitivity' \u2014 DDW has since re-promoted it under this new title. Explores 'functional volume control' to reveal true ligand affinity/efficacy at GPCRs.",
+      "url": "https://www.ddw-online.com/improving-the-predictive-power-of-gpcr-assays-revealing-hidden-pharmacology-43971-202609/",
+      "tags": [
+        "Drug Discovery",
+        "Biology",
+        "Protein Science"
+      ]
+    },
+    {
+      "title": "Design Better Routes, Connect Smarter Workflows: Introducing SYNTHIA\u00ae for Process Chemistry",
+      "organiser": "Scientific Update / Merck KGaA",
+      "speakers": "Dr Angelo Lanzilotto, Merck KGaA, Darmstadt",
+      "date": "2026-10-29",
+      "timeLocal": "15:00",
+      "summary": "Free. SYNTHIA\u00ae Retrosynthesis Software for early route scouting in process chemistry, plus an introduction to SYNTHIA\u00ae Agentic AI.",
+      "url": "https://www.scientificupdate.com/webinars/design-better-routes-connect-smarter-workflows-introducing-synthia-for-process-chemistry/",
+      "tags": [
+        "Process Chemistry",
+        "Organic Chemistry",
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Accelerating Synthetic Biology and Microbial Screening with Acoustic Liquid Handling",
+      "organiser": "SLAS",
+      "speakers": "Paola Randazzo, PhD (Toulouse White Biotechnology)",
+      "date": "2026-10-29",
+      "timeLocal": "15:00",
+      "summary": "Free SLAS sponsored webinar on using acoustic liquid handling to speed up synthetic biology strain engineering and microbial screening workflows.",
+      "url": "https://us02web.zoom.us/webinar/register/1317891467578/WN_HLWGmx3GSYi_pDMeZzF5Gg",
+      "tags": [
+        "Biology",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Application of PBPK Modeling Tools in Biopharmaceutics",
+      "organiser": "Certara",
+      "speakers": "TBC",
+      "date": "2026-10-29",
+      "timeLocal": "01:00",
+      "summary": "Free Certara webinar on applying PBPK modelling tools to biopharmaceutics questions, timed for the Japan/APAC audience.",
+      "url": "https://www.certara.com/webinar/application-of-pbpk-modeling-tools-in-biopharmaceutics/",
+      "tags": [
+        "DMPK",
+        "ADMET"
+      ]
+    },
+    {
+      "title": "Drug Hunter Flash Talk: Hit-to-Lead in a Single Iteration: Compressing the Early Drug Discovery Timeline",
+      "organiser": "Drug Hunter",
+      "speakers": "Rebecca Paul, Ph.D.",
+      "date": "2026-10-29",
+      "timeLocal": "15:00",
+      "summary": "In this Flash Talk, Rebecca Paul, VP, Head of Drug Design at Isomorphic Labs, will share how the Isomorphic Labs Drug Design Engine (IsoDDE) can collapse early discovery to hit-to-lead in a single design round. Through a case study highlighting agent-first workflows, she will demonstrate how IsoDDE can be leveraged to jump straight to hit-to-lead-like chemical matter in one step.",
+      "url": "https://us02web.zoom.us/webinar/register/WN_EBAj_CQpQZiw2WzoPUJ5FQ",
+      "tags": [
+        "Drug Discovery",
+        "Medicinal Chemistry",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "Webinar: Getting More From Your Cryo-EM Data",
+      "organiser": "OpenEye Scientific (Cadence Molecular Sciences)",
+      "speakers": "David Wych, Ph.D. (Scientific Developer II, Target Exploration, OpenEye)",
+      "date": "2026-10-29",
+      "timeLocal": "09:00",
+      "summary": "OpenEye webinar on extracting more structural insight from cryo-EM data using the OpenEye CMS Structural Biology Floes in Orion\u00ae, which combine weighted ensemble molecular dynamics with real-space comparison to experimental density. Covers simulation-based structure fitting across heterogeneous maps, PCA-based conformational landscape exploration (KRAS-SOS and HER2 case studies), and going from map to ligand-bound structure with FLYNN for cryo-EM.",
+      "url": "https://www.eyesopen.com/webinars/upcoming/webinar-getting-more-from-your-cryo-em-data",
+      "tags": [
+        "Computational Chemistry",
+        "Protein Science",
+        "Biophysics",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "Green Flow Chemistry",
+      "organiser": "Scientific Update (sponsored by Apeloa)",
+      "speakers": "Dr Johannes Platzek (Apeloa)",
+      "date": "2026-10-30",
+      "timeLocal": "15:00",
+      "summary": "Reviews the safety and scalability advantages of continuous flow chemistry for high-hazard transformations (reactive gases, exothermic organometallics, ozonations, fluorinations, photochemistry), including commercialisation at multi-ton scale.",
+      "url": "https://dkdhMj04.eu1.hubspotlinks.com/Ctc/RN+113/dkdhMj04/VW-pht92-F31W18sGHn5Gc5kbW31NlPp5TG5MCN8pR4B45n4LbW50kH_H6lZ3nzN1KswVzLzJXsW74rHgQ8mnxfkW7t-BCt3q2KJxW87ZHf16CdmqpW89DhN16zCkCqW7HSNTp3YCFptW8n5HWY2bPVWtW6N7Krv526HTZW4JVj572rBSpPW6frBmq3PK3DgW3mDDG38ZMpPYW7rN08Y5Jd4rsW6yBJG77C_-DXW2yRG3x9j-5F7N4yL1dmHbhsjW4rSfjS3pXCc_Vjb_z07-fsFwW4FjY8d18wHyXW6QgGkr1bfwb_W5WVT912dRsVCW6k7K6_4zPg-5W65ylm173p6D-W1wT1v-95bJhjW4lYr_l5D3RK6W6YQd3f33z_PZN3ZjJ4tVbpkhW6zp9By9c0pGyW4g3TD42Nh2TZW5NfwqN7xq3MhW7zQXVF6qK0gbW4nZmDH6GtGYFW1-585x3kKcgYf7yfLgM04",
+      "tags": [
+        "Process Chemistry",
+        "Organic Chemistry"
+      ]
+    },
+    {
+      "title": "The Expanding Peptide Conjugate Landscape: Strategies for Complex Peptide Synthesis",
+      "organiser": "Xtalks (hosted by BioDuro)",
+      "speakers": "Dr Yuyan Chen, Senior Director of Chemistry, BioDuro",
+      "date": "2026-10-30",
+      "timeLocal": "15:00",
+      "summary": "Free live webinar on practical strategies for synthesizing complex peptide conjugates (radionuclide-drug, peptide-drug, antibody-peptide conjugates), illustrated with case studies.",
+      "url": "https://xtalks.com/webinars/the-expanding-peptide-conjugate-landscape-strategies-for-complex-peptide-synthesis/",
+      "tags": [
+        "Peptides",
+        "ADC",
+        "Organic Chemistry"
+      ]
+    },
+    {
+      "title": "BMCS Hot Topics: AI in Drug Discovery 2026 (\u00a3)",
+      "organiser": "RSC / BMCS",
+      "speakers": "Kenneth Atz (Roche), Alex Rich (Inductive Bio), Andreas Bender (Khalifa University), Astrid Stroobants (Novartis), Keishi Kohara (AstraZeneca)",
+      "date": "2026-11-03",
+      "timeLocal": "13:00\u201317:00",
+      "summary": "Half-day virtual RSC BMCS meeting on AI-driven drug discovery, covering target discovery, molecular design, protein modeling and clinical development from both industry and academic perspectives. Paid: RSC member \u00a355 / non-member \u00a375 / student \u00a340\u2013\u00a350.",
+      "url": "https://www.rscbmcs.org/events/hottopicsai26/",
+      "tags": [
+        "Machine Learning",
+        "Drug Discovery",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "Free Virtual Workshop: Discover New Mercury Features for Crystal Optimisation and Interaction Networks",
+      "organiser": "CCDC (Cambridge Crystallographic Data Centre)",
+      "speakers": "TBC",
+      "date": "2026-11-03",
+      "timeLocal": "13:30\u201315:15",
+      "summary": "Hands-on workshop on new Mercury software features for crystal structure optimisation and interaction-network analysis (requires Mercury and a valid CSD licence).",
+      "url": "https://www.ccdc.cam.ac.uk/community/events/virtual-workshops/mercury-crystal-structure-optimisation-workshop/",
+      "tags": [
+        "Computational Chemistry"
+      ]
+    },
+    {
+      "title": "Targeted Protein Degradation Webinar Series: Extracellular Targeted Protein Degradation",
+      "organiser": "Dana-Farber Cancer Institute",
+      "speakers": "Jim Wells (UCSF)",
+      "date": "2026-11-05",
+      "timeLocal": "17:00",
+      "summary": "Free live Dana-Farber Targeted Protein Degradation webinar series talk on extracellular targeted protein degradation approaches.",
+      "url": "https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ",
+      "tags": [
+        "Protein Degradation",
+        "Chemical Biology",
+        "Biology"
+      ]
+    },
+    {
+      "title": "How Do You Know You Have the Right Dose? Using Exposure-Response Evidence to Justify and Defend Dose Decisions",
+      "organiser": "Certara",
+      "speakers": "TBC",
+      "date": "2026-11-05",
+      "timeLocal": "15:00",
+      "summary": "Free Certara webinar on using exposure-response evidence to justify and defend clinical dose decisions.",
+      "url": "https://www.certara.com/webinar/how-do-you-know-you-have-the-right-dose-using-exposure-response-evidence-to-justify-and-defend-dose-decisions/",
+      "tags": [
+        "DMPK",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Drug Hunter Flash Talk: Lenacapavir, a First-in-Class HIV Capsid Inhibitor for the Treatment and Prevention of HIV-1 Infection",
+      "organiser": "Drug Hunter",
+      "speakers": "Gediminas Brizgys",
+      "date": "2026-11-05",
+      "timeLocal": "16:00",
+      "summary": "Drug Hunter Flash Talk on the discovery of lenacapavir, a first-in-class HIV capsid inhibitor for HIV-1 treatment and prevention. Free.",
+      "url": "https://us02web.zoom.us/webinar/register/WN_G0BunfSvQzi77pcOoIad8g",
+      "tags": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Drug Design"
+      ]
+    },
+    {
+      "title": "November 2026 webinar on protein and peptide science",
+      "organiser": "Royal Society of Chemistry",
+      "speakers": "Dr. Ewen Calder (University of Edinburgh); Dr. Sebastian Cosgrove (Keele University)",
+      "date": "2026-11-06",
+      "timeLocal": "13:00\u201314:00",
+      "summary": "Free RSC webinar: flexizyme-enabled fluorogenic peptide chemical tools (Calder), and bioprocess optimisation of oxidase enzymes (Cosgrove).",
+      "url": "https://eu01web.zoom.us/meeting/register/Cv3yHapJSRGxAM_ywSTjtg#/registration",
+      "tags": [
+        "Peptides",
+        "Protein Science",
+        "Chemical Biology"
+      ]
+    },
+    {
+      "title": "Successes and Failures on the RAS Pathway",
+      "organiser": "Hallmarks of Cancer Seminar Series (Brown University)",
+      "speakers": "Dr. Frank McCormick, Professor, UCSF",
+      "date": "2026-11-06",
+      "timeLocal": "16:00",
+      "summary": "Dr. McCormick reflects on decades of research into RAS signalling and RAS-targeted cancer therapies, covering both breakthroughs and setbacks in one of oncology's hardest target classes.",
+      "url": "https://hallmarksofcancer.org/events",
+      "tags": [
+        "Oncology",
+        "Drug Design",
+        "Drug Discovery"
+      ],
+      "status": "upcoming"
+    },
+    {
+      "title": "The Road to First-in-Human, Part 3: Every Cohort Is a Decision Point",
+      "organiser": "Certara",
+      "speakers": "Kevin Hershberger, Colin Callaghan, Marc Presler (Certara)",
+      "date": "2026-11-10",
+      "timeLocal": "15:00",
+      "summary": "Third part of the series, on using model-informed approaches to make dose-escalation decisions cohort by cohort during first-in-human trials.",
+      "url": "https://www.certara.com/webinar/the-road-to-first-in-human-model-informed-decisions-from-discovery-to-first-dose/",
+      "tags": [
+        "DMPK",
+        "Drug Discovery"
+      ]
+    },
+    {
+      "title": "Exploring proteins in infection biology with EMBL-EBI resources",
+      "organiser": "EMBL-EBI",
+      "speakers": "Stephanie Lo",
+      "date": "2026-11-11",
+      "timeLocal": "14:30",
+      "summary": "Hands-on demonstration of accessing protein functional and structural data across UniProt, EMDB, PDBe and the AlphaFold Database, using influenza haemagglutinin as a case study for infection research and pandemic preparedness.",
+      "url": "https://www.ebi.ac.uk/training/events/exploring-proteins-infection-biology-embl-ebi-resources/",
+      "tags": [
+        "Protein Science",
+        "Biology",
+        "Computational Chemistry"
+      ]
+    },
+    {
+      "title": "ChemSpider Webinar 6: Data Reuse",
+      "organiser": "Royal Society of Chemistry / ChemSpider",
+      "speakers": "Kathryn Cowtan (University of York)",
+      "date": "2026-11-17",
+      "timeLocal": "15:00",
+      "summary": "Focuses on data quality, AI-readiness, and the value of reusing scientific and chemical data.",
+      "url": "https://rsc.zoom.us/webinar/register/8017847914972/WN__XGtDTg2RkCMsMU9VS3_Kw",
+      "tags": [
+        "Computational Chemistry"
+      ]
+    },
+    {
+      "title": "25th EFMC-YSN MedChemBioOnline",
+      "organiser": "EFMC-YSN (European Federation for Medicinal Chemistry and Chemical Biology, Young Scientist Network)",
+      "speakers": "TBC",
+      "date": "2026-11-17",
+      "timeLocal": "15:30",
+      "summary": "Free. Virtual medicinal chemistry/chemical biology webinar series for young scientists; this installment's specific topic/speakers not yet published.",
+      "url": "https://www.medchembio.online/",
+      "tags": [
+        "Medicinal Chemistry",
+        "Chemical Biology"
+      ]
+    },
+    {
+      "title": "ChemCareers 2026: Salary Insights for Chemists",
+      "organiser": "Royal Society of Chemistry",
+      "speakers": "TBC",
+      "date": "2026-11-18",
+      "timeLocal": "12:30\u201313:30",
+      "summary": "Presents RSC salary survey findings across qualification levels, sectors and career stages, with guidance on using the data for career planning and negotiation.",
+      "url": "https://www.rsc.org/events/detail/82741/chemcareers-2026-salary-insights-for-chemists",
+      "tags": [
+        "Careers"
+      ]
+    },
+    {
+      "title": "Targeted Protein Degradation Webinar Series: Proteasomal Surveillance & STING-Autophagy",
+      "organiser": "Dana-Farber Cancer Institute",
+      "speakers": "Elijah Mena (UT Southwestern), Will Rosencrans (NIH)",
+      "date": "2026-11-19",
+      "timeLocal": "17:00",
+      "summary": "Free live Dana-Farber Targeted Protein Degradation webinar series session on proteasomal surveillance and STING-autophagy pathway topics relevant to degrader biology.",
+      "url": "https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ",
+      "tags": [
+        "Protein Degradation",
+        "Chemical Biology",
+        "Biology"
+      ]
+    },
+    {
+      "title": "Standing Up for Science Workshop \u2013 EU (Focus) Online",
+      "organiser": "Sense about Science",
+      "speakers": "TBC",
+      "date": "2026-11-27",
+      "timeLocal": "09:00\u201312:30 (10:00\u201313:30 CET)",
+      "summary": "Free live online workshop for early-career researchers on engaging with media, policy and public debate about science. Same free series as the UK-focus online session already on the site, but a separate EU-focus edition with its own date and registration link.",
+      "url": "https://senseaboutscience.org/activities/standing-up-for-science-workshop-eu-focus-online-2/",
+      "tags": [
+        "Careers"
+      ]
+    },
+    {
+      "title": "ChemCareers 2026: Careers in Fast-Moving Consumer Goods",
+      "organiser": "Royal Society of Chemistry",
+      "speakers": "TBC",
+      "date": "2026-12-02",
+      "timeLocal": "12:30\u201313:30",
+      "summary": "Explores the variety of chemist roles within the fast-moving consumer goods sector through conversations with industry professionals.",
+      "url": "https://www.rsc.org/events/detail/82742/chemcareers-2026-careers-in-fast-moving-consumer-goods",
+      "tags": [
+        "Careers"
+      ]
+    },
+    {
+      "title": "Targeted Protein Degradation Webinar Series: CRBN Reprogramming & Degron-Degrader Interaction Mapping",
+      "organiser": "Dana-Farber Cancer Institute",
+      "speakers": "Angel Ni & Simon Shen (Harvard)",
+      "date": "2026-12-03",
+      "timeLocal": "17:00",
+      "summary": "Free live Dana-Farber Targeted Protein Degradation webinar series talk on CRBN reprogramming and mapping degron-degrader interactions.",
+      "url": "https://dfci.zoom.us/webinar/register/WN_m7JJaw52T8yZYt8-ykL6UQ",
+      "tags": [
+        "Protein Degradation",
+        "Chemical Biology",
+        "Biochemistry"
+      ]
+    },
+    {
+      "title": "Integrating Computational Systems Biology and Experimental NAMs for Endometriosis Drug Development",
+      "organiser": "NCATS (NIH) AGM Preclinical Translational Science Webinar Series",
+      "speakers": "Linda G. Griffith, PhD (MIT)",
+      "date": "2026-12-08",
+      "timeLocal": "16:00",
+      "summary": "Free. NIH NCATS webinar on integrating computational systems biology with experimental New Approach Methodologies (NAMs) for endometriosis drug development.",
+      "url": "https://sites.google.com/ncats.nih.gov/agm-webinar-series/registration",
+      "tags": [
+        "Drug Discovery",
+        "Biology"
+      ]
+    },
+    {
+      "title": "Drug Hunter Flash Talk: The Myricx Bio Story: From Not-For-Profit Discovery Science to Biotech Acquisition",
+      "organiser": "Drug Hunter",
+      "speakers": "Edward Tate",
+      "date": "2026-12-10",
+      "timeLocal": "16:00",
+      "summary": "Drug Hunter Flash Talk tracing the Myricx Bio story, from not-for-profit discovery science through to biotech acquisition. Free.",
+      "url": "https://us02web.zoom.us/webinar/register/WN_QoeoOu4KQkinexJH03PXpw",
+      "tags": [
+        "Drug Discovery",
+        "Chemical Biology",
+        "Careers"
+      ]
+    },
+    {
+      "title": "Algorithmic optimisation as a tool to accelerate process development",
+      "organiser": "Royal Society of Chemistry",
+      "speakers": "Michael Crockett (Cambrex, US)",
+      "date": "2026-12-15",
+      "timeLocal": "TBC",
+      "summary": "Free(?) RSC live Zoom webinar on using algorithmic optimisation to speed up process development.",
+      "url": "https://eu01web.zoom.us/meeting/register/RZKHHdbhRk2EE8b_Q6XVSQ",
+      "tags": [
+        "Process Chemistry"
+      ]
+    },
+    {
+      "title": "Innovation on the critical path: from SAR enabling chemistry to GMP deliveries",
+      "organiser": "Royal Society of Chemistry",
+      "speakers": "Matthieu Jouffroy (Johnson & Johnson, Belgium)",
+      "date": "2027-02-23",
+      "timeLocal": "TBC",
+      "summary": "Free(?) RSC live Zoom webinar on taking SAR-enabling chemistry through to GMP deliveries.",
+      "url": "https://eu01web.zoom.us/meeting/register/bz2wXKhVTZiWvASPzSOlCw",
+      "tags": [
+        "Process Chemistry",
+        "Organic Chemistry"
+      ]
+    }
+  ]
+}

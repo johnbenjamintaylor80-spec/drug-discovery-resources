@@ -1,0 +1,40 @@
+﻿name: Daily Placements Scanner
+
+on:
+  schedule:
+    # Run every day at 06:00 UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+jobs:
+  scan-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run daily placement scanner
+        run: |
+          python manage_placements.py update-status
+          python manage_placements.py scan
+
+      - name: Commit and push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add placements.json
+          git commit -m "Auto-update Chemistry Industrial Placements dataset [skip ci]" || echo "No changes to commit"
+          git push || echo "Nothing to push"
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        if: env.FIREBASE_SERVICE_ACCOUNT_DRUG_DISCOVERY_RESOURCES != ''
+        with:
+          repoToken: '${{ secrets.GITHUB_TOKEN }}'
+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_DRUG_DISCOVERY_RESOURCES }}'
+          channelId: live
+          projectId: drug-discovery-resources

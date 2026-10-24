@@ -1,0 +1,5092 @@
+[
+    {
+        "name": "AstraZeneca",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem",
+            "computational",
+            "dmpk",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Global R&D HQ at Granta Park \u2014 largest UK pharma site",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.astrazeneca.com",
+        "lat": 52.1785,
+        "lng": 0.137
+    },
+    {
+        "name": "AstraZeneca",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "dmpk",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Drug substance development and formulation site",
+        "city": "Macclesfield",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.astrazeneca.com",
+        "lat": 53.2599,
+        "lng": -2.128
+    },
+    {
+        "name": "AstraZeneca",
+        "sector": "pharma",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AZ London Discovery Science hub",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.astrazeneca.com",
+        "lat": 51.53,
+        "lng": -0.124
+    },
+    {
+        "name": "GSK",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem",
+            "computational",
+            "dmpk",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "GSK primary UK medicines discovery campus",
+        "city": "Stevenage",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.gsk.com",
+        "lat": 51.9022,
+        "lng": -0.2095
+    },
+    {
+        "name": "GSK",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Biopharmaceuticals and biologics development",
+        "city": "Ware",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.gsk.com",
+        "lat": 51.8128,
+        "lng": -0.0315
+    },
+    {
+        "name": "Pfizer",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "synth_chem",
+            "biology",
+            "biochem",
+            "dmpk",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Historic R&D site; now Sandwich BioScience hub",
+        "city": "Sandwich",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.pfizer.com",
+        "lat": 51.272,
+        "lng": 1.335
+    },
+    {
+        "name": "Pfizer",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Pfizer Rare Disease Research Unit at Granta Park",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.pfizer.com",
+        "lat": 52.196,
+        "lng": 0.135
+    },
+    {
+        "name": "Eli Lilly",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "UK R&D and clinical operations centre",
+        "city": "Windlesham",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.lilly.com",
+        "lat": 51.3635,
+        "lng": -0.6388
+    },
+    {
+        "name": "UCB",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Immunology and neurology R&D hub",
+        "city": "Slough",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.ucb.com",
+        "lat": 51.5105,
+        "lng": -0.595
+    },
+    {
+        "name": "Roche UK",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Pharmaceutical operations and medical affairs",
+        "city": "Welwyn Garden City",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.roche.co.uk",
+        "lat": 51.8021,
+        "lng": -0.2111
+    },
+    {
+        "name": "Takeda UK",
+        "sector": "pharma",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Oncology and rare disease R&D",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.takeda.com",
+        "lat": 51.5188,
+        "lng": -0.13
+    },
+    {
+        "name": "AbbVie",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Immunology and oncology drug discovery",
+        "city": "Maidenhead",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.abbvie.com",
+        "lat": 51.5225,
+        "lng": -0.7182
+    },
+    {
+        "name": "Bristol Myers Squibb",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Oncology and immunology R&D hub",
+        "city": "Uxbridge",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.bms.com",
+        "lat": 51.546,
+        "lng": -0.48
+    },
+    {
+        "name": "MSD UK",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "UK R&D operations and drug discovery",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.msd.com",
+        "lat": 51.4933,
+        "lng": -0.1769
+    },
+    {
+        "name": "Janssen (J&J)",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Pharmaceutical R&D and development",
+        "city": "High Wycombe",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.janssen.com",
+        "lat": 51.6286,
+        "lng": -0.7486
+    },
+    {
+        "name": "Novartis",
+        "sector": "pharma",
+        "disciplines": [
+            "computational",
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Biomedical research hub at White City",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.novartis.com",
+        "lat": 51.5074,
+        "lng": -0.086
+    },
+    {
+        "name": "Boehringer Ingelheim",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "med_chem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "UK R&D and commercial operations",
+        "city": "Bracknell",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.boehringer-ingelheim.com",
+        "lat": 51.4154,
+        "lng": -0.7504
+    },
+    {
+        "name": "Sanofi",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "UK pharmaceutical R&D and commercial operations",
+        "city": "Guildford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.sanofi.com",
+        "lat": 51.236,
+        "lng": -0.57
+    },
+    {
+        "name": "Ipsen Bioinnovation",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Rare disease and oncology drug discovery at Milton Park",
+        "city": "Abingdon",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.ipsen.com",
+        "lat": 51.671,
+        "lng": -1.286
+    },
+    {
+        "name": "Jazz Pharmaceuticals",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Cannabinoid medicine research \u2014 former GW Pharma site",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.jazzpharma.com",
+        "lat": 52.197,
+        "lng": 0.133
+    },
+    {
+        "name": "Daiichi Sankyo",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Oncology ADC and cardiovascular R&D",
+        "city": "Uxbridge",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.daiichi-sankyo.eu",
+        "lat": 51.543,
+        "lng": -0.481
+    },
+    {
+        "name": "Astellas",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "med_chem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Urology, oncology and transplant medicine R&D",
+        "city": "Staines",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.astellas.com",
+        "lat": 51.432,
+        "lng": -0.507
+    },
+    {
+        "name": "Servier",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Oncology and cardiovascular R&D hub",
+        "city": "Slough",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.servier.com",
+        "lat": 51.516,
+        "lng": -0.592
+    },
+    {
+        "name": "Bayer UK",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "computational",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Pharmaceuticals and consumer health R&D",
+        "city": "Reading",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.bayer.co.uk",
+        "lat": 51.452,
+        "lng": -0.978
+    },
+    {
+        "name": "Norgine",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "GI disease drug discovery and development",
+        "city": "Uxbridge",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.norgine.com",
+        "lat": 51.549,
+        "lng": -0.475
+    },
+    {
+        "name": "Almirall",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Dermatology-focused drug discovery hub",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.almirall.com",
+        "lat": 51.514,
+        "lng": -0.108
+    },
+    {
+        "name": "Kyowa Kirin",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Antibody biologic production and R&D site",
+        "city": "Galashiels",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.kyowakirin.com",
+        "lat": 55.617,
+        "lng": -2.81
+    },
+    {
+        "name": "LEO Pharma",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Dermatology drug discovery operations",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.leo-pharma.com",
+        "lat": 51.505,
+        "lng": -0.093
+    },
+    {
+        "name": "Mitsubishi Tanabe Pharma",
+        "sector": "pharma",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "CNS and rare disease UK operations",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.mt-pharma.co.jp",
+        "lat": 51.511,
+        "lng": -0.092
+    },
+    {
+        "name": "Menarini",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Oncology and anti-infective UK R&D",
+        "city": "Weybridge",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.menarini.com",
+        "lat": 51.371,
+        "lng": -0.469
+    },
+    {
+        "name": "Recordati Rare Diseases",
+        "sector": "pharma",
+        "disciplines": [
+            "med_chem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Rare disease medicines UK operations",
+        "city": "Hemel Hempstead",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.recordati.com",
+        "lat": 51.753,
+        "lng": -0.443
+    },
+    {
+        "name": "Pierre Fabre",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Oncology and dermo-cosmetics UK R&D",
+        "city": "Guildford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.pierre-fabre.com",
+        "lat": 51.238,
+        "lng": -0.573
+    },
+    {
+        "name": "Bicycle Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Novel bicyclic peptide therapeutics for cancer",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.bicycletherapeutics.com",
+        "lat": 52.22,
+        "lng": 0.14
+    },
+    {
+        "name": "Exscientia",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "med_chem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AI-driven drug design platform",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.exscientia.ai",
+        "lat": 51.752,
+        "lng": -1.2577
+    },
+    {
+        "name": "Immunocore",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "T cell receptor therapeutics for cancer",
+        "city": "Abingdon",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.immunocore.com",
+        "lat": 51.6667,
+        "lng": -1.2833
+    },
+    {
+        "name": "Astex Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "structural_bio",
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Fragment-based drug discovery for oncology",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.astx.com",
+        "lat": 52.2053,
+        "lng": 0.11
+    },
+    {
+        "name": "Adaptimmune",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Engineered T cell therapy for cancer",
+        "city": "Abingdon",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.adaptimmune.com",
+        "lat": 51.67,
+        "lng": -1.29
+    },
+    {
+        "name": "Oxford Biomedica",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Lentiviral vector gene and cell therapy",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.oxb.com",
+        "lat": 51.76,
+        "lng": -1.24
+    },
+    {
+        "name": "OMass Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "structural_bio",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "GPCR drug discovery via mass spectrometry",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.omasstherapeutics.com",
+        "lat": 51.7616,
+        "lng": -1.2619
+    },
+    {
+        "name": "C4X Discovery",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Conformation-guided drug design",
+        "city": "Manchester",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.c4xdiscovery.com",
+        "lat": 53.48,
+        "lng": -2.23
+    },
+    {
+        "name": "Mission Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "DUB inhibitors for neurodegeneration",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.missiontherapeutics.com",
+        "lat": 52.21,
+        "lng": 0.12
+    },
+    {
+        "name": "Artios Pharma",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "DNA damage response oncology therapeutics",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.artios.com",
+        "lat": 52.205,
+        "lng": 0.13
+    },
+    {
+        "name": "Storm Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "RNA-modifying enzyme inhibitors",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.stormtherapeutics.com",
+        "lat": 52.215,
+        "lng": 0.125
+    },
+    {
+        "name": "Silence Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "RNAi therapeutics for genetic diseases",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.silence-therapeutics.com",
+        "lat": 51.52,
+        "lng": -0.08
+    },
+    {
+        "name": "Autolus Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "CAR T cell therapy for haematological cancers",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.autolus.com",
+        "lat": 51.53,
+        "lng": -0.14
+    },
+    {
+        "name": "Centessa Pharmaceuticals",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Asset-centric drug discovery portfolio",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.centessa.com",
+        "lat": 51.505,
+        "lng": -0.09
+    },
+    {
+        "name": "Amphista Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Targeted protein degradation platform",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.amphistatherapeutics.com",
+        "lat": 56.462,
+        "lng": -2.9707
+    },
+    {
+        "name": "Quell Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Engineered Treg cell therapy",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.quelltherapeutics.com",
+        "lat": 51.515,
+        "lng": -0.12
+    },
+    {
+        "name": "Sosei Heptares",
+        "sector": "biotech",
+        "disciplines": [
+            "structural_bio",
+            "med_chem",
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "GPCR structure-guided drug discovery",
+        "city": "Welwyn Garden City",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.heptares.com",
+        "lat": 51.805,
+        "lng": -0.205
+    },
+    {
+        "name": "PhoreMost",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Phenotypic screening and target discovery",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.phoremost.com",
+        "lat": 52.2,
+        "lng": 0.118
+    },
+    {
+        "name": "Nuclera",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Cell-free protein synthesis platforms",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.nuclera.com",
+        "lat": 52.208,
+        "lng": 0.122
+    },
+    {
+        "name": "Redx Pharma",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Oncology and fibrosis drug discovery platform",
+        "city": "Macclesfield",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.redxpharma.com",
+        "lat": 53.268,
+        "lng": -2.135
+    },
+    {
+        "name": "F2G",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Antifungal drug discovery for invasive infections",
+        "city": "Manchester",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.f2g.com",
+        "lat": 53.47,
+        "lng": -2.235
+    },
+    {
+        "name": "Crescendo Biologics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Humabody T cell engagers for oncology",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.crescendobio.com",
+        "lat": 52.2,
+        "lng": 0.132
+    },
+    {
+        "name": "Orchard Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Stem cell gene therapy for rare diseases",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.orchard-tx.com",
+        "lat": 51.52,
+        "lng": -0.085
+    },
+    {
+        "name": "GammaDelta Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Gamma delta T cell therapy platform",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.gdtherapeutics.com",
+        "lat": 51.512,
+        "lng": -0.11
+    },
+    {
+        "name": "e-Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "RNAi network-driven drug discovery platform",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.etherapeutics.co.uk",
+        "lat": 51.754,
+        "lng": -1.261
+    },
+    {
+        "name": "ReNeuron",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Stem cell therapy for neurological disorders",
+        "city": "Guildford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.reneuron.com",
+        "lat": 51.242,
+        "lng": -0.568
+    },
+    {
+        "name": "Microbiotica",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Microbiome medicines for cancer and inflammation",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.microbiotica.com",
+        "lat": 52.212,
+        "lng": 0.127
+    },
+    {
+        "name": "Sitryx Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Immunometabolism targets for autoimmune disease",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.sitryx.com",
+        "lat": 51.759,
+        "lng": -1.255
+    },
+    {
+        "name": "BioNTech UK",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "UK mRNA therapeutics and oncology research",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.biontech.com",
+        "lat": 52.195,
+        "lng": 0.141
+    },
+    {
+        "name": "Ochre Bio",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "RNA medicines for chronic liver disease",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.ochre-bio.com",
+        "lat": 51.756,
+        "lng": -1.262
+    },
+    {
+        "name": "Autifony Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Hearing loss and CNS disease drug discovery",
+        "city": "Stevenage",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.autifony.com",
+        "lat": 51.905,
+        "lng": -0.215
+    },
+    {
+        "name": "Kymab (Sanofi)",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Antibody therapeutics platform (Sanofi subsidiary)",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.sanofi.com",
+        "lat": 52.193,
+        "lng": 0.137
+    },
+    {
+        "name": "Talisman Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "GPCR-targeted CNS drug discovery",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.talismantx.com",
+        "lat": 52.202,
+        "lng": 0.124
+    },
+    {
+        "name": "Arecor Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Novel biologics formulation for diabetes",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.arecor.com",
+        "lat": 52.209,
+        "lng": 0.117
+    },
+    {
+        "name": "Achilles Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Personalised neoantigen T cell therapy",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.achillestx.com",
+        "lat": 51.518,
+        "lng": -0.095
+    },
+    {
+        "name": "Vertex Pharmaceuticals",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Vertex UK research hub for cystic fibrosis and pain",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.vrtx.com",
+        "lat": 51.76,
+        "lng": -1.254
+    },
+    {
+        "name": "Abcam",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Antibody and research reagent development",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.abcam.com",
+        "lat": 52.193,
+        "lng": 0.144
+    },
+    {
+        "name": "LifeArc",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Translational research charity; drug discovery portfolio",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.lifearc.org",
+        "lat": 51.521,
+        "lng": -0.14
+    },
+    {
+        "name": "LifeArc",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Open innovation drug discovery hub at SBC",
+        "city": "Stevenage",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.lifearc.org",
+        "lat": 51.907,
+        "lng": -0.213
+    },
+    {
+        "name": "Optibrium",
+        "sector": "biotech",
+        "disciplines": [
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "StarDrop drug discovery informatics and AI platform",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.optibrium.com",
+        "lat": 52.2,
+        "lng": 0.128
+    },
+    {
+        "name": "Vaccitech",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Viral vector vaccines and immuno-oncology platform",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.vaccitech.co.uk",
+        "lat": 51.763,
+        "lng": -1.252
+    },
+    {
+        "name": "Enterprise Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Ion channel-targeted lung disease drug discovery",
+        "city": "Brighton",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.enterprisetherapeutics.com",
+        "lat": 50.829,
+        "lng": -0.136
+    },
+    {
+        "name": "Cellcentric",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "EZH2 inhibitor epigenetics oncology programme",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.cellcentric.com",
+        "lat": 52.203,
+        "lng": 0.123
+    },
+    {
+        "name": "Carrick Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "CDK inhibitors for breast cancer",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.carricktherapeutics.com",
+        "lat": 51.512,
+        "lng": -0.107
+    },
+    {
+        "name": "Congenica",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Genomic clinical decision support platform",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.congenica.com",
+        "lat": 52.205,
+        "lng": 0.115
+    },
+    {
+        "name": "Complement Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Complement pathway gene therapy platform",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.complementtx.com",
+        "lat": 51.517,
+        "lng": -0.09
+    },
+    {
+        "name": "Nucleome Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "3D genome structure for target discovery",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.nucleome.com",
+        "lat": 51.754,
+        "lng": -1.256
+    },
+    {
+        "name": "Medannex",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Antibody therapeutics for neurodegeneration",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.medannex.com",
+        "lat": 55.951,
+        "lng": -3.188
+    },
+    {
+        "name": "Fluidic Analytics",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Microfluidic protein interaction measurement tools",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.fluidic.com",
+        "lat": 52.211,
+        "lng": 0.119
+    },
+    {
+        "name": "Azeria Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "AR-pathway inhibitors for breast and prostate cancer",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.azeria-tx.com",
+        "lat": 51.758,
+        "lng": -1.261
+    },
+    {
+        "name": "Francis Crick Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Europe's largest biomedical research institute",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.crick.ac.uk",
+        "lat": 51.5318,
+        "lng": -0.1383
+    },
+    {
+        "name": "Wellcome Sanger Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Genomics and human disease research",
+        "city": "Hinxton",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.sanger.ac.uk",
+        "lat": 52.0808,
+        "lng": 0.186
+    },
+    {
+        "name": "MRC Laboratory of Molecular Biology",
+        "sector": "academic",
+        "disciplines": [
+            "structural_bio",
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Structural biology and molecular mechanisms",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www2.mrc-lmb.cam.ac.uk",
+        "lat": 52.1756,
+        "lng": 0.1393
+    },
+    {
+        "name": "Diamond Light Source",
+        "sector": "academic",
+        "disciplines": [
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "National synchrotron for structural drug discovery",
+        "city": "Harwell",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.diamond.ac.uk",
+        "lat": 51.575,
+        "lng": -1.31
+    },
+    {
+        "name": "Dundee Drug Discovery Unit",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Open-access drug discovery for neglected diseases",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.ddu.lifesci.dundee.ac.uk",
+        "lat": 56.458,
+        "lng": -2.971
+    },
+    {
+        "name": "Structural Genomics Consortium",
+        "sector": "academic",
+        "disciplines": [
+            "structural_bio",
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Open-science structural genomics and chemical probes",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.thesgc.org",
+        "lat": 51.761,
+        "lng": -1.258
+    },
+    {
+        "name": "Institute of Cancer Research",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "computational",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "World-leading cancer drug discovery and development",
+        "city": "Sutton",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.icr.ac.uk",
+        "lat": 51.3593,
+        "lng": -0.1942
+    },
+    {
+        "name": "CRUK Cambridge Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Cancer Research UK Cambridge hub",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.cruk.cam.ac.uk",
+        "lat": 52.178,
+        "lng": 0.139
+    },
+    {
+        "name": "CRUK Manchester Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "computational",
+            "biochem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Cancer drug discovery and translational research",
+        "city": "Manchester",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.cruk.manchester.ac.uk",
+        "lat": 53.465,
+        "lng": -2.228
+    },
+    {
+        "name": "Beatson Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "CRUK cancer research institute in Scotland",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.beatson.gla.ac.uk",
+        "lat": 55.872,
+        "lng": -4.32
+    },
+    {
+        "name": "UCL Drug Discovery Institute",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Translational drug discovery at UCL",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.ucl.ac.uk/drug-discovery",
+        "lat": 51.5246,
+        "lng": -0.134
+    },
+    {
+        "name": "MRC Weatherall Institute (WIMM)",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Haematology and genomic medicine research",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.imm.ox.ac.uk",
+        "lat": 51.758,
+        "lng": -1.26
+    },
+    {
+        "name": "Babraham Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Epigenetics, signalling and immunology research",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.babraham.ac.uk",
+        "lat": 52.126,
+        "lng": 0.224
+    },
+    {
+        "name": "CRUK Scotland Centre",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Cancer drug discovery across Scotland",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.crukscotlandcentre.ac.uk",
+        "lat": 55.922,
+        "lng": -3.174
+    },
+    {
+        "name": "Imperial College Drug Discovery",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Translational drug discovery across disease areas",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.imperial.ac.uk",
+        "lat": 51.498,
+        "lng": -0.179
+    },
+    {
+        "name": "King's College London",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Centre for Therapeutic Innovation at King's",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.kcl.ac.uk",
+        "lat": 51.511,
+        "lng": -0.117
+    },
+    {
+        "name": "Astbury Centre",
+        "sector": "academic",
+        "disciplines": [
+            "structural_bio",
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Structural molecular biology for drug discovery",
+        "city": "Leeds",
+        "postcode": "N/A",
+        "region": "Yorkshire",
+        "website": "https://astbury.leeds.ac.uk",
+        "lat": 53.803,
+        "lng": -1.555
+    },
+    {
+        "name": "Target Discovery Institute",
+        "sector": "academic",
+        "disciplines": [
+            "computational",
+            "biology",
+            "biochem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Oxford target identification and validation centre",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.tdi.ox.ac.uk",
+        "lat": 51.762,
+        "lng": -1.257
+    },
+    {
+        "name": "Gurdon Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Cancer and developmental biology research",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.gurdon.cam.ac.uk",
+        "lat": 52.21,
+        "lng": 0.107
+    },
+    {
+        "name": "Wellcome Centre for Human Genetics",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "computational",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Human genetics and genomic medicine",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.well.ox.ac.uk",
+        "lat": 51.76,
+        "lng": -1.258
+    },
+    {
+        "name": "Newcastle Drug Discovery",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Translational drug discovery at Newcastle University",
+        "city": "Newcastle",
+        "postcode": "N/A",
+        "region": "North East",
+        "website": "https://www.ncl.ac.uk",
+        "lat": 54.978,
+        "lng": -1.618
+    },
+    {
+        "name": "SITraN",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Sheffield Institute for Translational Neuroscience",
+        "city": "Sheffield",
+        "postcode": "N/A",
+        "region": "Yorkshire",
+        "website": "https://www.sheffield.ac.uk/sitran",
+        "lat": 53.383,
+        "lng": -1.466
+    },
+    {
+        "name": "Milner Therapeutics Institute",
+        "sector": "academic",
+        "disciplines": [
+            "computational",
+            "biology",
+            "biochem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Multi-disciplinary translational drug discovery",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.milner.cam.ac.uk",
+        "lat": 52.21,
+        "lng": 0.108
+    },
+    {
+        "name": "EMBL-EBI",
+        "sector": "academic",
+        "disciplines": [
+            "computational",
+            "structural_bio",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "European Bioinformatics Institute",
+        "city": "Hinxton",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.ebi.ac.uk",
+        "lat": 52.083,
+        "lng": 0.187
+    },
+    {
+        "name": "Centre for Medicines Discovery (CMD)",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "structural_bio",
+            "computational",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Pan-Oxford integrated drug discovery centre",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.cmd.ox.ac.uk",
+        "lat": 51.764,
+        "lng": -1.256
+    },
+    {
+        "name": "UK Dementia Research Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Multi-site UK dementia drug target research network",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.ukdri.ac.uk",
+        "lat": 51.526,
+        "lng": -0.129
+    },
+    {
+        "name": "Wellcome Centre for Cell Biology",
+        "sector": "academic",
+        "disciplines": [
+            "structural_bio",
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Structural and cell biology for target discovery",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.wcb.ed.ac.uk",
+        "lat": 55.922,
+        "lng": -3.175
+    },
+    {
+        "name": "Liverpool School of Tropical Medicine",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Drug discovery for neglected tropical diseases",
+        "city": "Liverpool",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.lstmed.ac.uk",
+        "lat": 53.408,
+        "lng": -2.968
+    },
+    {
+        "name": "Manchester Institute of Biotechnology",
+        "sector": "academic",
+        "disciplines": [
+            "computational",
+            "biochem",
+            "structural_bio",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Enzyme engineering and chemical biology",
+        "city": "Manchester",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.mib.manchester.ac.uk",
+        "lat": 53.467,
+        "lng": -2.233
+    },
+    {
+        "name": "UCL Cancer Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "computational",
+            "biochem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Cancer genomics and target biology at UCL",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.ucl.ac.uk/cancer",
+        "lat": 51.524,
+        "lng": -0.13
+    },
+    {
+        "name": "Birmingham Drug Discovery",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Institute of Cancer & Genomic Sciences drug discovery",
+        "city": "Birmingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.birmingham.ac.uk/cancer",
+        "lat": 52.452,
+        "lng": -1.93
+    },
+    {
+        "name": "Nottingham Drug Discovery",
+        "sector": "academic",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Centre for Biomolecular Sciences drug discovery",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.nottingham.ac.uk/pharmacy",
+        "lat": 52.938,
+        "lng": -1.196
+    },
+    {
+        "name": "Edinburgh Cancer Research",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Cancer drug discovery translational research",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.ed.ac.uk/cancer-research",
+        "lat": 55.92,
+        "lng": -3.178
+    },
+    {
+        "name": "Southampton Cancer Immunology",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Centre for cancer immunology translational research",
+        "city": "Southampton",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.southampton.ac.uk/cancer",
+        "lat": 50.934,
+        "lng": -1.397
+    },
+    {
+        "name": "Bristol BRC",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "NIHR Bristol Biomedical Research Centre",
+        "city": "Bristol",
+        "postcode": "N/A",
+        "region": "South West",
+        "website": "https://www.bristolbrc.nihr.ac.uk",
+        "lat": 51.458,
+        "lng": -2.6
+    },
+    {
+        "name": "Sygnature Discovery",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "UK's leading integrated drug discovery CRO",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.sygnature.com",
+        "lat": 52.9548,
+        "lng": -1.1581
+    },
+    {
+        "name": "Sygnature Discovery",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Sygnature campus at the Alderley Park bioscience hub",
+        "city": "Alderley Park",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.sygnature.com",
+        "lat": 53.303,
+        "lng": -2.228
+    },
+    {
+        "name": "Sygnature Discovery",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Drug discovery CRO \u2014 Sheffield campus",
+        "city": "Sheffield",
+        "postcode": "N/A",
+        "region": "Yorkshire",
+        "website": "https://www.sygnature.com",
+        "lat": 53.381,
+        "lng": -1.463
+    },
+    {
+        "name": "Charles River",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Preclinical drug discovery and safety services",
+        "city": "Harlow",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.criver.com",
+        "lat": 51.7714,
+        "lng": 0.1004
+    },
+    {
+        "name": "Charles River",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Preclinical safety and biologics testing",
+        "city": "Portishead",
+        "postcode": "N/A",
+        "region": "South West",
+        "website": "https://www.criver.com",
+        "lat": 51.4836,
+        "lng": -2.7623
+    },
+    {
+        "name": "Evotec",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem",
+            "computational",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated drug discovery partnership platform",
+        "city": "Abingdon",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.evotec.com",
+        "lat": 51.671,
+        "lng": -1.28
+    },
+    {
+        "name": "Concept Life Sciences",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated CRO for discovery and development",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.conceptlifesciences.com",
+        "lat": 55.94,
+        "lng": -3.21
+    },
+    {
+        "name": "Concept Life Sciences",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Drug discovery services \u2014 Northern hub",
+        "city": "Manchester",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.conceptlifesciences.com",
+        "lat": 53.475,
+        "lng": -2.24
+    },
+    {
+        "name": "Quotient Sciences",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk",
+            "synth_chem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Drug formulation and pharmacokinetics services",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.quotientsciences.com",
+        "lat": 52.96,
+        "lng": -1.15
+    },
+    {
+        "name": "Quotient Sciences",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Drug product R&D services \u2014 Scotland hub",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.quotientsciences.com",
+        "lat": 55.94,
+        "lng": -3.218
+    },
+    {
+        "name": "Pharmaron",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "synth_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated CRO for discovery chemistry",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.pharmaron.com",
+        "lat": 51.49,
+        "lng": -0.13
+    },
+    {
+        "name": "Pharmaron Biologics",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Biologic CRO services at Hoddesdon site",
+        "city": "Hoddesdon",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.pharmaron.com",
+        "lat": 51.759,
+        "lng": -0.013
+    },
+    {
+        "name": "Labcorp Drug Development",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Global CRO with major UK operations",
+        "city": "Harrogate",
+        "postcode": "N/A",
+        "region": "Yorkshire",
+        "website": "https://www.labcorp.com/drug-development",
+        "lat": 53.9919,
+        "lng": -1.5378
+    },
+    {
+        "name": "Covance (Labcorp)",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Preclinical safety and bioanalysis CRO",
+        "city": "Alnwick",
+        "postcode": "N/A",
+        "region": "North East",
+        "website": "https://www.labcorp.com/drug-development",
+        "lat": 55.412,
+        "lng": -1.706
+    },
+    {
+        "name": "Inotiv",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Preclinical research services (formerly Envigo / Huntingdon Life Sciences)",
+        "city": "Huntingdon",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.inotiv.com",
+        "lat": 52.3318,
+        "lng": -0.1841
+    },
+    {
+        "name": "Cyprotex",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk",
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "In vitro ADME and toxicology screening services",
+        "city": "Macclesfield",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.cyprotex.com",
+        "lat": 53.262,
+        "lng": -2.13
+    },
+    {
+        "name": "RxCelerate",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "dmpk",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated drug discovery CRO \u2014 hit to candidate",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.rxcelerate.com",
+        "lat": 52.202,
+        "lng": 0.119
+    },
+    {
+        "name": "Charnwood Molecular",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Medicinal and synthetic chemistry services",
+        "city": "Loughborough",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.charnwoodmolecular.com",
+        "lat": 52.77,
+        "lng": -1.207
+    },
+    {
+        "name": "Reach Separations",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Chiral synthesis and preparative HPLC purification",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.reachseparations.com",
+        "lat": 52.953,
+        "lng": -1.162
+    },
+    {
+        "name": "WuXi AppTec UK",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "synth_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated CRO services \u2014 UK commercial hub",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.wuxiapptec.com",
+        "lat": 51.51,
+        "lng": -0.094
+    },
+    {
+        "name": "Peakdale Molecular",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Custom synthesis and fragment library services",
+        "city": "Chapel-en-le-Frith",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.peakdalemolecular.co.uk",
+        "lat": 53.32,
+        "lng": -1.913
+    },
+    {
+        "name": "ICON plc",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Global CRO with major UK operations in Marlow",
+        "city": "Marlow",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.iconplc.com",
+        "lat": 51.571,
+        "lng": -0.777
+    },
+    {
+        "name": "Alderley Analytical",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Bioanalytical services for drug discovery programs",
+        "city": "Macclesfield",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.alderleyanalytical.com",
+        "lat": 53.261,
+        "lng": -2.131
+    },
+    {
+        "name": "Selcia",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "med_chem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Isotope labelling and radiolabelled DMPK studies",
+        "city": "Ongar",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.selcia.com",
+        "lat": 51.699,
+        "lng": 0.244
+    },
+    {
+        "name": "Domainex",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "structural_bio",
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Structure-guided and computational drug discovery CRO",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.domainex.co.uk",
+        "lat": 52.198,
+        "lng": 0.133
+    },
+    {
+        "name": "TCG Lifesciences",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "synth_chem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated discovery chemistry CRO",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.tcglifesciences.com",
+        "lat": 52.201,
+        "lng": 0.126
+    },
+    {
+        "name": "Jubilant Biosys",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated drug discovery \u2014 UK commercial hub",
+        "city": "Slough",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.jubilantbiosys.com",
+        "lat": 51.513,
+        "lng": -0.597
+    },
+    {
+        "name": "Epistem",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Pharmacodynamic biomarker and translational biology CRO",
+        "city": "Manchester",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.epistem.co.uk",
+        "lat": 53.484,
+        "lng": -2.241
+    },
+    {
+        "name": "Axol Bioscience",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Human iPSC-derived cell models for CNS and cardiac research",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.axolbio.com",
+        "lat": 52.208,
+        "lng": 0.12
+    },
+    {
+        "name": "BioDuro-Sundia",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "synth_chem",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated drug discovery CRO \u2014 Cambridge hub",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.bioduro-sundia.com",
+        "lat": 52.196,
+        "lng": 0.128
+    },
+    {
+        "name": "IQVIA",
+        "sector": "cro",
+        "disciplines": [
+            "computational",
+            "biology",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Data-driven drug development and real-world evidence CRO",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.iqvia.com",
+        "lat": 51.491,
+        "lng": -0.088
+    },
+    {
+        "name": "Wickham Laboratories",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Preclinical safety and regulatory testing CRO",
+        "city": "Fareham",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.wickhamlabs.co.uk",
+        "lat": 50.855,
+        "lng": -1.186
+    },
+    {
+        "name": "Isomorphic Labs",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "AI-driven drug design (DeepMind/Alphabet spin-out)",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.isomorphiclabs.com",
+        "lat": 51.534,
+        "lng": -0.126
+    },
+    {
+        "name": "Aqemia",
+        "sector": "biotech",
+        "disciplines": [
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Quantum-physics & AI computational drug discovery",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.aqemia.com",
+        "lat": 51.535,
+        "lng": -0.125
+    },
+    {
+        "name": "Relation Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Machine-learning multi-omics target discovery",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.relationrx.com",
+        "lat": 51.534,
+        "lng": -0.122
+    },
+    {
+        "name": "Latent Labs",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "AI protein design and structure generation",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.latentlabs.com",
+        "lat": 51.52,
+        "lng": -0.1
+    },
+    {
+        "name": "Chemify",
+        "sector": "biotech",
+        "disciplines": [
+            "synth_chem",
+            "med_chem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "AI-driven chemical synthesis / digital chemistry",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.chemify.io",
+        "lat": 55.87,
+        "lng": -4.29
+    },
+    {
+        "name": "bit.bio",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "iPSC-derived defined human cell products (opti-ox)",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.bit.bio",
+        "lat": 52.131,
+        "lng": 0.205
+    },
+    {
+        "name": "Cancer Research Horizons",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Cancer Research UK's drug discovery & innovation arm",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.cancerresearchhorizons.com",
+        "lat": 52.131,
+        "lng": 0.204
+    },
+    {
+        "name": "Ensocell",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Allogeneic cell therapy discovery",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.ensocell.com",
+        "lat": 52.131,
+        "lng": 0.206
+    },
+    {
+        "name": "Tagomics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Epigenomic enrichment for early cancer detection",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.tagomics.com",
+        "lat": 52.131,
+        "lng": 0.207
+    },
+    {
+        "name": "Transition Bio",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "computational",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Biomolecular condensate drug discovery",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.transitionbio.com",
+        "lat": 52.2,
+        "lng": 0.13
+    },
+    {
+        "name": "Mestag Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Inflammation / fibroblast (RAFT) target discovery",
+        "city": "Little Chesterford",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.mestagtx.com",
+        "lat": 52.067,
+        "lng": 0.247
+    },
+    {
+        "name": "Plurify",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "RNA-based cell engineering technology",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.plurify.bio",
+        "lat": 52.175,
+        "lng": 0.14
+    },
+    {
+        "name": "Altos Labs",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Cellular rejuvenation / reprogramming research",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.altoslabs.com",
+        "lat": 52.178,
+        "lng": 0.138
+    },
+    {
+        "name": "Cyted Health",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Early cancer detection diagnostics (Cytosponge)",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.cyted.ai",
+        "lat": 52.205,
+        "lng": 0.121
+    },
+    {
+        "name": "Illumina",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Next-generation sequencing technology R&D",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.illumina.com",
+        "lat": 52.1,
+        "lng": 0.18
+    },
+    {
+        "name": "LabGenius",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "ML-driven antibody therapeutic engineering",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.labgeni.us",
+        "lat": 51.498,
+        "lng": -0.078
+    },
+    {
+        "name": "Portal Biotech",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Single-molecule protein sequencing platform",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.portalbiotech.com",
+        "lat": 51.512,
+        "lng": -0.224
+    },
+    {
+        "name": "Antiverse",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "AI/ML antibody discovery incl. GPCR targets",
+        "city": "Cardiff",
+        "postcode": "N/A",
+        "region": "Wales",
+        "website": "https://www.antiverse.io",
+        "lat": 51.481,
+        "lng": -3.179
+    },
+    {
+        "name": "BBI Solutions",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Diagnostic assay components & antibody reagents",
+        "city": "Crumlin",
+        "postcode": "N/A",
+        "region": "Wales",
+        "website": "https://www.bbisolutions.com",
+        "lat": 51.683,
+        "lng": -3.131
+    },
+    {
+        "name": "Sartorius Albumedix",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Recombinant albumin & protein engineering for biopharma",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.albumedix.com",
+        "lat": 52.951,
+        "lng": -1.181
+    },
+    {
+        "name": "Oxford Nanopore Technologies",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Nanopore DNA/RNA sequencing technology",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.nanoporetech.com",
+        "lat": 51.718,
+        "lng": -1.226
+    },
+    {
+        "name": "Theolytics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Oncolytic virus therapeutics",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.theolytics.com",
+        "lat": 51.611,
+        "lng": -1.302
+    },
+    {
+        "name": "Aptamer Group",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Aptamer (Optimer) binder discovery",
+        "city": "York",
+        "postcode": "N/A",
+        "region": "Yorkshire",
+        "website": "https://www.aptamergroup.com",
+        "lat": 53.96,
+        "lng": -1.08
+    },
+    {
+        "name": "NanoSyrinx",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Engineered nanosyringe biologics delivery (Warwick spin-out)",
+        "city": "Coventry",
+        "postcode": "N/A",
+        "region": "West Midlands",
+        "website": "https://www.nanosyrinx.com",
+        "lat": 52.383,
+        "lng": -1.561
+    },
+    {
+        "name": "Prozomix",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Enzyme discovery & biocatalysis",
+        "city": "Haltwhistle",
+        "postcode": "N/A",
+        "region": "North East",
+        "website": "https://www.prozomix.com",
+        "lat": 54.969,
+        "lng": -2.456
+    },
+    {
+        "name": "Syngenta",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Crop science / agrochemical & agribio R&D (Jealott's Hill)",
+        "city": "Bracknell",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.syngenta.com",
+        "lat": 51.443,
+        "lng": -0.776
+    },
+    {
+        "name": "Tropic Biosciences",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Gene-editing AgriTech for tropical crops",
+        "city": "Norwich",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.tropicbiosciences.com",
+        "lat": 52.622,
+        "lng": 1.221
+    },
+    {
+        "name": "Cycle Pharmaceuticals",
+        "sector": "pharma",
+        "disciplines": [
+            "dmpk",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Rare-disease pharmaceutical development",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.cyclepharma.com",
+        "lat": 52.205,
+        "lng": 0.122
+    },
+    {
+        "name": "Almac",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "med_chem",
+            "dmpk",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Contract pharma services group HQ \u2014 synthesis, analytical, diagnostics",
+        "city": "Craigavon",
+        "postcode": "N/A",
+        "region": "Northern Ireland",
+        "website": "https://www.almacgroup.com",
+        "lat": 54.464,
+        "lng": -6.392
+    },
+    {
+        "name": "Almac",
+        "sector": "cro",
+        "disciplines": [
+            "biochem",
+            "dmpk",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Almac Sciences \u2014 analytical & API development",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.almacgroup.com",
+        "lat": 55.95,
+        "lng": -3.19
+    },
+    {
+        "name": "Almac",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Almac Pharma Services \u2014 analytical & manufacturing",
+        "city": "Loughborough",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.almacgroup.com",
+        "lat": 52.77,
+        "lng": -1.21
+    },
+    {
+        "name": "Simbec-Orion",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Clinical CRO & bioanalysis (oncology, rare disease)",
+        "city": "Merthyr Tydfil",
+        "postcode": "N/A",
+        "region": "Wales",
+        "website": "https://www.simbecorion.com",
+        "lat": 51.749,
+        "lng": -3.381
+    },
+    {
+        "name": "Resolian",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Regulated bioanalysis (LC-MS) CRO",
+        "city": "Fordham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.resolian.com",
+        "lat": 52.31,
+        "lng": 0.39
+    },
+    {
+        "name": "Sterling Pharma Solutions",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "API development & manufacturing CDMO",
+        "city": "Cramlington",
+        "postcode": "N/A",
+        "region": "North East",
+        "website": "https://www.sterlingpharmasolutions.com",
+        "lat": 55.087,
+        "lng": -1.585
+    },
+    {
+        "name": "Lonza",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Biologics contract development & manufacturing",
+        "city": "Slough",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.lonza.com",
+        "lat": 51.51,
+        "lng": -0.59
+    },
+    {
+        "name": "Kindeva Drug Delivery",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Inhalation & transdermal drug-delivery CDMO",
+        "city": "Loughborough",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.kindevadd.com",
+        "lat": 52.77,
+        "lng": -1.215
+    },
+    {
+        "name": "ALBORADA Drug Discovery Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Univ. Cambridge / ARUK neurodegeneration drug discovery institute",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.ddi.medschl.cam.ac.uk",
+        "lat": 52.175,
+        "lng": 0.139
+    },
+    {
+        "name": "National Physical Laboratory",
+        "sector": "academic",
+        "disciplines": [
+            "biochem",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "National measurement institute; biometrology & protein spectroscopy",
+        "city": "Teddington",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.npl.co.uk",
+        "lat": 51.425,
+        "lng": -0.345
+    },
+    {
+        "name": "Pirbright Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "BBSRC virology & infectious-disease research institute",
+        "city": "Pirbright",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.pirbright.ac.uk",
+        "lat": 51.246,
+        "lng": -0.628
+    },
+    {
+        "name": "RoukenBio",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Immunology / inflammation drug discovery (Rouken Discovery Centre)",
+        "city": "Motherwell",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.roukenbio.com",
+        "lat": 55.806,
+        "lng": -3.992
+    },
+    {
+        "name": "Boltz",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AI molecular design / structure prediction",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.boltz.bio",
+        "lat": 51.534,
+        "lng": -0.123
+    },
+    {
+        "name": "Sava",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AI-driven health / drug discovery",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.sava.health",
+        "lat": 51.52,
+        "lng": -0.102
+    },
+    {
+        "name": "Resurrect Bio",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Plant immunity / crop disease resistance (AgriTech)",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.resurrect.bio",
+        "lat": 51.512,
+        "lng": -0.224
+    },
+    {
+        "name": "272BIO",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "In vitro pharmacology / target validation",
+        "city": "Pirbright",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.272bio.com",
+        "lat": 51.246,
+        "lng": -0.628
+    },
+    {
+        "name": "Therakind",
+        "sector": "pharma",
+        "disciplines": [
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Paediatric & specialist medicines development",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.therakind.com",
+        "lat": 51.6,
+        "lng": -0.193
+    },
+    {
+        "name": "Leica Biosystems",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Diagnostics / pathology R&D (Danaher)",
+        "city": "Newcastle",
+        "postcode": "N/A",
+        "region": "North East",
+        "website": "https://www.leicabiosystems.com",
+        "lat": 54.978,
+        "lng": -1.618
+    },
+    {
+        "name": "Intertek",
+        "sector": "cro",
+        "disciplines": [
+            "biochem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Analytical & biophysical characterisation testing",
+        "city": "Leatherhead",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.intertek.com",
+        "lat": 51.295,
+        "lng": -0.33
+    },
+    {
+        "name": "BenevolentAI",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AI-driven drug discovery (Benevolent Platform)",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.benevolent.com",
+        "lat": 51.534,
+        "lng": -0.124
+    },
+    {
+        "name": "Healx",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AI-powered rare-disease drug discovery",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.healx.ai",
+        "lat": 52.2,
+        "lng": 0.13
+    },
+    {
+        "name": "CHARM Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Deep-learning 3D structure-based drug design",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.charmtx.com",
+        "lat": 51.52,
+        "lng": -0.1
+    },
+    {
+        "name": "Genomics plc",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Genomics-driven drug target & risk prediction",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.genomicsplc.com",
+        "lat": 51.752,
+        "lng": -1.258
+    },
+    {
+        "name": "Mogrify",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Direct cellular conversion / cell therapy",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.mogrify.co.uk",
+        "lat": 52.2,
+        "lng": 0.12
+    },
+    {
+        "name": "Apollo Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Translational therapeutics developer",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.apollotx.com",
+        "lat": 52.2,
+        "lng": 0.13
+    },
+    {
+        "name": "Mosaic Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Precision oncology combination discovery",
+        "city": "Hinxton",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.mosaictx.com",
+        "lat": 52.083,
+        "lng": 0.187
+    },
+    {
+        "name": "T-Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "In vivo human antibody/TCR discovery platform",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.t-therapeutics.com",
+        "lat": 52.2,
+        "lng": 0.13
+    },
+    {
+        "name": "Constructive Bio",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "synth_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Synthetic genomics / expanded genetic code",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.constructive.bio",
+        "lat": 52.2,
+        "lng": 0.12
+    },
+    {
+        "name": "Wren Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Protein-misfolding / neurodegeneration drug discovery",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.wrentherapeutics.com",
+        "lat": 52.2,
+        "lng": 0.13
+    },
+    {
+        "name": "Dunad Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Oral targeted protein degradation",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.dunadtherapeutics.com",
+        "lat": 52.2,
+        "lng": 0.13
+    },
+    {
+        "name": "Abzena",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Biologics & ADC discovery and development services",
+        "city": "Cambridge",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.abzena.com",
+        "lat": 52.2,
+        "lng": 0.13
+    },
+    {
+        "name": "Evox Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Exosome therapeutics delivery",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.evoxtherapeutics.com",
+        "lat": 51.718,
+        "lng": -1.226
+    },
+    {
+        "name": "Etcembly",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AI-designed TCR immunotherapies",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.etcembly.com",
+        "lat": 51.752,
+        "lng": -1.258
+    },
+    {
+        "name": "Oxford Drug Design",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "AI antimicrobial drug design",
+        "city": "Oxford",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.oxforddrugdesign.com",
+        "lat": 51.752,
+        "lng": -1.258
+    },
+    {
+        "name": "Alchemab Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Resilience-derived antibody therapeutics",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.alchemab.com",
+        "lat": 51.52,
+        "lng": -0.1
+    },
+    {
+        "name": "ApconiX",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Preclinical toxicology & ion-channel safety CRO",
+        "city": "Alderley Park",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.apconix.com",
+        "lat": 53.303,
+        "lng": -2.228
+    },
+    {
+        "name": "Apex Molecular",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Medicinal & synthetic chemistry services CRO",
+        "city": "Alderley Park",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.apexmolecular.com",
+        "lat": 53.303,
+        "lng": -2.229
+    },
+    {
+        "name": "Peak Proteins",
+        "sector": "cro",
+        "disciplines": [
+            "structural_bio",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Protein expression, purification & crystallography CRO",
+        "city": "Alderley Park",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.peakproteins.com",
+        "lat": 53.303,
+        "lng": -2.227
+    },
+    {
+        "name": "BivictriX Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Bispecific antibody oncology therapeutics",
+        "city": "Alderley Park",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.bivictrix.com",
+        "lat": 53.303,
+        "lng": -2.23
+    },
+    {
+        "name": "XenoGesis",
+        "sector": "cro",
+        "disciplines": [
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "DMPK & bioanalysis CRO",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.xenogesis.com",
+        "lat": 52.93,
+        "lng": -1.18
+    },
+    {
+        "name": "John Innes Centre",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Plant & microbial science research institute (BBSRC)",
+        "city": "Norwich",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.jic.ac.uk",
+        "lat": 52.622,
+        "lng": 1.222
+    },
+    {
+        "name": "Earlham Institute",
+        "sector": "academic",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Genomics & computational bioscience institute (BBSRC)",
+        "city": "Norwich",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.earlham.ac.uk",
+        "lat": 52.627,
+        "lng": 1.219
+    },
+    {
+        "name": "Quadram Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Food, gut microbiome & health research institute",
+        "city": "Norwich",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.quadram.ac.uk",
+        "lat": 52.622,
+        "lng": 1.22
+    },
+    {
+        "name": "The Sainsbury Laboratory",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Plant\u2013microbe interactions research institute",
+        "city": "Norwich",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.tsl.ac.uk",
+        "lat": 52.622,
+        "lng": 1.221
+    },
+    {
+        "name": "Roslin Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Animal bioscience & genetics research institute",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.ed.ac.uk/roslin",
+        "lat": 55.864,
+        "lng": -3.205
+    },
+    {
+        "name": "Rosalind Franklin Institute",
+        "sector": "academic",
+        "disciplines": [
+            "structural_bio",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Disruptive technologies for life sciences (imaging, structural)",
+        "city": "Harwell",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.rfi.ac.uk",
+        "lat": 51.572,
+        "lng": -1.311
+    },
+    {
+        "name": "Living Systems Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Interdisciplinary molecular & systems biology (Univ. Exeter)",
+        "city": "Exeter",
+        "postcode": "N/A",
+        "region": "South West",
+        "website": "https://www.exeter.ac.uk/research/lsi",
+        "lat": 50.737,
+        "lng": -3.534
+    },
+    {
+        "name": "Centre for Process Innovation",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Biologics process development & scale-up (CPI, NETPark)",
+        "city": "Sedgefield",
+        "postcode": "N/A",
+        "region": "North East",
+        "website": "https://www.uk-cpi.com",
+        "lat": 54.66,
+        "lng": -1.47
+    },
+    {
+        "name": "eXmoor pharma",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Cell & gene therapy process development / CDMO",
+        "city": "Bristol",
+        "postcode": "N/A",
+        "region": "South West",
+        "website": "https://www.exmoorpharma.com",
+        "lat": 51.5,
+        "lng": -2.7
+    },
+    {
+        "name": "Touchlight",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Enzymatic (doggybone) DNA manufacturing",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.touchlight.com",
+        "lat": 51.42,
+        "lng": -0.36
+    },
+    {
+        "name": "Cell and Gene Therapy Catapult",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "National cell & gene therapy translation & manufacturing centre",
+        "city": "Stevenage",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://ct.catapult.org.uk",
+        "lat": 51.907,
+        "lng": -0.213
+    },
+    {
+        "name": "Freeline Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "AAV gene therapy developer",
+        "city": "Stevenage",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.freeline.life",
+        "lat": 51.907,
+        "lng": -0.214
+    },
+    {
+        "name": "TAUC3 Biologics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Antibody therapeutics targeting tau (tauopathies)",
+        "city": "Stevenage",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.tauc3biologics.com",
+        "lat": 51.906,
+        "lng": -0.213
+    },
+    {
+        "name": "Neobe Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Solid-tumour microenvironment therapeutics",
+        "city": "Stevenage",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.neobetx.com",
+        "lat": 51.907,
+        "lng": -0.215
+    },
+    {
+        "name": "Aglaris",
+        "sector": "biotech",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Automated cell-culture / cell therapy bioprocessing",
+        "city": "Stevenage",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.aglaris.com",
+        "lat": 51.905,
+        "lng": -0.213
+    },
+    {
+        "name": "Curadev",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Innate immunity & immuno-oncology drug discovery",
+        "city": "Sandwich",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.curadev.com",
+        "lat": 51.28,
+        "lng": 1.34
+    },
+    {
+        "name": "Centauri Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Alphamer anti-infective & immunotherapy platform",
+        "city": "Sandwich",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.centauritherapeutics.com",
+        "lat": 51.28,
+        "lng": 1.34
+    },
+    {
+        "name": "ChemPartner",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "med_chem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated drug discovery CRO (European hub)",
+        "city": "Sandwich",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.chempartner.com",
+        "lat": 51.281,
+        "lng": 1.341
+    },
+    {
+        "name": "Sandexis",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Medicinal & computational chemistry consultancy",
+        "city": "Sandwich",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.sandexis.com",
+        "lat": 51.281,
+        "lng": 1.339
+    },
+    {
+        "name": "iLoF",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AI optical fingerprinting for personalised drug development",
+        "city": "Sandwich",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://ilof.tech",
+        "lat": 51.282,
+        "lng": 1.34
+    },
+    {
+        "name": "Kynos Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Kynurenine-pathway small-molecule drug discovery",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.kynos.co.uk",
+        "lat": 55.922,
+        "lng": -3.135
+    },
+    {
+        "name": "Carcinotech",
+        "sector": "biotech",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "3D-printed patient-derived tumour models for drug screening",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.carcinotech.com",
+        "lat": 55.922,
+        "lng": -3.136
+    },
+    {
+        "name": "Fios Genomics",
+        "sector": "cro",
+        "disciplines": [
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Bioinformatics & data-analysis services for drug discovery",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.fiosgenomics.com",
+        "lat": 55.922,
+        "lng": -3.134
+    },
+    {
+        "name": "RoslinCT",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Cell & gene therapy (ATMP) CDMO",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.roslinct.com",
+        "lat": 55.922,
+        "lng": -3.133
+    },
+    {
+        "name": "AskBio Europe",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "AAV gene therapy (Bayer); Roslin Innovation Centre",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.askbio.com",
+        "lat": 55.864,
+        "lng": -3.205
+    },
+    {
+        "name": "SB Drug Discovery",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "GPCR & ion-channel assay / drug discovery services",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.sbdrugdiscovery.com",
+        "lat": 55.905,
+        "lng": -4.305
+    },
+    {
+        "name": "Scotia Biologics",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Antibody discovery & development services",
+        "city": "Aberdeen",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.scotiabiologics.co.uk",
+        "lat": 57.158,
+        "lng": -2.131
+    },
+    {
+        "name": "Avacta",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Clinical-stage oncology therapeutics (Affimer / preCISION)",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.avacta.com",
+        "lat": 51.512,
+        "lng": -0.224
+    },
+    {
+        "name": "Pulmocide",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Inhaled antifungal/antiviral medicines for lung infection",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.pulmocide.com",
+        "lat": 51.512,
+        "lng": -0.225
+    },
+    {
+        "name": "Micrographia Bio",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "High-content imaging-based drug discovery",
+        "city": "London",
+        "postcode": "N/A",
+        "region": "London",
+        "website": "https://www.micrographia.bio",
+        "lat": 51.512,
+        "lng": -0.223
+    },
+    {
+        "name": "Cytiva",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Genomics R&D & single-use bioprocessing manufacturing",
+        "city": "Cardiff",
+        "postcode": "N/A",
+        "region": "Wales",
+        "website": "https://www.cytivalifesciences.com",
+        "lat": 51.519,
+        "lng": -3.247
+    },
+    {
+        "name": "Cytiva",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "UK operations HQ; bioprocess & molecular biology tools (historic Amersham site)",
+        "city": "Amersham",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.cytivalifesciences.com",
+        "lat": 51.668,
+        "lng": -0.558
+    },
+    {
+        "name": "Intelligent OMICS",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "AI-driven target discovery (haematological cancers)",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.intelligentomics.com",
+        "lat": 52.952,
+        "lng": -1.139
+    },
+    {
+        "name": "CHAIN Biotechnology",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Clostridium-based microbiome therapeutics",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.chainbiotech.com",
+        "lat": 52.906,
+        "lng": -1.218
+    },
+    {
+        "name": "Inaphaea BioLabs",
+        "sector": "cro",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Cell-based assay services (oncology, women's health)",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://inaphaea.com",
+        "lat": 52.906,
+        "lng": -1.219
+    },
+    {
+        "name": "Locate Bio",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Regenerative medicine / orthobiologics",
+        "city": "Nottingham",
+        "postcode": "N/A",
+        "region": "East Midlands",
+        "website": "https://www.locatebio.com",
+        "lat": 52.906,
+        "lng": -1.22
+    },
+    {
+        "name": "QIAGEN",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Molecular & companion diagnostics centre of excellence (Citylabs)",
+        "city": "Manchester",
+        "postcode": "N/A",
+        "region": "North West",
+        "website": "https://www.qiagen.com",
+        "lat": 53.462,
+        "lng": -2.225
+    },
+    {
+        "name": "Elasmogen",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "VNAR (soloMER) antibody therapeutics",
+        "city": "Aberdeen",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.elasmogen.com",
+        "lat": 57.158,
+        "lng": -2.131
+    },
+    {
+        "name": "TauRx Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Tau-aggregation inhibitors for Alzheimer's disease",
+        "city": "Aberdeen",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.taurx.com",
+        "lat": 57.165,
+        "lng": -2.099
+    },
+    {
+        "name": "NovaBiotics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Antimicrobial & antifungal peptide therapeutics",
+        "city": "Aberdeen",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.novabiotics.co.uk",
+        "lat": 57.158,
+        "lng": -2.132
+    },
+    {
+        "name": "EpitogenX",
+        "sector": "biotech",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Immunotherapy & vaccine antigen discovery",
+        "city": "Aberdeen",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://epitogenx.com",
+        "lat": 57.158,
+        "lng": -2.133
+    },
+    {
+        "name": "Cyclacel Pharmaceuticals",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Oncology cell-cycle (CDK) inhibitor drug development",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.cyclacel.com",
+        "lat": 56.457,
+        "lng": -2.978
+    },
+    {
+        "name": "Ubiquigent",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Deubiquitylase-focused drug discovery services",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.ubiquigent.com",
+        "lat": 56.457,
+        "lng": -2.979
+    },
+    {
+        "name": "BioAscent Discovery",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Compound management & integrated drug discovery CRO",
+        "city": "Newhouse",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.bioascent.com",
+        "lat": 55.82,
+        "lng": -3.88
+    },
+    {
+        "name": "TC BioPharm",
+        "sector": "biotech",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Allogeneic gamma-delta CAR-T cell therapy",
+        "city": "Motherwell",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.tcbiopharm.com",
+        "lat": 55.83,
+        "lng": -3.9
+    },
+    {
+        "name": "TRIMTECH Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Small-molecule degraders of protein aggregates (neurodegeneration)",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.trimtechtx.com",
+        "lat": 52.131,
+        "lng": 0.205
+    },
+    {
+        "name": "Insmed",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Rare-disease biopharmaceutical R&D (UK research site)",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.insmed.com",
+        "lat": 52.131,
+        "lng": 0.206
+    },
+    {
+        "name": "Xap Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Precision therapeutics & novel drug delivery",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.xaptherapeutics.com",
+        "lat": 52.131,
+        "lng": 0.207
+    },
+    {
+        "name": "Adrestia Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Genetic-buffering / synthetic-lethality drug discovery",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.adrestiatx.com",
+        "lat": 52.131,
+        "lng": 0.204
+    },
+    {
+        "name": "PolyProx Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Targeted protein degradation therapeutics",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.polyprox.co.uk",
+        "lat": 52.131,
+        "lng": 0.203
+    },
+    {
+        "name": "PredictImmune",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Prognostic immune-biomarker tests for chronic disease",
+        "city": "Babraham",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.predictimmune.com",
+        "lat": 52.131,
+        "lng": 0.208
+    },
+    {
+        "name": "Gilead Sciences",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "med_chem",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Antiviral & oncology research (UK site)",
+        "city": "Great Abington",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.gilead.com",
+        "lat": 52.118,
+        "lng": 0.243
+    },
+    {
+        "name": "Vernalis",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "structural_bio",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Fragment- & structure-based drug discovery (R&D services)",
+        "city": "Great Abington",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.vernalis.com",
+        "lat": 52.118,
+        "lng": 0.244
+    },
+    {
+        "name": "UCB",
+        "sector": "pharma",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Biopharma immunology & neurology R&D (UK site)",
+        "city": "Great Abington",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.ucb.com",
+        "lat": 52.118,
+        "lng": 0.242
+    },
+    {
+        "name": "Isomerase Therapeutics",
+        "sector": "cro",
+        "disciplines": [
+            "biochem",
+            "synth_chem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Microbial natural-product drug discovery & development services",
+        "city": "Saffron Walden",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.isomerase.co.uk",
+        "lat": 52.06,
+        "lng": 0.25
+    },
+    {
+        "name": "Isogenica",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Antibody & peptide display discovery platforms",
+        "city": "Saffron Walden",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.isogenica.com",
+        "lat": 52.06,
+        "lng": 0.251
+    },
+    {
+        "name": "Diagnostics for the Real World",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Point-of-care molecular diagnostics (SAMBA)",
+        "city": "Saffron Walden",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.drw-ltd.com",
+        "lat": 52.06,
+        "lng": 0.249
+    },
+    {
+        "name": "Charles River Laboratories",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "synth_chem",
+            "dmpk",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated drug discovery centre of excellence (ex-Argenta)",
+        "city": "Harlow",
+        "postcode": "N/A",
+        "region": "East of England",
+        "website": "https://www.criver.com",
+        "lat": 51.772,
+        "lng": 0.11
+    },
+    {
+        "name": "Exscientia",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "AI-driven drug discovery & design (now part of Recursion)",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.exscientia.ai",
+        "lat": 56.457,
+        "lng": -2.978
+    },
+    {
+        "name": "Tay Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "University of Dundee drug-discovery spin-out",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.taytherapeutics.com",
+        "lat": 56.457,
+        "lng": -2.979
+    },
+    {
+        "name": "Ten Bio",
+        "sector": "biotech",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Human skin-explant technology for drug & cosmetic testing",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.tenbio.com",
+        "lat": 56.462,
+        "lng": -2.989
+    },
+    {
+        "name": "Chemveda Life Sciences",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated drug-discovery chemistry services (European base)",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.chemveda.com",
+        "lat": 56.457,
+        "lng": -2.977
+    },
+    {
+        "name": "Centre for Targeted Protein Degradation",
+        "sector": "academic",
+        "disciplines": [
+            "biochem",
+            "med_chem",
+            "structural_bio"
+        ],
+        "employees": "Unknown",
+        "description": "Univ. Dundee TPD research centre (Ciulli group)",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.dundee.ac.uk",
+        "lat": 56.458,
+        "lng": -2.978
+    },
+    {
+        "name": "James Hutton Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Crop, plant & environmental science research institute",
+        "city": "Dundee",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.hutton.ac.uk",
+        "lat": 56.457,
+        "lng": -3.063
+    },
+    {
+        "name": "BDD Pharma",
+        "sector": "pharma",
+        "disciplines": [
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Oral drug-delivery technology (OralogiK)",
+        "city": "Newhouse",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.bddpharma.com",
+        "lat": 55.82,
+        "lng": -3.88
+    },
+    {
+        "name": "ClydeBio",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Synthetic-biology & assay development services",
+        "city": "Newhouse",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.clydebio.com",
+        "lat": 55.82,
+        "lng": -3.88
+    },
+    {
+        "name": "Keltic Pharma Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Small-molecule therapeutics discovery",
+        "city": "Newhouse",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.kelticpharma.com",
+        "lat": 55.82,
+        "lng": -3.88
+    },
+    {
+        "name": "Aurum Biosciences",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Theranostic imaging for stroke & ischaemic disease",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.aurumbiosciences.com",
+        "lat": 55.86,
+        "lng": -4.25
+    },
+    {
+        "name": "BioClavis",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Targeted transcriptomic profiling diagnostics",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.bioclavis.com",
+        "lat": 55.862,
+        "lng": -4.288
+    },
+    {
+        "name": "Clyde Biosciences",
+        "sector": "cro",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Cardiac safety / cellular electrophysiology assays",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.clydebiosciences.com",
+        "lat": 55.862,
+        "lng": -4.288
+    },
+    {
+        "name": "REPROCELL Europe",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Human-tissue & iPSC drug-discovery services",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.reprocell.com",
+        "lat": 55.82,
+        "lng": -3.88
+    },
+    {
+        "name": "Aquila Biomedical",
+        "sector": "cro",
+        "disciplines": [
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Preclinical immuno-oncology assay services (Concept brand)",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.conceptlifesciences.com",
+        "lat": 55.922,
+        "lng": -3.135
+    },
+    {
+        "name": "OracleBio",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Quantitative digital pathology & image analysis",
+        "city": "Newhouse",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.oraclebio.com",
+        "lat": 55.82,
+        "lng": -3.88
+    },
+    {
+        "name": "Sartorius BioOutsource",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Biologics & biosimilar bioassay testing services",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.sartorius.com",
+        "lat": 55.86,
+        "lng": -4.3
+    },
+    {
+        "name": "Melio Bio",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "med_chem"
+        ],
+        "employees": "Unknown",
+        "description": "Novel receptor inhibitors for obesity & comorbidities",
+        "city": "Glasgow",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.meliobio.com",
+        "lat": 55.86,
+        "lng": -4.25
+    },
+    {
+        "name": "Edinburgh Molecular Imaging",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Optical molecular imaging agents for image-guided therapy",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.edinburgh-imaging.com",
+        "lat": 55.922,
+        "lng": -3.135
+    },
+    {
+        "name": "CENSO Biotechnologies",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "iPSC-derived cell models for drug discovery",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.censobio.com",
+        "lat": 55.864,
+        "lng": -3.205
+    },
+    {
+        "name": "Cytomos",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "computational"
+        ],
+        "employees": "Unknown",
+        "description": "Cytometry-based predictive analytics for bioprocessing",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.cytomos.com",
+        "lat": 55.864,
+        "lng": -3.205
+    },
+    {
+        "name": "Alba Bioscience",
+        "sector": "biotech",
+        "disciplines": [
+            "biochem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Blood-typing & diagnostic bio-manufacturing (Quotient)",
+        "city": "Penicuik",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.albabioscience.com",
+        "lat": 55.831,
+        "lng": -3.198
+    },
+    {
+        "name": "Biotangents",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Molecular diagnostics for human & animal health",
+        "city": "Penicuik",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.biotangents.com",
+        "lat": 55.831,
+        "lng": -3.198
+    },
+    {
+        "name": "VectorBuilder",
+        "sector": "cro",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Gene-delivery vector design & manufacturing services",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.vectorbuilder.com",
+        "lat": 55.864,
+        "lng": -3.205
+    },
+    {
+        "name": "Cambrex Edinburgh",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Solid-form & analytical drug-substance services (ex-Solid Form Solutions)",
+        "city": "Edinburgh",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.cambrex.com",
+        "lat": 55.864,
+        "lng": -3.205
+    },
+    {
+        "name": "Moredun Research Institute",
+        "sector": "academic",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Livestock infectious-disease & vaccine research institute",
+        "city": "Penicuik",
+        "postcode": "N/A",
+        "region": "Scotland",
+        "website": "https://www.moredun.org.uk",
+        "lat": 55.831,
+        "lng": -3.198
+    },
+    {
+        "name": "Recursion",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "med_chem",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "AI-driven drug discovery; chemistry automation & separation science (UK site)",
+        "city": "Milton Park",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.recursion.com",
+        "lat": 51.617,
+        "lng": -1.288
+    },
+    {
+        "name": "Arctoris",
+        "sector": "biotech",
+        "disciplines": [
+            "computational",
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Automated (Ulysses) robotics + AI drug-discovery platform",
+        "city": "Milton Park",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.arctoris.com",
+        "lat": 51.617,
+        "lng": -1.286
+    },
+    {
+        "name": "Dalriada Drug Discovery",
+        "sector": "cro",
+        "disciplines": [
+            "med_chem",
+            "synth_chem",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Integrated medicinal-chemistry & drug-discovery services CRO",
+        "city": "Milton Park",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.dalriadadd.com",
+        "lat": 51.617,
+        "lng": -1.287
+    },
+    {
+        "name": "Hypha Discovery",
+        "sector": "cro",
+        "disciplines": [
+            "synth_chem",
+            "biochem",
+            "dmpk"
+        ],
+        "employees": "Unknown",
+        "description": "Metabolite synthesis & natural-product CRO (pharma/agrochem)",
+        "city": "Milton Park",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.hyphadiscovery.co.uk",
+        "lat": 51.623,
+        "lng": -1.286
+    },
+    {
+        "name": "PsiOxus Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "biology",
+            "biochem"
+        ],
+        "employees": "Unknown",
+        "description": "Oncolytic virus / armed adenovirus cancer therapeutics",
+        "city": "Milton Park",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.psioxus.com",
+        "lat": 51.623,
+        "lng": -1.286
+    },
+    {
+        "name": "Summit Therapeutics",
+        "sector": "biotech",
+        "disciplines": [
+            "med_chem",
+            "biology"
+        ],
+        "employees": "Unknown",
+        "description": "Anti-infective & oncology small-molecule drug discovery (UK base)",
+        "city": "Milton Park",
+        "postcode": "N/A",
+        "region": "South East",
+        "website": "https://www.smmttx.com",
+        "lat": 51.624,
+        "lng": -1.286
+    }
+]

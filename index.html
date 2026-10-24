@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Drug Discovery Resources</title>
+<link rel="alternate" type="application/rss+xml" title="Free Med Chem Webinars (RSS 2.0)" href="/feed.xml"/>
+<link rel="alternate" type="application/atom+xml" title="Free Med Chem Webinars (Atom 1.0)" href="/atom.xml"/>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+    background:linear-gradient(135deg,#0d3a54 0%,#1a7a9a 100%);
+    background-attachment:fixed;
+    color:#fff;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  .hero{
+    text-align:center;
+    padding:64px 24px 40px;
+    max-width:760px;
+    margin:0 auto;
+  }
+  .label{
+    font-size:11px;letter-spacing:.35em;font-weight:700;color:#7dd3fc;
+    text-transform:uppercase;margin-bottom:18px;
+  }
+  h1{
+    font-family:Georgia,serif;font-size:46px;font-weight:700;line-height:1.15;
+    margin-bottom:18px;color:#fff;
+  }
+  .hero p{
+    font-size:16px;color:#bae6fd;line-height:1.6;max-width:520px;margin:0 auto;
+  }
+  /* Resource cards */
+  .resources{
+    flex:1;
+    max-width:880px;width:100%;margin:0 auto;padding:8px 24px 48px;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;
+  }
+  .card{
+    background:#fff;border-radius:14px;padding:28px;color:#1a2744;
+    text-decoration:none;display:flex;flex-direction:column;
+    box-shadow:0 4px 20px rgba(0,0,0,.15);
+    transition:transform .18s,box-shadow .18s;
+    position:relative;overflow:hidden;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(0,0,0,.22)}
+  .card.disabled{opacity:.55;pointer-events:none}
+  .card-icon{font-size:30px;margin-bottom:14px}
+  .card h2{font-family:Georgia,serif;font-size:20px;color:#0f4d6b;margin-bottom:8px;line-height:1.25}
+  .card p{font-size:14px;color:#4a5568;line-height:1.55;flex:1}
+  .card .cta{
+    margin-top:16px;font-size:14px;font-weight:700;color:#0f4d6b;
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .card .arrow{transition:transform .18s}
+  .card:hover .arrow{transform:translateX(4px)}
+  .card .badge{
+    position:absolute;top:16px;right:16px;font-size:10px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:10px;
+    background:#edf2f7;color:#718096;
+  }
+  /* Footer */
+  footer{
+    border-top:1px solid rgba(255,255,255,.15);
+    padding:28px 24px;text-align:center;
+  }
+  .footer-links{
+    display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-bottom:14px;
+  }
+  .footer-links a{
+    color:#bae6fd;text-decoration:none;font-size:13px;font-weight:600;
+    transition:color .15s;
+  }
+  .footer-links a:hover{color:#fff;text-decoration:underline}
+  .footer-note{font-size:12px;color:rgba(255,255,255,.45);line-height:1.6}
+  @media (max-width:640px){
+    .hero{padding:44px 18px 28px}
+    h1{font-size:32px}
+    .label{font-size:10px;letter-spacing:.3em}
+    .hero p{font-size:15px}
+    .resources{padding:8px 16px 36px;gap:14px}
+    .card{padding:22px}
+  }
+</style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="label">For Medicinal Chemists</div>
+    <h1>Drug Discovery Resources</h1>
+    <p>A growing collection of free, curated resources for early-career scientists working in drug discovery.</p>
+  </div>
+
+  <main class="resources">
+
+    <a class="card" href="medchem-webinars-viewer.html">
+      <div class="card-icon">📅</div>
+      <h2>Free Med Chem Webinars</h2>
+      <p>A regularly-updated, searchable list of free live webinars relevant to medicinal chemists — filter by topic, export to your calendar, or save as PDF.</p>
+      <span class="cta">Browse webinars <span class="arrow">→</span></span>
+    </a>
+
+    <a class="card" href="employers-map.html">
+      <div class="card-icon">🗺️</div>
+      <h2>U.K. Drug Discovery Employers</h2>
+      <p>An interactive map of pharma, biotech, CRO, and academic drug discovery employers across the U.K. — filter by sector, discipline, and region.</p>
+      <span class="cta">Explore the map <span class="arrow">→</span></span>
+    </a>
+
+    <a class="card" href="placements.html">
+      <div class="card-icon">🔬</div>
+      <h2>Chemistry Industrial Placements</h2>
+      <p>Available 12-month undergraduate industrial placement roles for the 2027/28 academic year &mdash; filter by chemistry discipline, location, and closing date.</p>
+      <span class="cta">Browse placements <span class="arrow">&rarr;</span></span>
+    </a>
+
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+    <div class="footer-note">
+      A personal project &middot; not affiliated with any employer or organisation<br>
+      &copy; 2026 Drug Discovery Resources
+    </div>
+  </footer>
+
+</body>
+</html>

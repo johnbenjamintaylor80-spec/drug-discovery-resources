@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.venv/
+venv/
+
+# Firebase
+.firebase/
+hosting..cache
+
+# Sensitive configs
+.slack_config.json
+
+# Temporary exports & digests
+*.eml
+*.csv
+webinars_filtered_export.json
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
