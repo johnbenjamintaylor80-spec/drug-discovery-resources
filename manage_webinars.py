@@ -9,13 +9,17 @@ Capabilities:
   - Export upcoming webinars to Google Calendar CSV
 """
 import os
+import re
 import sys
 import json
 import shutil
 import glob
 import argparse
+import urllib.request
+import urllib.error
 from datetime import datetime, date
 from collections import Counter
+from zoneinfo import ZoneInfo
 
 # Ensure UTF-8 output on Windows consoles
 if sys.platform == "win32" and hasattr(sys.stdout, "reconfigure"):
@@ -26,6 +30,9 @@ if sys.platform == "win32" and hasattr(sys.stdout, "reconfigure"):
         pass
 
 from pipeline.webinar_schema import (
+    VALID_TAGS,
+    is_valid_tag,
+    normalize_url,
     validate_and_clean_webinar,
     is_past_date,
     format_google_calendar_csv_row
@@ -34,8 +41,15 @@ from pipeline.webinar_duplicate_checker import (
     check_webinar_duplicate,
     audit_webinar_dataset
 )
+from pipeline.webinar_sources import (
+    load_sources_registry,
+    build_effective_pass_a,
+    sync_new_sources_to_registry,
+    is_redirect_or_shortener_url,
+)
 
 WEBINARS_FILE = "webinars.json"
+LIVE_WEBINARS_URL = "https://drug-discovery-resources.web.app/webinars.json"
 BACKUPS_DIR = "backups"
 
 def create_backup(path: str = WEBINARS_FILE, prefix: str = "webinars_backup") -> str:
@@ -226,6 +240,10 @@ def cmd_ingest(args):
     if added_count > 0:
         save_dataset(wrapper, live_webinars)
         print(f"\n✓ Successfully merged {added_count} webinar(s) into {WEBINARS_FILE} (Duplicates skipped: {duplicate_count}).")
+        newly_promoted = sync_new_sources_to_registry(live_webinars)
+        if newly_promoted:
+            names = ", ".join(p["name"] for p in newly_promoted)
+            print(f"🧭 Auto-promoted {len(newly_promoted)} new Pass A source(s) into pipeline/webinar_sources.json: {names}")
     else:
         print(f"\nNo new webinars added. All {duplicate_count} candidate(s) were duplicates.")
 
@@ -516,12 +534,435 @@ def cmd_rollback(args):
     wrapper, restored = load_dataset(WEBINARS_FILE)
     print(f"✓ Successfully restored {len(restored)} webinars from {target} into {WEBINARS_FILE}!")
 
+def fetch_live_dataset(
+    url: str = LIVE_WEBINARS_URL,
+    fallback_path: str = WEBINARS_FILE,
+    timeout: int = 15,
+) -> tuple[dict, list, str]:
+    """
+    Fetch the authoritative live webinars.json from Firebase Hosting.
+    Falls back cleanly to local webinars.json if offline or unreachable.
+    """
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": "DrugDiscoveryResources-WebinarSweep/1.0",
+                "Cache-Control": "no-cache",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read().decode("utf-8")
+        data = json.loads(raw)
+        if isinstance(data, list):
+            return {"generated": datetime.now().strftime("%Y-%m-%d"), "webinars": data}, data, f"live ({url})"
+        if isinstance(data, dict):
+            return data, data.get("webinars", []), f"live ({url})"
+    except Exception as exc:
+        wrapper, local_webinars = load_dataset(fallback_path)
+        return wrapper, local_webinars, f"local fallback ({fallback_path}; live fetch failed: {exc})"
+
+    wrapper, local_webinars = load_dataset(fallback_path)
+    return wrapper, local_webinars, f"local ({fallback_path})"
+
+
+def _london_dst_guidance(ref_date: date) -> str:
+    """Return current UK timezone (GMT vs BST) and flag US-UK DST mismatch windows."""
+    london = ZoneInfo("Europe/London")
+    ny = ZoneInfo("America/New_York")
+    dt_noon = datetime(ref_date.year, ref_date.month, ref_date.day, 12, 0, tzinfo=london)
+    lon_tz = dt_noon.tzname() or "GMT/BST"
+    lon_off = int(dt_noon.utcoffset().total_seconds() // 3600)
+    ny_dt = dt_noon.astimezone(ny)
+    ny_tz = ny_dt.tzname() or "ET"
+    ny_off = int(ny_dt.utcoffset().total_seconds() // 3600)
+    diff_hours = lon_off - ny_off
+    mismatch_note = ""
+    if diff_hours != 5:
+        mismatch_note = (
+            f" ⚠️ US–UK DST MISMATCH ACTIVE: London is currently only +{diff_hours}h ahead of US Eastern ({ny_tz}), "
+            "NOT +5h! Double-check every US event's exact date offset."
+        )
+    return (
+        f"London today ({ref_date.isoformat()}): {lon_tz} (UTC{lon_off:+d}). "
+        f"US Eastern ({ny_tz}, UTC{ny_off:+d}) -> London = +{diff_hours}h "
+        f"(e.g. 12:00 {ny_tz} = {12 + diff_hours:02d}:00 London). "
+        "Note: Check the EVENT date (not today's date) during March and Oct/Nov DST transitions!"
+        + mismatch_note
+    )
+
+
+def _strip_json_fences(raw_text: str) -> str:
+    """Allow JSON input wrapped in ```json ... ``` markdown fences."""
+    cleaned = raw_text.strip()
+    m = re.match(r"^```(?:json)?\s*\n(.*?)\n```$", cleaned, flags=re.DOTALL | re.IGNORECASE)
+    if m:
+        return m.group(1).strip()
+    return cleaned
+
+
+def _check_url_reachability(url: str, timeout: int = 10) -> tuple[bool, int, str, str]:
+    """
+    Perform a lightweight HTTP reachability check.
+    Returns (is_ok, status_code, final_url, error_msg).
+    """
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; DrugDiscoveryResources/1.0)"}
+    for method in ("HEAD", "GET"):
+        try:
+            req = urllib.request.Request(url, headers=headers, method=method)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return True, resp.getcode(), resp.geturl(), ""
+        except urllib.error.HTTPError as e:
+            # Some sites block HEAD with 403/405; retry once with GET
+            if method == "HEAD" and e.code in (403, 405, 406, 501):
+                continue
+            # Treat 403 anti-bot challenge as warning rather than hard 404
+            if e.code == 403:
+                return True, 403, e.geturl(), "HTTP 403 (bot-protected; verify in browser)"
+            return False, e.code, e.geturl(), f"HTTP {e.code}"
+        except Exception as e:
+            if method == "HEAD":
+                continue
+            return False, 0, url, str(e)
+    return False, 0, url, "Unreachable"
+
+
+def validate_candidates(
+    candidates: list,
+    existing_webinars: list,
+    reference_date: date | None = None,
+    check_urls: bool = False,
+) -> dict:
+    """
+    Validate, clean, and deduplicate candidate webinars against existing_webinars.
+    Returns a structured dict with 'accepted', 'rejected', and 'warnings'.
+    """
+    today = reference_date or datetime.now().date()
+    accepted = []
+    rejected = []
+    warnings = []
+    batch_seen = list(existing_webinars)
+    existing_norm_urls = {normalize_url(w.get("url", "")): w for w in existing_webinars if w.get("url")}
+    paid_pattern = re.compile(r"(?:£|\$|€|\busd\b|\bgbp\b|\beur\b|\bpaid\b|\bfee\b|\bticket\b|\bcost\b)", re.IGNORECASE)
+
+    for idx, raw_item in enumerate(candidates, 1):
+        if not isinstance(raw_item, dict):
+            rejected.append({"index": idx, "title": str(raw_item)[:60], "errors": ["Candidate entry is not a JSON object"]})
+            continue
+
+        cleaned = validate_and_clean_webinar(raw_item, today)
+        item_errors = []
+        item_warnings = []
+
+        # Required fields
+        for req_field in ("title", "organiser", "date", "url"):
+            if not cleaned.get(req_field):
+                item_errors.append(f"Missing required field '{req_field}'")
+
+        # Date format & future check
+        c_date = cleaned.get("date", "")
+        if c_date and not re.match(r"^\d{4}-\d{2}-\d{2}$", c_date):
+            item_errors.append(f"Invalid ISO date format: '{c_date}' (expected YYYY-MM-DD)")
+        elif c_date and is_past_date(c_date, today):
+            item_errors.append(f"Event date {c_date} is in the past (today: {today.isoformat()})")
+
+        # Tag taxonomy check
+        invalid_tags = [t for t in cleaned.get("tags", []) if not is_valid_tag(t)]
+        if invalid_tags:
+            item_errors.append(f"Non-canonical tag(s): {', '.join(invalid_tags)}")
+        if len(cleaned.get("tags", [])) > 4:
+            item_warnings.append(f"Has {len(cleaned['tags'])} tags (guideline is 1-4)")
+
+        # Deduplication against existing + earlier accepted batch items
+        is_dup, match_type, reason, _ = check_webinar_duplicate(cleaned, batch_seen)
+        if is_dup:
+            item_errors.append(f"Duplicate ({match_type}): {reason}")
+
+        # Redirect / shortener check
+        c_url = cleaned.get("url", "")
+        if c_url and is_redirect_or_shortener_url(c_url):
+            item_warnings.append(f"Redirect/shortener URL detected ({c_url}) — unwrap to canonical event page")
+
+        # Recurring-series URL collision risk (allowed by deduper when date differs, but warn!)
+        norm_url = normalize_url(c_url)
+        if not is_dup and norm_url and norm_url in existing_norm_urls:
+            prior = existing_norm_urls[norm_url]
+            item_warnings.append(
+                f"URL-collision risk (recurring series): shares URL with '{prior.get('title')}' ({prior.get('date')})"
+            )
+
+        # TBC fields
+        tbc_fields = [f for f in ("speakers", "timeLocal") if str(cleaned.get(f, "")).upper() == "TBC"]
+        if tbc_fields:
+            item_warnings.append(f"TBC field(s): {', '.join(tbc_fields)}")
+
+        # Paid event reminder
+        if paid_pattern.search(cleaned.get("summary", "")):
+            item_warnings.append("Mentions price/fee in summary — confirm cost is clearly stated and note in review")
+
+        # Optional live URL reachability check
+        if check_urls and c_url and not item_errors:
+            ok, code, final_url, err = _check_url_reachability(c_url)
+            if not ok:
+                item_errors.append(f"URL unreachable ({err}): {c_url}")
+            else:
+                if err:
+                    item_warnings.append(err)
+                final_norm = normalize_url(final_url)
+                if final_norm and final_norm != norm_url and not is_redirect_or_shortener_url(final_url):
+                    item_warnings.append(f"URL redirects to canonical page: {final_norm}")
+
+        if item_errors:
+            rejected.append({
+                "index": idx,
+                "title": cleaned.get("title") or f"Item #{idx}",
+                "date": c_date,
+                "errors": item_errors,
+            })
+        else:
+            # Emit exact 8-key schema for Ingest & Curate workbench
+            export_obj = {
+                "title": cleaned["title"],
+                "organiser": cleaned["organiser"],
+                "speakers": cleaned["speakers"],
+                "date": cleaned["date"],
+                "timeLocal": cleaned["timeLocal"],
+                "summary": cleaned["summary"],
+                "url": cleaned["url"],
+                "tags": cleaned["tags"],
+            }
+            accepted.append(export_obj)
+            batch_seen.append(cleaned)
+            if item_warnings:
+                warnings.append({
+                    "title": export_obj["title"],
+                    "date": export_obj["date"],
+                    "warnings": item_warnings,
+                })
+
+    accepted.sort(key=lambda x: x.get("date", "9999-99-99"))
+    return {"accepted": accepted, "rejected": rejected, "warnings": warnings}
+
+
+def cmd_search_context(args):
+    """
+    Print lossless weekly sweep context:
+      - Existing upcoming webinars (for exact deduplication without WebFetch chunking)
+      - Existing upcoming webinars with TBC speakers/time (for enrichment checks)
+      - Full Pass A high-priority sources (curated registry + any newly uploaded sources auto-promoted from webinars.json)
+      - Pass B, Pass C, canonical tag list, and current London GMT/BST guidance
+    """
+    if getattr(args, "live", False):
+        wrapper, webinars, source_desc = fetch_live_dataset()
+    else:
+        wrapper, webinars = load_dataset()
+        source_desc = f"local ({WEBINARS_FILE})"
+
+    today = datetime.now().date()
+    upcoming = [w for w in webinars if not is_past_date(w.get("date", ""), today)]
+    upcoming.sort(key=lambda x: x.get("date", "9999-99-99"))
+    tbc_upcoming = [
+        w for w in upcoming
+        if str(w.get("speakers", "")).strip().upper() == "TBC"
+        or str(w.get("timeLocal", "")).strip().upper() == "TBC"
+    ]
+
+    registry = load_sources_registry()
+    if getattr(args, "sync_sources", False):
+        newly_saved = sync_new_sources_to_registry(webinars)
+        if newly_saved:
+            registry = load_sources_registry()
+    else:
+        newly_saved = []
+
+    curated_pass_a, auto_promoted = build_effective_pass_a(webinars, registry=registry)
+    dst_info = _london_dst_guidance(today)
+
+    if getattr(args, "json", False):
+        payload = {
+            "today": today.isoformat(),
+            "datasetSource": source_desc,
+            "datasetGenerated": wrapper.get("generated"),
+            "totalWebinars": len(webinars),
+            "upcomingCount": len(upcoming),
+            "dstGuidance": dst_info,
+            "upcomingWebinars": [
+                {
+                    "date": w.get("date", ""),
+                    "timeLocal": w.get("timeLocal", "TBC"),
+                    "title": w.get("title", ""),
+                    "organiser": w.get("organiser", ""),
+                    "speakers": w.get("speakers", "TBC"),
+                    "url": w.get("url", ""),
+                }
+                for w in upcoming
+            ],
+            "tbcUpcomingToEnrich": [
+                {
+                    "date": w.get("date", ""),
+                    "title": w.get("title", ""),
+                    "organiser": w.get("organiser", ""),
+                    "speakers": w.get("speakers", "TBC"),
+                    "timeLocal": w.get("timeLocal", "TBC"),
+                    "url": w.get("url", ""),
+                }
+                for w in tbc_upcoming
+            ],
+            "passA": sorted(curated_pass_a, key=lambda x: (-x["historical_count"], x["name"].lower())),
+            "autoPromotedPassA": auto_promoted,
+            "passB": registry.get("pass_b", []),
+            "passC": registry.get("pass_c", []),
+            "validTags": VALID_TAGS,
+            "newlySyncedSources": [s["name"] for s in newly_saved],
+        }
+        print(json.dumps(payload, indent=2, ensure_ascii=False))
+        return
+
+    print("\n======================================================================")
+    print("🧭 WEEKLY WEBINAR SWEEP CONTEXT (LIVE DEDUPE & AUTO-GROWING PASS A)")
+    print("======================================================================")
+    print(f"Today:          {today.isoformat()}")
+    print(f"Dataset Source: {source_desc} (generated: {wrapper.get('generated', 'N/A')})")
+    print(f"Total Webinars: {len(webinars)} ({len(upcoming)} upcoming, {len(webinars) - len(upcoming)} archive)")
+    print(f"Timezone Note:  {dst_info}")
+    if newly_saved:
+        print(f"Synced to registry: {', '.join(s['name'] for s in newly_saved)}")
+
+    print(f"\n📅 EXISTING UPCOMING WEBINARS ({len(upcoming)}) — DO NOT DUPLICATE:")
+    for w in upcoming:
+        print(f"  • {w.get('date')} | {w.get('title')} | {w.get('organiser')} | {w.get('url')}")
+
+    print(f"\n⏳ EXISTING UPCOMING WITH TBC FIELDS ({len(tbc_upcoming)}) — CHECK FOR CONFIRMED SPEAKERS/TIME:")
+    if not tbc_upcoming:
+        print("  (None)")
+    for w in tbc_upcoming:
+        missing = []
+        if str(w.get("speakers", "")).strip().upper() == "TBC":
+            missing.append("speakers=TBC")
+        if str(w.get("timeLocal", "")).strip().upper() == "TBC":
+            missing.append("timeLocal=TBC")
+        print(f"  • {w.get('date')} | {w.get('title')} ({', '.join(missing)}) | {w.get('url')}")
+
+    print(f"\n🎯 PASS A — HIGH-PRIORITY CURATED SOURCES ({len(curated_pass_a)}):")
+    for src in sorted(curated_pass_a, key=lambda x: (-x["historical_count"], x["name"].lower())):
+        urls_str = ", ".join(src.get("urls", [])) or "(search by name)"
+        print(f"  • [{src['historical_count']:2d} past/live] {src['name']} -> {urls_str}")
+
+    if auto_promoted:
+        print(f"\n🚀 PASS A — AUTO-PROMOTED FROM NEWLY UPLOADED WEBINARS ({len(auto_promoted)}):")
+        for src in auto_promoted:
+            urls_str = ", ".join(src.get("urls", [])) or ", ".join(src.get("sample_event_urls", []))
+            print(f"  • [{src['historical_count']:2d}] {src['name']} -> {urls_str}")
+
+    print(f"\n🔎 PASS B — DEEPER NET CROs & SUPPLIERS ({len(registry.get('pass_b', []))}):")
+    print("  " + ", ".join(registry.get("pass_b", [])))
+
+    print(f"\n🎓 PASS C — ADJACENT STEM / CAREERS / WELLBEING:")
+    for item in registry.get("pass_c", []):
+        print(f"  • {item}")
+
+    print(f"\n🏷️ VALID CANONICAL TAGS ({len(VALID_TAGS)}):")
+    print("  " + ", ".join(f'"{t}"' for t in VALID_TAGS))
+    print("======================================================================\n")
+
+
+def cmd_check_candidates(args):
+    """
+    Validate, clean, and deduplicate candidate webinars against live/local webinars.json
+    without modifying webinars.json. Optionally verify URLs and write clean JSON output.
+    """
+    if args.file:
+        if not os.path.exists(args.file):
+            print(f"Error: File not found: {args.file}")
+            sys.exit(1)
+        with open(args.file, "r", encoding="utf-8") as f:
+            raw_content = f.read()
+    elif args.text:
+        raw_content = args.text
+    else:
+        print("Error: Specify either --file or --text")
+        sys.exit(1)
+
+    try:
+        parsed = json.loads(_strip_json_fences(raw_content))
+    except json.JSONDecodeError as e:
+        print(f"❌ Invalid JSON input: {e}")
+        sys.exit(1)
+
+    candidates = parsed if isinstance(parsed, list) else [parsed]
+    if getattr(args, "live", False):
+        _, existing_webinars, source_desc = fetch_live_dataset()
+    else:
+        _, existing_webinars = load_dataset()
+        source_desc = f"local ({WEBINARS_FILE})"
+
+    result = validate_candidates(
+        candidates,
+        existing_webinars,
+        reference_date=datetime.now().date(),
+        check_urls=getattr(args, "check_urls", False),
+    )
+
+    accepted = result["accepted"]
+    rejected = result["rejected"]
+    warnings = result["warnings"]
+
+    print(f"\n======================================================================")
+    print(f"✅ CANDIDATE VALIDATION & DEDUPE REPORT ({source_desc})")
+    print(f"======================================================================")
+    print(f"Submitted: {len(candidates)} | Accepted (new & valid): {len(accepted)} | Rejected: {len(rejected)}")
+
+    if rejected:
+        print("\n❌ REJECTED CANDIDATES:")
+        for r in rejected:
+            print(f"  • [{r.get('date', '?')}] {r['title']}")
+            for err in r["errors"]:
+                print(f"      - {err}")
+
+    if warnings:
+        print("\n⚠️ WARNINGS / REVIEW NOTES (accepted items):")
+        for w in warnings:
+            print(f"  • [{w.get('date', '?')}] {w['title']}")
+            for msg in w["warnings"]:
+                print(f"      - {msg}")
+
+    if args.json_out:
+        with open(args.json_out, "w", encoding="utf-8") as f:
+            json.dump(accepted, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+        print(f"\n💾 Wrote {len(accepted)} clean candidate(s) to {args.json_out}")
+    elif accepted:
+        print("\n📋 CLEAN READY-TO-PASTE JSON:")
+        print(json.dumps(accepted, indent=2, ensure_ascii=False))
+    print("======================================================================\n")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Manage Free Med Chem & Drug Discovery Webinars")
     subparsers = parser.add_subparsers(dest="command", help="Command to run")
 
     # stats
     subparsers.add_parser("stats", help="Show dataset summary statistics")
+
+    # search-context
+    p_ctx = subparsers.add_parser(
+        "search-context",
+        help="Dump lossless upcoming list, TBC enrichments, and auto-growing Pass A sources for weekly sweeps",
+    )
+    p_ctx.add_argument("--live", action="store_true", help="Fetch live webinars.json from Firebase Hosting (falls back to local)")
+    p_ctx.add_argument("--json", action="store_true", help="Output structured JSON instead of human-readable text")
+    p_ctx.add_argument("--sync-sources", action="store_true", help="Persist newly auto-promoted sources into pipeline/webinar_sources.json")
+
+    # check-candidates
+    p_chk = subparsers.add_parser(
+        "check-candidates",
+        help="Validate schema, tags, dates, URLs, and deduplication on candidate JSON without modifying webinars.json",
+    )
+    p_chk.add_argument("--file", help="Path to candidate JSON file")
+    p_chk.add_argument("--text", help="Raw candidate JSON string")
+    p_chk.add_argument("--live", action="store_true", help="Dedupe against live webinars.json from Firebase Hosting")
+    p_chk.add_argument("--check-urls", action="store_true", help="Perform HTTP reachability & redirect checks on candidate URLs")
+    p_chk.add_argument("--json-out", help="Optional output file path for the clean, deduplicated JSON array")
 
     # check-duplicates
     subparsers.add_parser("check-duplicates", help="Audit dataset for duplicate entries")
@@ -587,6 +1028,8 @@ def main():
 
     dispatch = {
         "stats": cmd_stats,
+        "search-context": cmd_search_context,
+        "check-candidates": cmd_check_candidates,
         "check-duplicates": cmd_check_duplicates,
         "deprecate-past": cmd_deprecate_past,
         "ingest": cmd_ingest,
