@@ -10,23 +10,29 @@ A 2-part semi-automated pipeline to discover, de-duplicate, curate, and publish 
 
 ## 🚀 Part 1: Sourcing & Extraction Prompts
 
-### Option 1: Weekly Sweep via Gemini Pro (Google Search Grounding)
+### Option 0 (Recommended): Automated Weekly Sweep via Antigravity (`weekly-webinars-search`)
+- **Schedule:** Runs automatically every **Friday at 07:00 UK time (`Europe/London`)** (`CRON_TZ=Europe/London 0 7 * * 5`).
+- **Prompt & Setup:** [pipeline/prompts/antigravity_webinars_weekly_sweep.md](pipeline/prompts/antigravity_webinars_weekly_sweep.md)
+- **Living Pass A Source Registry:** [pipeline/webinar_sources.json](pipeline/webinar_sources.json) + [pipeline/webinar_sources.py](pipeline/webinar_sources.py) — includes all original core societies/series plus every historically fertile organiser and website from `webinars.json`, and **automatically promotes any newly uploaded organiser or non-generic domain** from live `webinars.json` into Pass A on every run.
+- **Workflow:** Calls `python3 manage_webinars.py search-context --live` (lossless live dedupe + auto-growing Pass A + TBC enrichment list), runs the 4-pass web & Gmail sweep, validates candidates via `python3 manage_webinars.py check-candidates --live --check-urls`, and delivers a **review-first ready-to-paste JSON array** for the website's **"⚡ Ingest & Curate"** workbench without modifying `webinars.json` automatically.
+
+### Option 1: Manual Weekly Sweep via Gemini Pro (Google Search Grounding)
 1. Open [Gemini](https://gemini.google.com/) with your Pro / Advanced subscription.
-2. Open [pipeline/prompts/gemini_webinars_weekly_sweep.md](file:///c:/Users/johnb/OneDrive/Documents/Drug%20Discovery%20Resources/pipeline/prompts/gemini_webinars_weekly_sweep.md) and copy the prompt text.
+2. Open [pipeline/prompts/gemini_webinars_weekly_sweep.md](pipeline/prompts/gemini_webinars_weekly_sweep.md) and copy the prompt text.
 3. Paste it into Gemini and run.
 4. Copy the resulting JSON array.
 5. **Safest & Recommended (CLI Ingest)**: Save the JSON snippet or ingest directly via command line:
    ```bash
    python manage_webinars.py ingest --text "[paste JSON here]"
    ```
-   *This automatically creates a safety backup, merges candidates with existing events, prevents duplicates, and sorts chronologically.*
+   *This automatically creates a safety backup, merges candidates with existing events, prevents duplicates, auto-promotes new sources into Pass A, and sorts chronologically.*
 6. **Alternative (In-Browser Curation)**: In your web app (`medchem-webinars-viewer.html`), click **"⚡ Ingest & Curate"** at the top right, paste into **"Import JSON / Paste Block"**, and click **"Inspect & De-duplicate"**.
    *(Note: If opening the HTML file directly via `file://`, verify that your live database is loaded or click "📂 Load Existing webinars.json" first to avoid curating against an empty dataset).*
 
-### Option 2: Weekly Sweep via Claude Pro (Claude with Web Search)
+### Option 2: Manual Weekly Sweep via Claude Pro (Claude with Web Search)
 1. Open [Claude.ai](https://claude.ai/) with your Pro subscription.
 2. Ensure **Web Search** is active.
-3. Copy the prompt from [pipeline/prompts/claude_webinars_weekly_sweep.md](file:///c:/Users/johnb/OneDrive/Documents/Drug%20Discovery%20Resources/pipeline/prompts/claude_webinars_weekly_sweep.md).
+3. Copy the prompt from [pipeline/prompts/claude_webinars_weekly_sweep.md](pipeline/prompts/claude_webinars_weekly_sweep.md).
 4. Run the prompt and copy the resulting JSON array.
 5. Ingest via the in-browser **"⚡ Ingest & Curate"** modal or CLI:
    ```bash
@@ -35,7 +41,7 @@ A 2-part semi-automated pipeline to discover, de-duplicate, curate, and publish 
 
 ### Option 3: Convert a Single Webpage URL or Newsletter Text
 When you receive an email newsletter (e.g. from RSC, ACS, DDW, Drug Hunter) or find an event registration page:
-1. Copy the prompt from [pipeline/prompts/single_webinar_extractor.md](file:///c:/Users/johnb/OneDrive/Documents/Drug%20Discovery%20Resources/pipeline/prompts/single_webinar_extractor.md).
+1. Copy the prompt from [pipeline/prompts/single_webinar_extractor.md](pipeline/prompts/single_webinar_extractor.md).
 2. Paste into Gemini or Claude along with the URL or copied email snippet.
 3. Copy the outputted JSON object and paste it into the **"⚡ Ingest & Curate"** modal.
 
@@ -70,6 +76,13 @@ Open `medchem-webinars-viewer.html` and click **"⚡ Ingest & Curate"**:
 ```bash
 # View webinar statistics (upcoming vs past, top organisers, tags)
 python manage_webinars.py stats
+
+# Print lossless upcoming list, TBC enrichments, DST guidance, and auto-growing Pass A sources
+python manage_webinars.py search-context --live
+python manage_webinars.py search-context --live --sync-sources
+
+# Validate & deduplicate candidate sweep JSON against live webinars.json (without modifying webinars.json)
+python manage_webinars.py check-candidates --file sweep_candidates.json --live --check-urls --json-out clean_new.json
 
 # Audit database for duplicate entries
 python manage_webinars.py check-duplicates

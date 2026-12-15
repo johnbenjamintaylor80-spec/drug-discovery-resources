@@ -1,0 +1,560 @@
+{
+  "description": "Curated source registry for the weekly Medicinal Chemistry & Drug Discovery webinar sweep. Pass A combines all original core organisers with every fertile historical organiser/website from webinars.json. Any new organiser or non-generic domain appearing in future uploaded webinars is automatically promoted into Pass A at runtime by pipeline/webinar_sources.py.",
+  "ignored_generic_hosts": [
+    "zoom.us",
+    "hubspotlinks.com",
+    "lnkd.in",
+    "bit.ly",
+    "tinyurl.com",
+    "t.co",
+    "eventbrite.com",
+    "eventbrite.co.uk",
+    "on24.com",
+    "edifydigitalmedia.com",
+    "resources.industrydive.com",
+    "connect.discoveracs.org",
+    "sites.google.com",
+    "gotowebinar.com",
+    "brighttalk.com",
+    "teams.microsoft.com",
+    "meet.google.com",
+    "forms.gle",
+    "youtube.com",
+    "youtu.be",
+    "vimeo.com"
+  ],
+  "pass_a": [
+    {
+      "name": "Royal Society of Chemistry (RSC — PCTG, ChemSpider, BMCS, RSC Advances, Chemists' Community Fund, Chemistry World)",
+      "category": "society",
+      "domains": ["rsc.org", "rscbmcs.org", "chemistryworld.com"],
+      "aliases": ["royal society of chemistry", "rsc", "chemspider", "bmcs", "chemistry world", "rsc advances"],
+      "urls": [
+        "https://www.rsc.org/events/",
+        "https://www.rscbmcs.org/events/",
+        "https://www.chemistryworld.com/webinars"
+      ],
+      "notes": "Includes PCTG, BMCS, ChemSpider, RSC Advances Student Paper Awards, ChemCareers, and Chemists' Community Fund wellbeing series."
+    },
+    {
+      "name": "American Chemical Society (ACS Webinars, ACS MEDI, ACS DOC, ACS GCI Pharmaceutical Roundtable)",
+      "category": "society",
+      "domains": ["acs.org", "acsmediwebinars.org", "organicdivision.org"],
+      "aliases": ["american chemical society", "acs", "acs medi", "acs division of medicinal chemistry", "acs division of organic chemistry"],
+      "urls": [
+        "https://www.acs.org/acs-webinars.html",
+        "https://www.acsmediwebinars.org/",
+        "https://www.organicdivision.org/doc-virtual-symposium-series/"
+      ],
+      "notes": "Fetch acsmediwebinars.org and organicdivision.org directly; ACS MEDI and DOC Virtual Symposium run recurring monthly sessions."
+    },
+    {
+      "name": "EFMC / EFMC-YSN (MedChemBioOnline, EFMC Tandem Talks, Reviewer Academy)",
+      "category": "society",
+      "domains": ["efmc.info", "medchembio.online", "efmctandemtalks.org"],
+      "aliases": ["efmc", "efmc-ysn", "medchembio", "tandem talks"],
+      "urls": [
+        "https://www.medchembio.online/",
+        "https://www.efmctandemtalks.org/",
+        "https://www.efmc.info/events"
+      ],
+      "notes": "Fetch medchembio.online and efmctandemtalks.org directly; often co-hosted with youngSCS, SCT-YMCF, GDCh, SPQ-GQJ."
+    },
+    {
+      "name": "GDCh (German Chemical Society — MedChemCASES, Liebig-Vereinigung, NextGenMedChem)",
+      "category": "society",
+      "domains": ["gdch.app", "gdch.de"],
+      "aliases": ["gdch", "medchemcases", "liebig-vereinigung", "nextgenmedchem"],
+      "urls": [
+        "https://www.gdch.de/veranstaltungen.html",
+        "https://gdch.app/"
+      ],
+      "notes": "High-value recurring MedChemCASES and organic/process synthesis webinars."
+    },
+    {
+      "name": "SCI (Society of Chemical Industry & Fine Chemicals Group)",
+      "category": "society",
+      "domains": ["soci.org"],
+      "aliases": ["sci", "society of chemical industry", "sci fine chemicals"],
+      "urls": [
+        "https://www.soci.org/events"
+      ],
+      "notes": "Check Fine Chemicals Group and HQ events for online symposia and webinars."
+    },
+    {
+      "name": "ELRIG (Drug Discovery & Early Career Professionals)",
+      "category": "society",
+      "domains": ["elrig.org"],
+      "aliases": ["elrig"],
+      "urls": [
+        "https://elrig.org/events/"
+      ],
+      "notes": "Includes free scientific webinars and Early Career Professionals sessions."
+    },
+    {
+      "name": "SLAS (Society for Laboratory Automation and Screening)",
+      "category": "society",
+      "domains": ["slas.org"],
+      "aliases": ["slas"],
+      "urls": [
+        "https://www.slas.org/events-calendar/"
+      ],
+      "notes": "Check events calendar for free virtual webinars and compound management/screening talks."
+    },
+    {
+      "name": "PBSS (Pharmaceutical & BioScience Society)",
+      "category": "society",
+      "domains": ["pbss.org"],
+      "aliases": ["pbss", "pharmaceutical & bioscience society"],
+      "urls": [
+        "https://www.pbss.org/"
+      ],
+      "notes": "Check San Francisco, Boston, San Diego, and Seattle chapters for virtual workshops/webinars (note price if low-cost paid)."
+    },
+    {
+      "name": "Controlled Release Society (CRS)",
+      "category": "society",
+      "domains": ["controlledreleasesociety.org"],
+      "aliases": ["controlled release society"],
+      "urls": [
+        "https://www.controlledreleasesociety.org/events"
+      ],
+      "notes": "Drug delivery, formulation, and biopharmaceutics modeling webinars."
+    },
+    {
+      "name": "One Nucleus",
+      "category": "society",
+      "domains": ["onenucleus.com"],
+      "aliases": ["one nucleus"],
+      "urls": [
+        "https://onenucleus.com/events"
+      ],
+      "notes": "UK life sciences network; check for free online drug discovery and biotech sessions."
+    },
+    {
+      "name": "Dana-Farber Cancer Institute Targeted Protein Degradation (TPD) Webinar Series",
+      "category": "series_institute",
+      "domains": ["dana-farber.org", "dfci.harvard.edu"],
+      "aliases": ["dana-farber", "dfci"],
+      "urls": [
+        "https://www.dana-farber.org/research/departments-centers/targeted-protein-degradation-webinar-series"
+      ],
+      "notes": "Fetch organiser site directly; sessions frequently reuse a single dfci.zoom.us registration URL across dates."
+    },
+    {
+      "name": "Drug Hunter (Flash Talks, Coffee Chats & Case Studies)",
+      "category": "series_institute",
+      "domains": ["drughunter.com"],
+      "aliases": ["drug hunter"],
+      "urls": [
+        "https://drughunter.com/flashtalks",
+        "https://drughunter.com/events"
+      ],
+      "notes": "Fetch drughunter.com directly; top historical producer of med chem case-study talks."
+    },
+    {
+      "name": "EMBL-EBI Training & Webinars",
+      "category": "series_institute",
+      "domains": ["ebi.ac.uk"],
+      "aliases": ["embl-ebi", "embl"],
+      "urls": [
+        "https://www.ebi.ac.uk/training/live-events"
+      ],
+      "notes": "High-yield free webinars on ChEMBL, AlphaFold, structural modelling, bioinformatics, and target biology."
+    },
+    {
+      "name": "CCDC (Cambridge Crystallographic Data Centre)",
+      "category": "series_institute",
+      "domains": ["ccdc.cam.ac.uk"],
+      "aliases": ["ccdc", "cambridge crystallographic data centre"],
+      "urls": [
+        "https://www.ccdc.cam.ac.uk/community/events/webinars/"
+      ],
+      "notes": "Structural chemistry, conformational analysis, GOLD/docking, and solid-form webinars."
+    },
+    {
+      "name": "Hallmarks of Cancer Seminar Series (Brown University)",
+      "category": "series_institute",
+      "domains": ["hallmarksofcancer.org"],
+      "aliases": ["hallmarks of cancer"],
+      "urls": [
+        "https://hallmarksofcancer.org/events"
+      ],
+      "notes": "Fetch directly for free oncology and translational biology seminars."
+    },
+    {
+      "name": "NCATS (NIH) Assay Guidance Manual (AGM) Preclinical Translational Science Webinar Series",
+      "category": "series_institute",
+      "domains": ["ncats.nih.gov"],
+      "aliases": ["ncats", "agm preclinical"],
+      "urls": [
+        "https://sites.google.com/ncats.nih.gov/agm-webinar-series/home"
+      ],
+      "notes": "Fetch series page directly for free assay development and preclinical screening webinars."
+    },
+    {
+      "name": "AIchemy (Imperial College London — AI for Chemistry Monthly Webinars)",
+      "category": "series_institute",
+      "domains": ["aichemy.ac.uk", "imperial.ac.uk"],
+      "aliases": ["aichemy"],
+      "urls": [
+        "https://aichemy.ac.uk/events/",
+        "https://www.imperial.ac.uk/events/"
+      ],
+      "notes": "Monthly UK AI/ML in chemistry webinar series."
+    },
+    {
+      "name": "Francis Crick Institute",
+      "category": "series_institute",
+      "domains": ["crick.ac.uk"],
+      "aliases": ["francis crick"],
+      "urls": [
+        "https://www.crick.ac.uk/whats-on"
+      ],
+      "notes": "Check for free livestreamed AI in Biology, chemical biology, and biomedical seminars."
+    },
+    {
+      "name": "UK Catalysis Hub",
+      "category": "series_institute",
+      "domains": ["ukcatalysishub.co.uk"],
+      "aliases": ["uk catalysis hub"],
+      "urls": [
+        "https://ukcatalysishub.co.uk/events/"
+      ],
+      "notes": "Catalysis, automation, and synthetic/process chemistry webinars."
+    },
+    {
+      "name": "Brain & Behavior Research Foundation (Meet the Scientist)",
+      "category": "series_institute",
+      "domains": ["bbrfoundation.org"],
+      "aliases": ["brain & behavior research foundation"],
+      "urls": [
+        "https://bbrfoundation.org/events"
+      ],
+      "notes": "Free neuroscience and CNS therapeutic research webinars."
+    },
+    {
+      "name": "MC4DD MSCA Doctoral Network",
+      "category": "series_institute",
+      "domains": ["mc4dd.eu"],
+      "aliases": ["mc4dd"],
+      "urls": [],
+      "notes": "European macrocycles / medicinal chemistry doctoral network open webinars."
+    },
+    {
+      "name": "Sense about Science",
+      "category": "series_institute",
+      "domains": ["senseaboutscience.org"],
+      "aliases": ["sense about science"],
+      "urls": [
+        "https://senseaboutscience.org/activities/"
+      ],
+      "notes": "Standing up for Science and science communication workshops for early-career researchers."
+    },
+    {
+      "name": "ScientifyResearch",
+      "category": "series_institute",
+      "domains": ["scientifyresearch.org"],
+      "aliases": ["scientifyresearch"],
+      "urls": [
+        "https://www.scientifyresearch.org/events/"
+      ],
+      "notes": "Academic-to-industry transition and research career webinars."
+    },
+    {
+      "name": "Drug Discovery World (DDW)",
+      "category": "platform_media",
+      "domains": ["ddw-online.com"],
+      "aliases": ["drug discovery world", "ddw"],
+      "urls": [
+        "https://www.ddw-online.com/webinars/"
+      ],
+      "notes": "High-volume aggregator; check for genuine scientific content and unwrap HubSpot redirect links."
+    },
+    {
+      "name": "Xtalks (Drug Discovery & Development)",
+      "category": "platform_media",
+      "domains": ["xtalks.com"],
+      "aliases": ["xtalks"],
+      "urls": [
+        "https://xtalks.com/webinars/?category=drug-discovery-development"
+      ],
+      "notes": "High-volume life science webinars; filter out pure vendor product demos."
+    },
+    {
+      "name": "Scientific Update",
+      "category": "platform_media",
+      "domains": ["scientificupdate.com"],
+      "aliases": ["scientific update"],
+      "urls": [
+        "https://www.scientificupdate.com/webinars/"
+      ],
+      "notes": "Top source for free sponsored process chemistry, route scouting, and biocatalysis webinars."
+    },
+    {
+      "name": "Drug Target Review",
+      "category": "platform_media",
+      "domains": ["drugtargetreview.com"],
+      "aliases": ["drug target review"],
+      "urls": [
+        "https://www.drugtargetreview.com/webinars/"
+      ],
+      "notes": "Online roundtables and target discovery / assay webinars."
+    },
+    {
+      "name": "Thieme Group (Thieme Cheminars / Synlett / Synthesis via Cassyni)",
+      "category": "platform_media",
+      "domains": ["cassyni.com", "thieme.de"],
+      "aliases": ["thieme", "synlett", "cassyni"],
+      "urls": [
+        "https://cassyni.com/s/thieme-cheminars"
+      ],
+      "notes": "High-quality organic synthesis and medicinal chemistry academic seminars."
+    },
+    {
+      "name": "LabRoots (Drug Discovery & Life Science Webinars)",
+      "category": "platform_media",
+      "domains": ["labroots.com"],
+      "aliases": ["labroots"],
+      "urls": [
+        "https://www.labroots.com/webinars"
+      ],
+      "notes": "Filter specifically for drug discovery, proteomics, and pharmacology talks."
+    },
+    {
+      "name": "BioPharma Dive",
+      "category": "platform_media",
+      "domains": ["biopharmadive.com"],
+      "aliases": ["biopharma dive"],
+      "urls": [
+        "https://www.biopharmadive.com/events/"
+      ],
+      "notes": "Select R&D, AI in drug discovery, and modality strategy webinars."
+    },
+    {
+      "name": "Fierce Biotech",
+      "category": "platform_media",
+      "domains": ["fiercebiotech.com"],
+      "aliases": ["fierce biotech"],
+      "urls": [
+        "https://www.fiercebiotech.com/webinars"
+      ],
+      "notes": "Filter for discovery science and preclinical/modality webinars."
+    },
+    {
+      "name": "European Pharmaceutical Review (EPR)",
+      "category": "platform_media",
+      "domains": ["europeanpharmaceuticalreview.com"],
+      "aliases": ["european pharmaceutical review"],
+      "urls": [
+        "https://www.europeanpharmaceuticalreview.com/webinars/"
+      ],
+      "notes": "Drug development, analytical, and formulation webinars."
+    },
+    {
+      "name": "GEN (Genetic Engineering & Biotechnology News)",
+      "category": "platform_media",
+      "domains": ["genengnews.com"],
+      "aliases": ["genengnews", "genetic engineering"],
+      "urls": [
+        "https://www.genengnews.com/multimedia/webinars/"
+      ],
+      "notes": "ADCs, biologics, assay, and AI drug discovery webinars."
+    },
+    {
+      "name": "Certara (incl. Chemaxon & Simcyp)",
+      "category": "cro_software_vendor",
+      "domains": ["certara.com", "chemaxon.com"],
+      "aliases": ["certara", "chemaxon"],
+      "urls": [
+        "https://www.certara.com/webinars/"
+      ],
+      "notes": "Historically #1 most productive source (DMPK, PBPK, MIDD, cheminformatics, ADMET). Exclude pure software feature demos."
+    },
+    {
+      "name": "Pharmaron (DMPK & MedChem Webinar Series)",
+      "category": "cro_software_vendor",
+      "domains": ["pharmaron.com"],
+      "aliases": ["pharmaron"],
+      "urls": [
+        "https://www.pharmaron.com/knowledge-center/"
+      ],
+      "notes": "Regular scientific DMPK and chemistry webinar series."
+    },
+    {
+      "name": "Schrödinger",
+      "category": "cro_software_vendor",
+      "domains": ["schrodinger.com"],
+      "aliases": ["schrödinger", "schrodinger"],
+      "urls": [
+        "https://www.schrodinger.com/life-science/resources/webinars/"
+      ],
+      "notes": "Computational chemistry, FEP, SBDD, and ML drug discovery webinars. Exclude pure product tours."
+    },
+    {
+      "name": "Charles River Laboratories",
+      "category": "cro_software_vendor",
+      "domains": ["criver.com"],
+      "aliases": ["charles river"],
+      "urls": [
+        "https://www.criver.com/education-training"
+      ],
+      "notes": "Preclinical pharmacology, safety, DMPK, and discovery science webinars."
+    },
+    {
+      "name": "WuXi AppTec / WuXi Biology / WuXi XDC",
+      "category": "cro_software_vendor",
+      "domains": ["wuxibiology.com", "wuxiapptec.com"],
+      "aliases": ["wuxi"],
+      "urls": [
+        "https://wuxibiology.com/webinars/"
+      ],
+      "notes": "CNS, DEL, TPD, ADC, and biology discovery webinars (also co-hosted via ACS/GEN)."
+    },
+    {
+      "name": "Cresset",
+      "category": "cro_software_vendor",
+      "domains": ["cresset-group.com"],
+      "aliases": ["cresset"],
+      "urls": [
+        "https://www.cresset-group.com/about/events/"
+      ],
+      "notes": "CADD, electrostatic/ligand-based design, and computational med chem webinars."
+    },
+    {
+      "name": "Simulations Plus",
+      "category": "cro_software_vendor",
+      "domains": ["simulations-plus.com"],
+      "aliases": ["simulations plus"],
+      "urls": [
+        "https://www.simulations-plus.com/events/"
+      ],
+      "notes": "ADMET, PBPK, QSP, and AI in MIDD webinars."
+    },
+    {
+      "name": "Optibrium",
+      "category": "cro_software_vendor",
+      "domains": ["optibrium.com"],
+      "aliases": ["optibrium"],
+      "urls": [
+        "https://optibrium.com/webinars/"
+      ],
+      "notes": "Predictive ADMET, MPO, and AI in discovery chemistry webinars/fireside chats."
+    },
+    {
+      "name": "Collaborative Drug Discovery (CDD / CDD Vault)",
+      "category": "cro_software_vendor",
+      "domains": ["collaborativedrug.com"],
+      "aliases": ["collaborative drug discovery", "cdd"],
+      "urls": [
+        "https://www.collaborativedrug.com/webinars"
+      ],
+      "notes": "Include only scientific talks/panel discussions (exclude pure CDD Vault ELN product demos)."
+    },
+    {
+      "name": "BioSolveIT",
+      "category": "cro_software_vendor",
+      "domains": ["biosolveit.de"],
+      "aliases": ["biosolveit"],
+      "urls": [
+        "https://www.biosolveit.de/events/"
+      ],
+      "notes": "Chemical spaces, virtual screening, and DrugSpace Symposium."
+    },
+    {
+      "name": "OpenEye Scientific (Cadence Molecular Sciences)",
+      "category": "cro_software_vendor",
+      "domains": ["eyesopen.com"],
+      "aliases": ["openeye", "cadence molecular"],
+      "urls": [
+        "https://www.eyesopen.com/webinars"
+      ],
+      "notes": "Structure-based design, cryo-EM, and computational chemistry webinars."
+    },
+    {
+      "name": "MolSoft LLC",
+      "category": "cro_software_vendor",
+      "domains": ["molsoft.com"],
+      "aliases": ["molsoft"],
+      "urls": [
+        "https://www.molsoft.com/webinars.html"
+      ],
+      "notes": "Structural biology, docking, and CADD workshops/webinars."
+    },
+    {
+      "name": "X-Chem",
+      "category": "cro_software_vendor",
+      "domains": ["x-chemrx.com"],
+      "aliases": ["x-chem"],
+      "urls": [
+        "https://www.x-chemrx.com/resources/"
+      ],
+      "notes": "DNA-encoded library (DEL) screening and hit-to-lead webinars."
+    },
+    {
+      "name": "Symeres (incl. Oncolines)",
+      "category": "cro_software_vendor",
+      "domains": ["symeres.com"],
+      "aliases": ["symeres", "oncolines"],
+      "urls": [
+        "https://symeres.com/news-events/"
+      ],
+      "notes": "ADCs, oncology profiling, and medicinal/process chemistry webinars."
+    },
+    {
+      "name": "Evotec",
+      "category": "cro_software_vendor",
+      "domains": ["evotec.com"],
+      "aliases": ["evotec"],
+      "urls": [
+        "https://www.evotec.com/en/news-and-events/events"
+      ],
+      "notes": "Integrated drug discovery, RNA/small-molecule, and translational webinars."
+    },
+    {
+      "name": "BOC Sciences",
+      "category": "cro_software_vendor",
+      "domains": ["bocsci.com"],
+      "aliases": ["boc sciences"],
+      "urls": [
+        "https://www.bocsci.com/webinars.html"
+      ],
+      "notes": "PROTACs, ADCs, nucleic acid therapeutics, and peptide chemistry webinars."
+    }
+  ],
+  "pass_b": [
+    "Sygnature Discovery",
+    "Domainex",
+    "Bruker",
+    "Waters",
+    "Agilent",
+    "Sartorius",
+    "Cytiva",
+    "Eurofins Discovery / DiscoverX",
+    "Revvity / PerkinElmer",
+    "C&EN Webinars",
+    "BioDuro",
+    "Curia",
+    "Crown Bioscience",
+    "Bio-Techne",
+    "Sino Biological",
+    "BioIVT",
+    "Benchling",
+    "Syneos Health",
+    "Alturas Analytics",
+    "Lonza",
+    "Merck KGaA / MilliporeSigma",
+    "Axplora",
+    "Apeloa",
+    "Veranova"
+  ],
+  "pass_c": [
+    "RSC ChemCareers",
+    "RSC Chemists' Community Fund wellbeing series",
+    "ELRIG Early Career Professionals webinars",
+    "Sense about Science (Standing up for Science)",
+    "ScientifyResearch (academia-to-industry transitions)",
+    "EFMC-YSN / Reviewer Academy career & publishing sessions",
+    "Scientific communication, poster design, EDI, and leadership webinars with a strong STEM / drug-discovery tie-in"
+  ]
+}

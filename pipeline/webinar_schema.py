@@ -92,6 +92,10 @@ def normalize_tag(tag: str) -> str:
             return valid
     return t_clean
 
+def is_valid_tag(tag: str) -> bool:
+    """Return True if tag is strictly in the canonical VALID_TAGS list."""
+    return tag in VALID_TAGS
+
 def is_past_date(date_str: str, reference_date: Optional[date] = None) -> bool:
     """Check whether a webinar date (YYYY-MM-DD) is in the past."""
     if not date_str:
@@ -122,9 +126,10 @@ def validate_and_clean_webinar(item: Dict[str, Any], reference_date: Optional[da
     else:
         clean_date = raw_date
 
-    # Time validation / cleaning
+    # Time validation / cleaning (normalize spaced or compact hyphen / 'to' to en-dash)
     raw_time = str(item.get("timeLocal", "")).strip() or "TBC"
-    time_cleaned = raw_time.replace(" - ", "–").replace(" to ", "–")
+    time_cleaned = re.sub(r'(\d{1,2}:\d{2})\s*(?:-|to)\s*(\d{1,2}:\d{2})', r'\1–\2', raw_time)
+    time_cleaned = time_cleaned.replace(" - ", "–").replace(" to ", "–")
 
     # Tags normalization
     raw_tags = item.get("tags", [])
