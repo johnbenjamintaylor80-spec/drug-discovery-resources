@@ -1,0 +1,3 @@
+{
+  "install": "set -euo pipefail; touch \"$HOME/.bashrc\"; sed -i '/case \\$- in/,/esac/d' \"$HOME/.bashrc\" 2>/dev/null || true; grep -qxF 'export FIREBASE_PROJECT_ID=\"drug-discovery-resources\"' \"$HOME/.bashrc\" || echo 'export FIREBASE_PROJECT_ID=\"drug-discovery-resources\"' >> \"$HOME/.bashrc\"; grep -qxF 'export DDR_SITE_URL=\"https://drug-discovery-resources.web.app\"' \"$HOME/.bashrc\" || echo 'export DDR_SITE_URL=\"https://drug-discovery-resources.web.app\"' >> \"$HOME/.bashrc\"; mkdir -p backups; PY=$(command -v python || command -v python3); \"$PY\" -c 'import zoneinfo; zoneinfo.ZoneInfo(\"Europe/London\")' 2>/dev/null || pip install --no-input --quiet tzdata; \"$PY\" -m unittest discover tests"
+}
