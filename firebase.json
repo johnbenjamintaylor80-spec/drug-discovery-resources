@@ -11,7 +11,8 @@
       "*.eml",
       "*.csv",
       "pipeline/**",
-      "PROMPTS_AND_AUTOMATION_GUIDE.md"
+      "PROMPTS_AND_AUTOMATION_GUIDE.md",
+      "backups/**"
     ],
     "cleanUrls": true,
     "headers": [
@@ -36,6 +37,28 @@
       {
         "source": "webinars.json",
         "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "conferences.json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "conferences.ics",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "text/calendar; charset=utf-8"
+          },
           {
             "key": "Cache-Control",
             "value": "no-cache, no-store, must-revalidate"
@@ -80,6 +103,15 @@
             "value": "no-cache, no-store, must-revalidate"
           }
         ]
+      },
+      {
+        "source": "**/*.@(png|jpg|jpeg|webp|ico|svg)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
+          }
+        ]
       }
     ],
     "rewrites": [
@@ -98,6 +130,10 @@
       {
         "source": "/calendar",
         "destination": "/webinars.ics"
+      },
+      {
+        "source": "/conferences-calendar",
+        "destination": "/conferences.ics"
       }
     ]
   }

@@ -4,6 +4,29 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>Drug Discovery Resources</title>
+<meta name="description" content="A growing collection of free, curated resources for medicinal chemists and early-career scientists working in drug discovery — webinars, conferences, employers map, and industrial placements."/>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="512x512" href="ddr-logo.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Drug Discovery Resources"/>
+<meta property="og:title" content="Drug Discovery Resources — For Medicinal Chemists"/>
+<meta property="og:description" content="Free, curated resources for medicinal chemists and drug discovery scientists: live webinars, scientific conferences calendar, U.K. employers map, and undergraduate industrial placements."/>
+<meta property="og:url" content="https://drug-discovery-resources.web.app/"/>
+<meta property="og:image" content="https://drug-discovery-resources.web.app/ddr-logo-og.png"/>
+<meta property="og:image:secure_url" content="https://drug-discovery-resources.web.app/ddr-logo-og.png"/>
+<meta property="og:image:type" content="image/png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="DDR — Drug Discovery Resources Logo"/>
+<meta property="og:image" content="https://drug-discovery-resources.web.app/ddr-logo-square.png"/>
+<meta property="og:image:width" content="512"/>
+<meta property="og:image:height" content="512"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Drug Discovery Resources — For Medicinal Chemists"/>
+<meta name="twitter:description" content="Free, curated resources for medicinal chemists and drug discovery scientists: live webinars, scientific conferences calendar, U.K. employers map, and undergraduate industrial placements."/>
+<meta name="twitter:image" content="https://drug-discovery-resources.web.app/ddr-logo-og.png"/>
+<meta name="twitter:image:alt" content="DDR — Drug Discovery Resources Logo"/>
 <link rel="alternate" type="application/rss+xml" title="Free Med Chem Webinars (RSS 2.0)" href="/feed.xml"/>
 <link rel="alternate" type="application/atom+xml" title="Free Med Chem Webinars (Atom 1.0)" href="/atom.xml"/>
 <style>
@@ -20,9 +43,17 @@
   }
   .hero{
     text-align:center;
-    padding:64px 24px 40px;
+    padding:52px 24px 36px;
     max-width:760px;
     margin:0 auto;
+  }
+  .hero-logo{
+    width:96px;
+    height:96px;
+    border-radius:20px;
+    box-shadow:0 8px 24px rgba(0,0,0,.28),0 0 0 1px rgba(255,255,255,.12);
+    margin-bottom:18px;
+    display:inline-block;
   }
   .label{
     font-size:11px;letter-spacing:.35em;font-weight:700;color:#7dd3fc;
@@ -91,6 +122,7 @@
 <body>
 
   <div class="hero">
+    <img class="hero-logo" src="ddr-logo.png" alt="Drug Discovery Resources (DDR) Logo" width="96" height="96" fetchpriority="high"/>
     <div class="label">For Medicinal Chemists</div>
     <h1>Drug Discovery Resources</h1>
     <p>A growing collection of free, curated resources for early-career scientists working in drug discovery.</p>
@@ -103,6 +135,13 @@
       <h2>Free Med Chem Webinars</h2>
       <p>A regularly-updated, searchable list of free live webinars relevant to medicinal chemists — filter by topic, export to your calendar, or save as PDF.</p>
       <span class="cta">Browse webinars <span class="arrow">→</span></span>
+    </a>
+
+    <a class="card" href="conferences.html">
+      <div class="card-icon">🏛️</div>
+      <h2>Drug Discovery Conferences</h2>
+      <p>A monthly-updated calendar of upcoming medicinal chemistry, organic chemistry, and drug discovery conferences — filter by category, country, cost bucket, and hybrid availability.</p>
+      <span class="cta">Browse conferences <span class="arrow">→</span></span>
     </a>
 
     <a class="card" href="employers-map.html">

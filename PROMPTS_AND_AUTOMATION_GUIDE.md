@@ -171,3 +171,57 @@ python manage_placements.py update-status
 # Run search scanner across web and employer databases
 python manage_placements.py scan
 ```
+
+---
+
+# SECTION C: Drug Discovery & Med Chem Conferences Calendar Pipeline
+
+A monthly automated and CLI/in-browser pipeline to maintain `conferences.json` and `conferences.html` (prioritising UK & Ireland conferences alongside high-impact European and flagship US/RoW events).
+
+## 🚀 Part 1: Monthly Automated Search (First Monday at 07:00 UK Time)
+1. **Scheduled Antigravity Automation (`monthly-conferences-search`)**:
+   - Runs automatically at **07:00 UK time (`Europe/London`) on the first Monday of each month** (`CRON_TZ=Europe/London 0 7 1-7 * 1`).
+   - Searches major societies (RSC, SCI, EFMC, ACS, GDCh, SCT, SMR, DMDG, ICI, NCI), standalone not-for-profits (ELRIG, UKQSAR, SLAS, GRC, ARUK, IACR), and high-impact commercial/company organisers (Scientific Update, CHI, Enamine, IQVIA).
+   - Automatically ingests the new JSON via `python manage_conferences.py ingest`, archives past conferences (`python manage_conferences.py deprecate-past`), and rebuilds `conferences.ics` (`python manage_conferences.py build-feeds`).
+2. **Manual Prompt Option (Gemini Pro / Claude Pro)**:
+   - Copy the prompt in [pipeline/prompts/gemini_conferences_monthly_sweep.md](file:///c:/Users/johnb/OneDrive/Documents/Drug%20Discovery%20Resources/pipeline/prompts/gemini_conferences_monthly_sweep.md).
+   - Paste the resulting JSON into the **"⚡ Ingest & Curate"** modal in `conferences.html` or ingest via CLI:
+     ```bash
+     python manage_conferences.py ingest --file path/to/monthly_sweep.json
+     ```
+
+## 🛠️ Conferences CLI & In-Place Editing Quick Reference
+```bash
+# View conference statistics (upcoming vs archived, TBA Save-the-Dates, countries, cost buckets)
+python manage_conferences.py stats
+
+# Extract productive organisers, archived recurring series, and TBA entries to guide monthly searches
+python manage_conferences.py search-context
+
+# Audit all conference URLs to ensure no generic organisation homepages or broken links
+python manage_conferences.py check-urls
+
+# Quickly edit any field of a conference in conferences.json via CLI
+python manage_conferences.py edit --title "Cambridge MedChem" --field cost --value "£680 (Member) / £850 (Non-member)"
+
+# Start a local live-edit server so clicking "✏️ Edit" on conferences.html auto-saves to conferences.json & conferences.ics
+python manage_conferences.py serve
+
+# Audit database for duplicate entries
+python manage_conferences.py check-duplicates
+
+# Auto-archive past conferences (where endDate < today)
+python manage_conferences.py deprecate-past
+
+# Ingest new conferences from a JSON file (with duplicate & TBA enrichment)
+python manage_conferences.py ingest --file path/to/monthly_conferences.json
+
+# Build subscribable calendar feed (conferences.ics)
+python manage_conferences.py build-feeds
+
+# Export upcoming conferences to Google Calendar CSV
+python manage_conferences.py export-gcal --output conferences_gcal.csv
+
+# Validate dataset integrity before Firebase deployment
+python manage_conferences.py validate-integrity
+```

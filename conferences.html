@@ -1,0 +1,2101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Expires" content="0"/>
+<title>Drug Discovery &amp; Med Chem Conferences — Drug Discovery Resources</title>
+<meta name="description" content="Monthly-updated calendar of upcoming medicinal chemistry, organic chemistry, and drug discovery conferences — filter by category, country, cost bucket, and hybrid availability."/>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="512x512" href="ddr-logo.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Drug Discovery Resources"/>
+<meta property="og:title" content="Drug Discovery &amp; Med Chem Conferences — Drug Discovery Resources"/>
+<meta property="og:description" content="Monthly-updated calendar of upcoming medicinal chemistry, organic chemistry, and drug discovery conferences — filter by category, country, cost bucket, and hybrid availability."/>
+<meta property="og:url" content="https://drug-discovery-resources.web.app/conferences.html"/>
+<meta property="og:image" content="https://drug-discovery-resources.web.app/ddr-logo-og.png"/>
+<meta property="og:image:secure_url" content="https://drug-discovery-resources.web.app/ddr-logo-og.png"/>
+<meta property="og:image:type" content="image/png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="DDR — Drug Discovery Resources Logo"/>
+<meta property="og:image" content="https://drug-discovery-resources.web.app/ddr-logo-square.png"/>
+<meta property="og:image:width" content="512"/>
+<meta property="og:image:height" content="512"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Drug Discovery &amp; Med Chem Conferences — Drug Discovery Resources"/>
+<meta name="twitter:description" content="Monthly-updated calendar of upcoming medicinal chemistry, organic chemistry, and drug discovery conferences — filter by category, country, cost bucket, and hybrid availability."/>
+<meta name="twitter:image" content="https://drug-discovery-resources.web.app/ddr-logo-og.png"/>
+<meta name="twitter:image:alt" content="DDR — Drug Discovery Resources Logo"/>
+<link rel="alternate" type="text/calendar" title="Drug Discovery Conferences Calendar (iCal)" href="/conferences.ics"/>
+<style>
+  :root {
+    --brand-color: #0f4d6b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+    background:#f0f4f8;padding:0;color:#1a2744;
+    accent-color:var(--brand-color);
+  }
+  h1, h2, h3, h4, .title {
+    text-wrap: balance;
+  }
+  p, .description {
+    text-wrap: pretty;
+  }
+
+  /* Fallback for older browsers without accent-color */
+  @supports not (accent-color: var(--brand-color)) {
+    input[type="checkbox"].visually-hidden {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+    label.custom-chk-label {
+      position: relative;
+      padding-left: 1.8rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+    }
+    input[type="checkbox"].visually-hidden + span::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 1.1rem;
+      height: 1.1rem;
+      border: 2px solid #cbd5e0;
+      background: #fff;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    input[type="checkbox"].visually-hidden:focus-visible + span::before {
+      outline: 2px solid #0f4d6b;
+      outline-offset: 2px;
+    }
+    input[type="checkbox"].visually-hidden:checked + span::before {
+      background-color: var(--brand-color, #0f4d6b);
+      border-color: var(--brand-color, #0f4d6b);
+    }
+    input[type="checkbox"].visually-hidden:checked + span::after {
+      content: "✓";
+      position: absolute;
+      left: 0.22rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #fff;
+      font-weight: bold;
+      font-size: 0.8rem;
+    }
+  }
+
+  /* Header */
+  .header{background:linear-gradient(135deg,#0d3a54,#1a7a9a);color:#fff;padding:28px 24px 24px}
+  .header-inner{max-width:980px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px}
+  .header .label{font-size:10px;letter-spacing:.3em;font-weight:700;color:#7dd3fc;text-transform:uppercase;margin-bottom:8px}
+  .header h1{font-size:28px;font-family:Georgia,serif;font-weight:700;line-height:1.25;margin-bottom:6px}
+  .header .subtitle{font-size:13.5px;color:#e0f2fe;max-width:680px;line-height:1.5;margin-bottom:6px}
+  .header .stats{font-size:13px;color:#bae6fd;margin-top:6px}
+  .header-actions-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+
+  /* Toast Banner for Live Edits */
+  .save-toast{
+    position:fixed;bottom:20px;right:20px;z-index:100;
+    background:#0f4d6b;color:#fff;padding:12px 18px;border-radius:10px;
+    box-shadow:0 8px 24px rgba(0,0,0,.22);font-size:13px;font-weight:600;
+    display:none;align-items:center;gap:10px;max-width:420px;
+  }
+  .save-toast.show{display:flex}
+
+  /* Controls & Sticky Bar */
+  .controls{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .controls-row{max-width:980px;margin:0 auto;padding:12px 24px 8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  #search{flex:1;min-width:200px;padding:9px 14px;border-radius:8px;border:1px solid #cbd5e0;font-size:14px;outline:none;-webkit-appearance:none}
+  #search:focus{border-color:#0f4d6b}
+
+  .filter-selects-row{max-width:980px;margin:0 auto;padding:0 24px 10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:8px;align-items:center}
+  .filter-select-group{display:flex;flex-direction:column;gap:3px}
+  .filter-select-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#64748b}
+  .filter-select{padding:7px 10px;border-radius:8px;border:1px solid #cbd5e0;background:#f8fafc;font-size:13px;color:#1e293b;font-family:inherit;outline:none;cursor:pointer}
+  .filter-select:focus{border-color:#0f4d6b;background:#fff}
+  .filter-select.active-select{border-color:#0f4d6b;background:#e0f2fe;color:#0f4d6b;font-weight:600}
+
+  .btn{padding:8px 12px;border-radius:8px;border:1px solid #cbd5e0;background:#fff;cursor:pointer;font-size:13px;font-family:inherit;color:#4a5568;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;line-height:1;transition:all .15s}
+  .btn:hover{background:#f7fafc;border-color:#a0aec0}
+  .btn:active{background:#edf2f7}
+  .btn-primary{background:#0f4d6b;color:#fff;border-color:#0f4d6b}
+  .btn-primary:hover{background:#1a7a9a;border-color:#1a7a9a;color:#fff}
+  .btn-accent{background:#0284c7;color:#fff;border-color:#0284c7}
+  .btn-accent:hover{background:#0369a1;border-color:#0369a1;color:#fff}
+  .btn-success{background:#16a34a;color:#fff;border-color:#16a34a}
+  .btn-success:hover{background:#15803d;border-color:#15803d;color:#fff}
+  .btn-danger{background:#fff;color:#c53030;border-color:#feb2b2}
+  .btn-danger:hover{background:#fee2e2}
+  .btn-icon{padding:8px 10px}
+  .btn-icon span.lbl{display:inline}
+  .menu-toggle{display:none}
+
+  /* Segmented View Switcher (Upcoming vs Past Archive vs All) */
+  .segmented-control{display:inline-flex;background:#edf2f7;padding:3px;border-radius:8px;border:1px solid #e2e8f0}
+  .segmented-btn{padding:6px 12px;border:none;background:transparent;border-radius:6px;font-size:12px;font-weight:600;color:#64748b;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:all .15s}
+  .segmented-btn:hover{color:#0f4d6b}
+  .segmented-btn.active{background:#fff;color:#0f4d6b;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .segmented-btn .badge{font-size:10px;padding:1px 6px;border-radius:10px;background:#e2e8f0;color:#475569}
+  .segmented-btn.active .badge{background:#e0f2fe;color:#0369a1}
+
+  .actions-row{max-width:980px;margin:0 auto;padding:0 24px 12px;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+  .filters-block{max-width:980px;margin:0 auto;padding:0 24px 10px}
+  .filters-toggle{display:flex;align-items:center;justify-content:space-between;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px 12px;cursor:pointer;font-size:13px;color:#4a5568;user-select:none}
+  .filters-toggle:hover{background:#edf2f7}
+  .filters-toggle .chev{transition:transform .15s;font-size:11px;opacity:.6}
+  .filters-toggle.open .chev{transform:rotate(180deg)}
+  .filters-toggle .active-pill{background:#0f4d6b;color:#fff;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;margin-left:6px}
+  .tag-filters{display:none;margin-top:8px;flex-wrap:wrap;gap:5px}
+  .tag-filters.open{display:flex}
+  .tag{display:inline-block;padding:3px 10px;border-radius:14px;font-size:11px;font-weight:600;letter-spacing:.02em;cursor:pointer;user-select:none;border:1px solid;transition:all .15s}
+  .tag.active{color:#fff!important}
+
+  /* Main cards list */
+  .main{max-width:980px;margin:0 auto;padding:20px 24px 48px}
+  .card{background:#fff;border-radius:11px;border:1px solid #e2e8f0;box-shadow:0 1px 4px rgba(0,0,0,.05);margin-bottom:12px;overflow:hidden;display:flex;transition:box-shadow .2s}
+  .card:hover{box-shadow:0 4px 14px rgba(0,0,0,.09)}
+  .card.card-past{background:#fafafa;border-color:#e2e8f0;opacity:.88}
+  /* DO ONLY apply content-visibility: auto to off-screen items below initial fold */
+  .card-deferred{
+    content-visibility:auto;
+    contain-intrinsic-size:auto none auto 170px;
+  }
+
+  .date-block{min-width:86px;background:linear-gradient(135deg,#0f4d6b,#1a7a9a);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 8px;color:#fff;flex-shrink:0;text-align:center}
+  .card-past .date-block{background:linear-gradient(135deg,#64748b,#475569)}
+  .date-day{font-size:19px;font-weight:800;line-height:1.1;font-family:Georgia,serif}
+  .date-mon{font-size:10px;font-weight:700;letter-spacing:.08em;opacity:.9;margin-top:4px;text-transform:uppercase}
+  .date-yr{font-size:10px;opacity:.75;margin-top:2px}
+
+  .content{flex:1;padding:14px 18px 12px;min-width:0;position:relative}
+  .card-top-controls{position:absolute;top:10px;right:10px;display:flex;gap:5px;align-items:center}
+  .edit-btn{background:#f8fafc;border:1px solid #cbd5e0;color:#0f4d6b;height:24px;padding:0 8px;border-radius:6px;cursor:pointer;font-size:11px;font-weight:600;line-height:1;display:inline-flex;align-items:center;gap:3px;opacity:.75;transition:all .15s}
+  .card:hover .edit-btn{opacity:1}
+  .edit-btn:hover{background:#e0f2fe;border-color:#0284c7;color:#0369a1}
+  .delete-btn{background:#fff;border:1px solid #fed7d7;color:#c53030;width:24px;height:24px;border-radius:6px;cursor:pointer;font-size:14px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;padding:0;opacity:.45;transition:opacity .15s,background .15s}
+  .card:hover .delete-btn{opacity:1}
+  .delete-btn:hover{background:#fed7d7;color:#9b2c2c}
+
+  .card-header-row{display:flex;align-items:flex-start;gap:8px;padding-right:86px;margin-bottom:5px;flex-wrap:wrap}
+  .title{font-size:16.5px;font-weight:700;color:#1a2744;font-family:Georgia,serif;line-height:1.3}
+  .status-badge-past{display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:2px 7px;border-radius:4px;background:#f1f5f9;color:#64748b;border:1px solid #cbd5e0;white-space:nowrap}
+  .status-badge-tba{display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:2px 7px;border-radius:4px;background:#fffbeb;color:#b45309;border:1px solid #fde68a;white-space:nowrap}
+
+  .meta-grid{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12px;color:#475569;margin-bottom:8px;padding:6px 10px;background:#f8fafc;border-radius:7px;border:1px solid #edf2f7}
+  .meta-item{display:inline-flex;align-items:center;gap:4px}
+  .meta-label{font-weight:700;color:#64748b;font-size:11px;text-transform:uppercase;letter-spacing:.03em}
+  .org{font-weight:700;color:#0f4d6b}
+  .pill-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:12px;font-size:11px;font-weight:700;border:1px solid}
+  .pill-country-priority{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
+  .pill-country-std{background:#f1f5f9;color:#334155;border-color:#cbd5e0}
+  .pill-hybrid-y{background:#ecfdf5;color:#047857;border-color:#a7f3d0}
+  .pill-hybrid-n{background:#f8fafc;color:#64748b;border-color:#cbd5e0}
+  .pill-cost-free{background:#dcfce7;color:#15803d;border-color:#86efac}
+  .pill-cost-paid{background:#fefce8;color:#854d0e;border-color:#fde047}
+  .pill-cost-tba{background:#fff7ed;color:#c2410c;border-color:#fed7aa}
+
+  .description{font-size:13px;color:#2d3748;line-height:1.55;margin-bottom:10px}
+
+  .tags-row{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+  .card-actions-right{margin-left:auto;display:flex;gap:8px;align-items:center}
+  .url-link{font-size:12px;font-weight:600;color:#0f4d6b;text-decoration:none;white-space:nowrap;padding:5px 10px;border-radius:6px;background:#f0f7fa;border:1px solid #bce0ee;transition:all .15s}
+  .url-link:hover{background:#0f4d6b;color:#fff;text-decoration:none}
+  .gcal-link{font-size:11px;font-weight:600;color:#0284c7;text-decoration:none;white-space:nowrap;padding:5px 8px;border-radius:6px;background:#f0f9ff;border:1px solid #bae6fd;display:inline-flex;align-items:center;gap:4px;transition:all .15s}
+  .gcal-link:hover{background:#0284c7;color:#fff;text-decoration:none}
+
+  .no-results{text-align:center;padding:64px 20px;color:#718096;font-style:italic;background:#fff;border-radius:10px;border:1px dashed #cbd5e0}
+  .footer{text-align:center;font-size:12px;color:#718096;padding:28px 24px 40px;line-height:1.6}
+  .footer a{color:#0f4d6b;text-decoration:underline;cursor:pointer}
+
+  /* Native Dialog Modals */
+  dialog.app-dialog{
+    border:none;padding:0;margin:auto;
+    background:#fff;max-width:880px;width:calc(100% - 32px);
+    border-radius:14px;box-shadow:0 24px 64px rgba(0,0,0,.28);
+    color:#1a2744;overflow:hidden;
+  }
+  dialog.app-dialog::backdrop{
+    background-color:rgba(15,23,42,.65);
+    backdrop-filter:blur(2px);
+  }
+  .modal-header{background:linear-gradient(135deg,#0d3a54,#1a7a9a);color:#fff;padding:20px 28px;display:flex;justify-content:space-between;align-items:center}
+  .modal-header h2{font-family:Georgia,serif;font-size:20px;font-weight:700;margin:0;display:flex;align-items:center;gap:8px}
+  .modal-close{background:rgba(255,255,255,.15);border:none;color:#fff;width:32px;height:32px;border-radius:8px;font-size:18px;cursor:pointer;line-height:1}
+  .modal-close:hover{background:rgba(255,255,255,.25)}
+  .modal-body{padding:24px 28px;font-size:14px;color:#2d3748;line-height:1.6;max-height:76vh;overflow-y:auto}
+
+  /* Ingest Workbench Modal Specifics */
+  .curate-nav{display:flex;gap:8px;border-bottom:2px solid #e2e8f0;margin-bottom:20px;flex-wrap:wrap}
+  .curate-nav-btn{padding:10px 16px;background:none;border:none;font-size:14px;font-weight:600;color:#64748b;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;display:inline-flex;align-items:center;gap:6px}
+  .curate-nav-btn.active{color:#0f4d6b;border-bottom-color:#0f4d6b}
+  .curate-badge{padding:2px 7px;border-radius:10px;font-size:11px;font-weight:700;background:#e2e8f0;color:#334155}
+  .curate-nav-btn.active .curate-badge{background:#e0f2fe;color:#0f4d6b}
+
+  .form-group{margin-bottom:14px}
+  .form-label{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#475569;margin-bottom:5px}
+  .form-input,.form-textarea{width:100%;padding:9px 12px;border:1px solid #cbd5e0;border-radius:8px;font-size:13px;font-family:inherit;outline:none}
+  .form-input:focus,.form-textarea:focus{border-color:#0f4d6b}
+  .form-textarea{min-height:140px;font-family:monospace;font-size:12px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .form-row-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  @media(max-width:680px){.form-row,.form-row-3{grid-template-columns:1fr}}
+
+  /* Staged Review Card */
+  .staged-card{background:#fff;border:1px solid #cbd5e0;border-radius:8px;padding:16px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+  .staged-banner{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;border-radius:6px;font-size:12px;font-weight:700;margin-bottom:10px}
+  .banner-new{background:#dcfce7;color:#166534;border:1px solid #bbf7d0}
+  .banner-duplicate{background:#fee2e2;color:#991b1b;border:1px solid #fecaca}
+  .banner-update{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
+  .staged-actions{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid #edf2f7}
+
+  /* Persistence Bar */
+  .persistence-bar{background:#f8fafc;border-top:1px solid #e2e8f0;padding:14px 28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+  .persistence-info{font-size:12px;color:#64748b}
+
+  /* Mobile adjustments */
+  @media (max-width:640px){
+    .header{padding:20px 18px 18px}
+    .header h1{font-size:22px}
+    .controls-row{padding:10px 14px;gap:6px}
+    .filter-selects-row{padding:0 14px 8px;grid-template-columns:1fr 1fr}
+    .filters-block{padding:0 14px 10px}
+    .actions-row{display:none;padding:0 14px 10px;gap:5px}
+    .actions-row.open{display:flex}
+    #search{font-size:16px;padding:9px 12px}
+    .btn-icon span.lbl{display:none}
+    .menu-toggle{display:inline-flex}
+    .main{padding:14px 14px 32px}
+    .card{margin-bottom:9px}
+    .date-block{min-width:68px;padding:12px 4px}
+    .content{padding:11px 12px 10px}
+    .card-actions-right{margin-left:0;width:100%;margin-top:8px;justify-content:flex-end}
+    dialog.app-dialog{width:100%;border-radius:0;max-height:100vh}
+  }
+
+  /* Print Stylesheet (PDF Export) */
+  @media print{
+    body{background:#fff;color:#000}
+    .controls,dialog,.card-top-controls,.menu-toggle,.gcal-link,.header-actions-top,.save-toast{display:none!important}
+    .header{background:#0f4d6b!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:16px}
+    .header h1{font-size:22px}
+    .main{padding:10px 0;max-width:100%}
+    .card{box-shadow:none;border:1px solid #cbd5e0;page-break-inside:avoid;break-inside:avoid;margin-bottom:12px;content-visibility:visible!important}
+    .date-block{background:#0f4d6b!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .url-link{border:none;background:transparent;color:#0f4d6b;padding:0}
+    .url-link::after{content:" (" attr(href) ")";font-size:10px;color:#64748b}
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div>
+      <a href="index.html" style="color:#7dd3fc;text-decoration:none;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:8px;margin-bottom:10px">
+        <img src="ddr-logo.png" alt="DDR Logo" width="28" height="28" style="border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.25)"/>
+        <span>← Drug Discovery Resources</span>
+      </a>
+      <div class="label">Monthly Curated Conference Calendar</div>
+      <h1>Medicinal Chemistry, Organic Chemistry &amp; Drug Discovery Conferences</h1>
+      <div class="subtitle">Prioritising UK &amp; Ireland symposia alongside high-impact European and international conferences from not-for-profit societies (RSC, SCI, EFMC, ACS, GDCh, SMR, DMDG, ELRIG, UKQSAR, SLAS) and premier scientific organisers.</div>
+      <div class="stats" id="header-stats">Loading conferences…</div>
+    </div>
+    <div class="header-actions-top">
+      <button class="btn btn-success" id="btn-direct-save-top" style="display:none" onclick="saveDirectlyToDisk()" title="Write in-place edits directly to your local conferences.json file without re-uploading">
+        💾 Save Edits to conferences.json
+      </button>
+      <button class="btn btn-accent" id="btn-open-curate" title="Ingest monthly JSON sweep or add new conferences">
+        ⚡ Ingest &amp; Curate
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="controls">
+  <div class="controls-row">
+    <input id="search" type="text" placeholder="🔍 Search by title, organiser, city/venue, category, or description…" autocomplete="off" aria-label="Search conferences"/>
+
+    <!-- Segmented View Switcher -->
+    <div class="segmented-control" role="group" aria-label="Conference View Filter">
+      <button class="segmented-btn active" id="view-upcoming" onclick="setViewMode('upcoming')">
+        🟢 Upcoming <span class="badge" id="badge-upcoming">0</span>
+      </button>
+      <button class="segmented-btn" id="view-past" onclick="setViewMode('past')">
+        📁 Archive <span class="badge" id="badge-past">0</span>
+      </button>
+      <button class="segmented-btn" id="view-all" onclick="setViewMode('all')">
+        All <span class="badge" id="badge-all">0</span>
+      </button>
+    </div>
+
+    <button class="btn btn-icon" id="sort-btn" title="Toggle chronological order">↑ <span class="lbl">Soonest</span></button>
+    <button class="btn btn-icon menu-toggle" id="menu-toggle" title="More actions" aria-label="More actions">☰</button>
+  </div>
+
+  <!-- Structured Filter Selects: Category, Country, Cost Bucket, Hybrid -->
+  <div class="filter-selects-row" role="region" aria-label="Filter Conferences">
+    <div class="filter-select-group">
+      <label class="filter-select-label" for="filter-category">Category</label>
+      <select id="filter-category" class="filter-select">
+        <option value="">All Categories</option>
+      </select>
+    </div>
+    <div class="filter-select-group">
+      <label class="filter-select-label" for="filter-country">Country / Region</label>
+      <select id="filter-country" class="filter-select">
+        <option value="">All Countries</option>
+      </select>
+    </div>
+    <div class="filter-select-group">
+      <label class="filter-select-label" for="filter-cost">Cost (Standard Reg.)</label>
+      <select id="filter-cost" class="filter-select">
+        <option value="">All Cost Buckets</option>
+        <option value="Free">Free</option>
+        <option value="Under £250">Under £250</option>
+        <option value="£250–£600">£250–£600</option>
+        <option value="£600–£1,200">£600–£1,200</option>
+        <option value="£1,200+">£1,200+</option>
+        <option value="TBA">TBA (Save the Date)</option>
+      </select>
+    </div>
+    <div class="filter-select-group">
+      <label class="filter-select-label" for="filter-hybrid">Hybrid Format?</label>
+      <select id="filter-hybrid" class="filter-select">
+        <option value="">All Formats (Hybrid &amp; In-Person)</option>
+        <option value="Y">Hybrid Available (Y)</option>
+        <option value="N">In-Person Only (N)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="filters-block">
+    <div class="filters-toggle" id="filters-toggle" role="button" tabindex="0">
+      <span>🏷️ Quick-filter by scientific discipline tags <span class="active-pill" id="filter-pill" style="display:none"></span></span>
+      <span class="chev">▼</span>
+    </div>
+    <div class="tag-filters" id="tag-filters"></div>
+  </div>
+
+  <div class="actions-row" id="actions-row">
+    <button class="btn btn-accent" id="subscribe-btn" title="Subscribe to conferences calendar in Outlook or Google Calendar">🔔 Calendar Feed</button>
+    <button class="btn btn-accent" id="btn-open-curate-mobile">⚡ Ingest &amp; Curate</button>
+    <button class="btn" id="clear-btn">✕ Clear filters</button>
+    <button class="btn" id="ics-btn" title="Download visible conferences as .ics calendar">📅 Export .ICS</button>
+    <button class="btn" id="gcal-csv-btn" title="Export visible conferences to Google Calendar CSV">🗓️ Google Cal (.csv)</button>
+    <button class="btn btn-primary" onclick="window.print()" title="Print or save as PDF">📄 Export PDF</button>
+    <button class="btn" id="download-btn" title="Export current visible filtered conferences as JSON">📥 Filtered JSON</button>
+    <button class="btn" id="restore-btn" title="Restore hidden conferences">↺ Restore (<span id="deleted-count">0</span>)</button>
+    <button class="btn" id="disclaimer-btn" title="View disclaimer">ℹ️ Disclaimer</button>
+  </div>
+</div>
+
+<div class="main" id="cards"></div>
+
+<div class="save-toast" id="save-toast" role="status" aria-live="polite">
+  <span id="save-toast-text">✓ Saved conference changes!</span>
+</div>
+
+<div class="footer">
+  Updated monthly on the first Monday at 07:00 UK time · Past conferences are automatically archived.<br>
+  Click <strong>✏️ Edit</strong> on any conference card to update its URL, cost, dates, or details in place.<br>
+  Always verify registration fees, early-bird deadlines, and programme details directly with the conference organiser.<br>
+  <a id="footer-disclaimer">View disclaimer &amp; curation criteria →</a>
+</div>
+
+<!-- ================================================================= -->
+<!-- DIALOG: Direct In-Place Field Editor (Edit Any Conference Field)  -->
+<!-- ================================================================= -->
+<dialog class="app-dialog" id="edit-modal" closedby="any" aria-labelledby="edit-modal-title" style="max-width:720px">
+  <div class="modal-header">
+    <h2 id="edit-modal-title">✏️ Edit Conference Details</h2>
+    <button class="modal-close" id="edit-modal-close" aria-label="Close">×</button>
+  </div>
+  <div class="modal-body">
+    <p style="font-size:13px;color:#475569;margin-bottom:14px">
+      Correct or enrich any field below (e.g. replacing a <code>TBA</code> registration cost or location once announced, or updating a URL). Changes apply immediately in your browser without re-uploading.
+    </p>
+    <input type="hidden" id="edit-data-index" value="-1"/>
+
+    <div class="form-group">
+      <label class="form-label" for="edit-title">Conference Title *</label>
+      <input type="text" id="edit-title" class="form-input"/>
+    </div>
+
+    <div class="form-row-3">
+      <div class="form-group">
+        <label class="form-label" for="edit-start">Start Date *</label>
+        <input type="date" id="edit-start" class="form-input"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edit-end">End Date *</label>
+        <input type="date" id="edit-end" class="form-input"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edit-hybrid">Hybrid? (Y / N / TBA)</label>
+        <select id="edit-hybrid" class="form-input">
+          <option value="N">N (In-Person Only)</option>
+          <option value="Y">Y (Hybrid / Online Option)</option>
+          <option value="TBA">TBA</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-row-3">
+      <div class="form-group">
+        <label class="form-label" for="edit-org">Organiser *</label>
+        <input type="text" id="edit-org" class="form-input"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edit-location">Location (Venue / City or TBA) *</label>
+        <input type="text" id="edit-location" class="form-input" placeholder="e.g. Churchill College, Cambridge or TBA"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edit-country">Country *</label>
+        <input type="text" id="edit-country" class="form-input" placeholder="e.g. UK, Ireland, Germany, USA, Online"/>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label" for="edit-cost">Standard Registration Cost (or TBA)</label>
+        <input type="text" id="edit-cost" class="form-input" placeholder="e.g. Free, £160 (Member) / £220 (Non-member), or TBA"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edit-url">Specific Event Website / Registration URL *</label>
+        <div style="display:flex;gap:6px">
+          <input type="url" id="edit-url" class="form-input" placeholder="https://..."/>
+          <a id="edit-test-url-btn" href="#" target="_blank" rel="noopener" class="btn" title="Open URL in new tab" style="padding:8px 10px">↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="edit-cats">Categories (comma-separated)</label>
+      <input type="text" id="edit-cats" class="form-input" placeholder="Medicinal Chemistry, Organic Chemistry, Drug Discovery, DMPK"/>
+    </div>
+
+    <div class="form-group" style="margin-bottom:4px">
+      <label class="form-label" for="edit-desc">Short Description</label>
+      <textarea id="edit-desc" class="form-input" style="min-height:70px"></textarea>
+    </div>
+  </div>
+  <div class="persistence-bar">
+    <div class="persistence-info" id="edit-save-hint">
+      Updates live view immediately · Click <strong>Save Directly to conferences.json</strong> to write to disk in 1 click.
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <button class="btn" type="button" onclick="document.getElementById('edit-modal').close()">Cancel</button>
+      <button class="btn btn-primary" type="button" id="btn-save-edit-modal" onclick="saveEditedConference(false)">✓ Apply Edit</button>
+      <button class="btn btn-success" type="button" id="btn-save-edit-disk" onclick="saveEditedConference(true)" title="Apply edit and write directly to conferences.json on disk">💾 Apply &amp; Save to conferences.json</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- ================================================================= -->
+<!-- DIALOG: Ingestion & Curation Workbench                            -->
+<!-- ================================================================= -->
+<dialog class="app-dialog" id="curate-modal" closedby="any" aria-labelledby="curate-title">
+  <div class="modal-header">
+    <h2 id="curate-title">⚡ Conference Ingestion &amp; Monthly Curation Workbench</h2>
+    <button class="modal-close" id="curate-close" aria-label="Close">×</button>
+  </div>
+
+  <div class="modal-body">
+    <div class="curate-nav">
+      <button class="curate-nav-btn active" id="tab-btn-batch" onclick="switchCurateTab('batch')">
+        📥 Import Monthly JSON Sweep
+      </button>
+      <button class="curate-nav-btn" id="tab-btn-single" onclick="switchCurateTab('single')">
+        ➕ Add Single Conference
+      </button>
+      <button class="curate-nav-btn" id="tab-btn-queue" onclick="switchCurateTab('queue')">
+        📋 Review Queue <span class="curate-badge" id="queue-badge">0</span>
+      </button>
+    </div>
+
+    <div id="curate-offline-warning" style="display:none;background:#fef2f2;border:1px solid #f87171;color:#991b1b;padding:12px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.5">
+      <strong>⚠️ Caution: Live database is not loaded (0 conferences)!</strong><br>
+      If running locally via <code>file://</code>, browser security prevents automatic fetching of <code>conferences.json</code>.
+      Load your current <code>conferences.json</code> first before curating:
+      <div style="margin-top:8px">
+        <label class="btn" style="cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;font-size:12px">
+          📂 Load Existing conferences.json
+          <input type="file" id="curate-file-loader" accept=".json" style="display:none" onchange="handleLoadMasterJson(event)">
+        </label>
+      </div>
+    </div>
+
+    <!-- TAB 1: BATCH INGEST -->
+    <div id="curate-view-batch">
+      <p style="font-size:13px;color:#475569;margin-bottom:12px">
+        Paste the JSON array generated by the <strong>First-Monday Monthly Search</strong> (or load a JSON file). The duplicate &amp; enrichment engine will compare URLs, titles, and dates against the existing database and enrich any <code>TBA</code> Save-the-Date records.
+      </p>
+      <div class="form-group">
+        <label class="form-label" for="batch-json-input">Monthly Search JSON Payload:</label>
+        <textarea id="batch-json-input" class="form-textarea" placeholder='[&#10;  {&#10;    "startDate": "2027-09-12",&#10;    "endDate": "2027-09-15",&#10;    "title": "24th SCI-RSC Medicinal Chemistry Symposium",&#10;    "organiser": "SCI & RSC-BMCS",&#10;    "location": "Churchill College, Cambridge",&#10;    "categories": ["Medicinal Chemistry", "Drug Discovery"],&#10;    "country": "UK",&#10;    "hybrid": "Y",&#10;    "description": "Premier biennial medicinal chemistry symposium...",&#10;    "cost": "TBA",&#10;    "url": "https://www.rscbmcs.org/events/24th-sci-rsc-medicinal-chemistry-symposium/"&#10;  }&#10;]'></textarea>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <label class="custom-chk-label" style="font-size:12px;color:#475569;display:inline-flex;align-items:center;gap:6px;cursor:pointer">
+          <input type="checkbox" id="chk-skip-exact" class="visually-hidden" checked/>
+          <span>Auto-skip exact duplicates</span>
+        </label>
+        <button class="btn btn-accent" id="btn-inspect-batch">
+          🔍 Inspect &amp; De-duplicate Payload
+        </button>
+      </div>
+    </div>
+
+    <!-- TAB 2: SINGLE MANUAL ENTRY -->
+    <div id="curate-view-single" style="display:none">
+      <p style="font-size:13px;color:#475569;margin-bottom:12px">
+        Add a single upcoming conference or Save-the-Date announcement to the review queue (use <code>TBA</code> if location or registration cost is not yet confirmed).
+      </p>
+      <div class="form-group">
+        <label class="form-label" for="single-title">Conference Title *</label>
+        <input type="text" id="single-title" class="form-input" placeholder="e.g. 38th RSC-BMCS Spring Symposium on Medicinal Chemistry"/>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="single-org">Organiser *</label>
+          <input type="text" id="single-org" class="form-input" placeholder="e.g. RSC-BMCS, SCI, EFMC, ELRIG, UKQSAR"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="single-location">Location (Venue / City or TBA) *</label>
+          <input type="text" id="single-location" class="form-input" placeholder="e.g. Churchill College, Cambridge or TBA"/>
+        </div>
+      </div>
+      <div class="form-row-3">
+        <div class="form-group">
+          <label class="form-label" for="single-start">Start Date *</label>
+          <input type="date" id="single-start" class="form-input"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="single-end">End Date *</label>
+          <input type="date" id="single-end" class="form-input"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="single-country">Country *</label>
+          <input type="text" id="single-country" class="form-input" placeholder="e.g. UK, Ireland, Switzerland, USA"/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="single-cost">Standard Registration Cost</label>
+          <input type="text" id="single-cost" class="form-input" placeholder="e.g. Free, £160 (Member) / £220 (Non-member), or TBA"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="single-hybrid">Hybrid? (Y/N/TBA)</label>
+          <select id="single-hybrid" class="form-input">
+            <option value="N">N (In-Person Only)</option>
+            <option value="Y">Y (Hybrid / Online Option)</option>
+            <option value="TBA">TBA</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="single-url">Specific Conference Website / Registration URL *</label>
+        <input type="url" id="single-url" class="form-input" placeholder="https://..."/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="single-desc">Short Description</label>
+        <textarea id="single-desc" class="form-input" style="min-height:60px" placeholder="1-2 sentences describing the scientific scope, target audience, and key themes..."></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="single-cats">Categories (comma-separated)</label>
+        <input type="text" id="single-cats" class="form-input" placeholder="Medicinal Chemistry, Organic Chemistry, Drug Discovery, DMPK"/>
+      </div>
+      <div style="text-align:right">
+        <button class="btn btn-accent" id="btn-stage-single">➕ Check &amp; Stage Conference</button>
+      </div>
+    </div>
+
+    <!-- TAB 3: STAGED REVIEW QUEUE -->
+    <div id="curate-view-queue" style="display:none">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:8px">
+        <div style="font-size:13px;font-weight:700;color:#0f4d6b" id="queue-status-text">
+          No items in review queue.
+        </div>
+        <div style="display:flex;gap:8px" id="queue-bulk-actions">
+          <button class="btn btn-success" id="btn-approve-all-valid" onclick="approveAllValidQueue()">✅ Approve All Valid</button>
+          <button class="btn btn-danger" onclick="clearQueue()">🗑️ Clear Queue</button>
+        </div>
+      </div>
+      <div id="queue-items-container"></div>
+    </div>
+  </div>
+
+  <div class="persistence-bar">
+    <div class="persistence-info" id="persistence-status">
+      Dataset: <span id="curate-live-count">0</span> total conferences
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <button class="btn" id="btn-reset-cache" title="Discard browser edits and reload original conferences.json" onclick="resetToServerData()">↺ Reset to Server Data</button>
+      <button class="btn btn-success" id="btn-direct-save-modal" onclick="saveDirectlyToDisk()" title="Write directly to conferences.json in place without downloading duplicates">💾 Save Directly to conferences.json</button>
+      <button class="btn btn-primary" id="btn-download-updated-json" title="Download current database as updated conferences.json">📥 Download conferences.json</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- ================================================================= -->
+<!-- DIALOG: Calendar Subscription                                     -->
+<!-- ================================================================= -->
+<dialog class="app-dialog" id="subscribe-modal" closedby="any" aria-labelledby="subscribe-title" style="max-width:580px">
+  <div class="modal-header">
+    <h2 id="subscribe-title">🔔 Subscribe to Conferences Calendar</h2>
+    <button class="modal-close" id="subscribe-close" aria-label="Close">×</button>
+  </div>
+  <div class="modal-body">
+    <p style="margin-top:0;font-size:14px;color:#475569;margin-bottom:14px">
+      Sync all upcoming Drug Discovery &amp; Medicinal Chemistry conferences directly into your Outlook, Apple, or Google Calendar:
+    </p>
+    <div style="padding:14px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;">
+      <h4 style="margin:0 0 6px 0;font-size:15px;color:#1e293b;">📅 Subscribable .ICS Calendar Feed</h4>
+      <p style="font-size:13px;color:#475569;margin:0 0 10px 0;">
+        Whenever the monthly search updates the conference calendar, your subscribed calendar updates automatically.
+      </p>
+      <div style="display:flex;gap:8px;">
+        <input type="text" id="feed-url-input" class="form-input" readonly value="https://drug-discovery-resources.web.app/conferences.ics" style="font-size:12px;font-family:monospace;"/>
+        <button class="btn btn-primary" onclick="copyFeedUrl('feed-url-input', this)" style="white-space:nowrap;">📋 Copy Link</button>
+      </div>
+      <p style="font-size:12px;color:#64748b;margin:8px 0 0 0;">
+        <strong>In Outlook:</strong> Calendar &rarr; <em>Add Calendar</em> &rarr; <em>Subscribe from web</em> &rarr; Paste link.
+      </p>
+    </div>
+  </div>
+</dialog>
+
+<!-- ================================================================= -->
+<!-- DIALOG: Disclaimer & Selection Criteria                           -->
+<!-- ================================================================= -->
+<dialog class="app-dialog" id="disclaimer-modal" closedby="any" aria-labelledby="disclaimer-title" style="max-width:640px">
+  <div class="modal-header">
+    <h2 id="disclaimer-title">Curation Criteria &amp; Disclaimer</h2>
+    <button class="modal-close" id="disclaimer-close" aria-label="Close">×</button>
+  </div>
+  <div class="modal-body">
+    <h3 style="margin-bottom:6px;font-size:16px;color:#0f4d6b">Curation &amp; Geographic Scope</h3>
+    <p style="margin-bottom:12px">
+      This calendar is refreshed on the first Monday of each month at 07:00 UK time, using previous and archived conferences to track productive organisers and recurring series while capturing official Save-the-Date announcements (marked <code>TBA</code> where venue or fees are pending). It prioritises:
+    </p>
+    <ul style="margin:0 0 14px 20px;font-size:13.5px;line-height:1.6">
+      <li><strong>UK &amp; Ireland (Comprehensive coverage):</strong> Symposia and conferences from RSC (BMCS, Organic Chemistry Community, Heterocyclic &amp; Synthesis Group, CICAG), SCI Fine Chemicals Group, SMR, DMDG, ELRIG, UKQSAR, CCDC, BNA/ARUK, ICI, and IACR.</li>
+      <li><strong>Mainland Europe (High-impact focus):</strong> Flagship meetings by EFMC, GDCh, SCT (RICT), SLAS Europe, and select high-calibre scientific symposia (e.g. Enamine).</li>
+      <li><strong>USA &amp; Rest of World (Top-tier only):</strong> Flagship international meetings such as Gordon Research Conferences (GRC Medicinal Chemistry), ACS Spring/Fall National Meetings, ACSMEDI-EFMC Frontiers, NCI, and CHI Drug Discovery Chemistry.</li>
+    </ul>
+    <h3 style="margin-bottom:6px;font-size:16px;color:#0f4d6b">No Affiliation &amp; Due Diligence</h3>
+    <p>
+      This is an independent signposting resource with no commercial affiliation to any listed conference organiser. Standard registration costs, dates, and hybrid availability are indicative and subject to early-bird deadlines or currency conversion — always verify directly on the official conference website before booking travel or registration.
+    </p>
+  </div>
+</dialog>
+
+<script>
+// ============================================================================
+// Core State & Constants
+// ============================================================================
+let DATA = [];
+let STAGED_QUEUE = [];
+let DATASET_GENERATED_DATE = "";
+let HAS_UNSAVED_DISK_EDITS = false;
+let LIVE_SERVER_AVAILABLE = false;
+let CACHED_FILE_HANDLE = null;
+
+const CATEGORY_COLORS = {
+  "Medicinal Chemistry": "#0e5c8e",
+  "Organic Chemistry": "#36618a",
+  "Computational Chemistry": "#1a6e5c",
+  "Process Chemistry": "#4a6b2a",
+  "DMPK": "#7c3d9a",
+  "Biochemistry": "#2d6b4f",
+  "Biophysics": "#2c5f7a",
+  "Structural Biology": "#4a5490",
+  "Cheminformatics": "#0d7490",
+  "AI": "#6b3f9a",
+  "Drug Discovery": "#0f4d6b",
+  "Chemical Biology": "#1a7a5c",
+  "Protein Degradation": "#6b2d7a",
+  "Peptides & Macrocycles": "#2c6a7a",
+  "Fragment-Based Drug Design": "#b45309",
+  "HTE & Automation": "#0369a1",
+  "ADC & Bioconjugates": "#8a4f0e",
+  "Oncology": "#7a2020",
+  "Neuroscience": "#4a3880",
+  "Careers & Early Career": "#5a7a1a"
+};
+
+const COUNTRY_FLAGS = {
+  "UK": "🇬🇧",
+  "Ireland": "🇮🇪",
+  "Switzerland": "🇨🇭",
+  "Germany": "🇩🇪",
+  "France": "🇫🇷",
+  "Italy": "🇮🇹",
+  "Netherlands": "🇳🇱",
+  "Denmark": "🇩🇰",
+  "Latvia": "🇱🇻",
+  "Czechia": "🇨🇿",
+  "USA": "🇺🇸",
+  "Online": "🌐"
+};
+
+const MAINLAND_EUROPE_SET = new Set([
+  "Switzerland", "Germany", "France", "Italy", "Netherlands", "Latvia",
+  "Czechia", "Spain", "Belgium", "Austria", "Denmark", "Sweden", "Poland", "Portugal"
+]);
+
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+let state = {
+  search: "",
+  category: "",
+  country: "",
+  costBucket: "",
+  hybrid: "",
+  sort: "asc",
+  viewMode: "upcoming" // "upcoming" | "past" | "all"
+};
+
+const STORAGE_KEY_DATA = "ddr_curated_conferences_v2";
+const STORAGE_KEY_DELETED = "ddr_conferences_deleted_v1";
+
+function getTodayISO() {
+  return new Date().toISOString().slice(0, 10);
+}
+
+function showToast(msg) {
+  const toast = document.getElementById("save-toast");
+  const txt = document.getElementById("save-toast-text");
+  if (!toast || !txt) return;
+  txt.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => toast.classList.remove("show"), 4000);
+}
+
+function loadDeleted() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY_DELETED) || "[]"));
+  } catch(e) { return new Set(); }
+}
+function saveDeleted(set) {
+  try { localStorage.setItem(STORAGE_KEY_DELETED, JSON.stringify([...set])); } catch(e) {}
+}
+let deleted = loadDeleted();
+
+function idFor(c) {
+  return ((c.title || "") + "|" + (c.startDate || "")).toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+function escapeHtml(s) {
+  if (!s) return "";
+  return String(s).replace(/[&<>"']/g, ch => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  })[ch]);
+}
+
+function inferCostBucketClient(costStr, explicitBucket) {
+  const valid = ["Free", "Under £250", "£250–£600", "£600–£1,200", "£1,200+", "TBA"];
+  if (explicitBucket === "TBC") explicitBucket = "TBA";
+  if (explicitBucket && valid.includes(explicitBucket)) return explicitBucket;
+  const s = String(costStr || "").trim();
+  const sl = s.toLowerCase();
+  if (!s || sl === "tbc" || sl === "tba" || sl.startsWith("tba") || sl.startsWith("tbc")) return "TBA";
+  if (sl.includes("free") || s === "£0" || s === "€0" || s === "$0") return "Free";
+
+  const regex = /([£$€]|CHF|GBP|EUR|USD)?\s*(\d[\d,]*(?:\.\d+)?)/gi;
+  let m;
+  const vals = [];
+  while ((m = regex.exec(s)) !== null) {
+    const curr = (m[1] || "£").toUpperCase();
+    const num = parseFloat(m[2].replace(/,/g, ""));
+    if (isNaN(num)) continue;
+    if (!m[1] && (num === 2026 || num === 2027 || num === 2028)) continue;
+    let gbp = num;
+    if (curr === "€" || curr === "EUR") gbp = num * 0.85;
+    else if (curr === "$" || curr === "USD") gbp = num * 0.78;
+    else if (curr === "CHF") gbp = num * 0.88;
+    vals.push(gbp);
+  }
+  if (vals.length === 0) return "TBA";
+  const avg = vals.reduce((a, b) => a + b, 0) / vals.length;
+  if (avg <= 0) return "Free";
+  if (avg < 250) return "Under £250";
+  if (avg <= 600) return "£250–£600";
+  if (avg <= 1200) return "£600–£1,200";
+  return "£1,200+";
+}
+
+// ============================================================================
+// De-Duplication Engine (Client-Side)
+// ============================================================================
+function normalizeUrlClient(url) {
+  if (!url) return "";
+  try {
+    const u = new URL(url.trim());
+    const tracking = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','ref','source','trk','fbclid','gclid'];
+    tracking.forEach(p => u.searchParams.delete(p));
+    let path = u.pathname.replace(/\/+$/, "");
+    return (u.origin + path + (u.search || "")).toLowerCase();
+  } catch(e) {
+    return url.trim().toLowerCase();
+  }
+}
+
+function normalizeTitleTokens(title) {
+  const tokens = new Set((title || "").toLowerCase().match(/[a-z0-9]+/g) || []);
+  const stopWords = new Set([
+    'conference', 'symposium', 'meeting', 'workshop', 'congress', 'annual',
+    'international', 'european', 'national', 'spring', 'autumn', 'winter',
+    'the', 'and', 'for', 'with', 'from', 'in', 'on', 'at', 'an', 'a', 'to', 'of', 'by'
+  ]);
+  const filtered = new Set([...tokens].filter(t => !stopWords.has(t)));
+  return filtered.size > 0 ? filtered : tokens;
+}
+
+function areTitlesSimilarClient(t1, t2) {
+  const s1 = normalizeTitleTokens(t1);
+  const s2 = normalizeTitleTokens(t2);
+  if (s1.size === 0 || s2.size === 0) return (t1||"").trim().toLowerCase() === (t2||"").trim().toLowerCase();
+  let intersection = 0;
+  s1.forEach(t => { if (s2.has(t)) intersection++; });
+  const union = new Set([...s1, ...s2]).size;
+  const jaccard = union ? intersection / union : 0;
+  if (jaccard >= 0.65) return true;
+  if (s1.size >= 3 && [...s1].every(t => s2.has(t))) return true;
+  if (s2.size >= 3 && [...s2].every(t => s1.has(t))) return true;
+  return false;
+}
+
+function checkDuplicateClient(candidate, existingList) {
+  const cUrl = normalizeUrlClient(candidate.url);
+  const cTitle = (candidate.title || "").trim();
+  const cStart = (candidate.startDate || "").trim();
+  const genericUrls = new Set([
+    "https://www.rscbmcs.org", "https://www.rsc.org/events", "https://www.soci.org/events",
+    "https://elrig.org", "https://www.ukqsar.org", "https://smr.org.uk", "https://www.dmdg.org"
+  ]);
+
+  for (const item of existingList) {
+    const rUrl = normalizeUrlClient(item.url);
+    const rTitle = (item.title || "").trim();
+    const rStart = (item.startDate || "").trim();
+
+    if (cUrl && rUrl && cUrl === rUrl && !genericUrls.has(cUrl)) {
+      if (cStart && rStart && cStart !== rStart && !areTitlesSimilarClient(cTitle, rTitle)) {
+        // distinct event sharing portal URL
+      } else {
+        return { isDup: true, type: "exact_url", reason: `Exact URL match with "${rTitle}" (${rStart})`, matched: item };
+      }
+    }
+    if (cTitle && rTitle && cTitle.toLowerCase() === rTitle.toLowerCase()) {
+      return { isDup: true, type: "exact_title", reason: `Identical title match with "${rTitle}" (${rStart})`, matched: item };
+    }
+    if (cTitle && rTitle && areTitlesSimilarClient(cTitle, rTitle)) {
+      if (!cStart || !rStart || cStart.slice(0, 7) === rStart.slice(0, 7)) {
+        return { isDup: true, type: "fuzzy_title", reason: `High title similarity with "${rTitle}" (${rStart})`, matched: item };
+      }
+    }
+  }
+  return { isDup: false, type: "none", reason: "No duplicate detected", matched: null };
+}
+
+// ============================================================================
+// Data Filtering & Rendering
+// ============================================================================
+function isPastConference(c) {
+  const checkDate = c.endDate || c.startDate || "";
+  if (!checkDate) return false;
+  return checkDate < getTodayISO();
+}
+
+function activeList() {
+  return DATA.filter(c => !deleted.has(idFor(c)));
+}
+
+function baseViewList() {
+  const list = activeList();
+  if (state.viewMode === "upcoming") {
+    return list.filter(c => !isPastConference(c));
+  } else if (state.viewMode === "past") {
+    return list.filter(c => isPastConference(c));
+  }
+  return list;
+}
+
+function visibleList() {
+  let list = baseViewList();
+
+  // Category filter
+  if (state.category) {
+    list = list.filter(c => (c.categories || []).includes(state.category));
+  }
+
+  // Country / Region filter
+  if (state.country) {
+    if (state.country === "REGION_UK_IE") {
+      list = list.filter(c => c.country === "UK" || c.country === "Ireland");
+    } else if (state.country === "REGION_EUROPE") {
+      list = list.filter(c => MAINLAND_EUROPE_SET.has(c.country));
+    } else {
+      list = list.filter(c => c.country === state.country);
+    }
+  }
+
+  // Cost Bucket filter
+  if (state.costBucket) {
+    list = list.filter(c => inferCostBucketClient(c.cost, c.costBucket) === state.costBucket);
+  }
+
+  // Hybrid filter
+  if (state.hybrid) {
+    list = list.filter(c => (c.hybrid || "N").toUpperCase() === state.hybrid);
+  }
+
+  // Search filter
+  if (state.search) {
+    const q = state.search.toLowerCase();
+    list = list.filter(c =>
+      (c.title || "").toLowerCase().includes(q) ||
+      (c.organiser || "").toLowerCase().includes(q) ||
+      (c.location || "").toLowerCase().includes(q) ||
+      (c.country || "").toLowerCase().includes(q) ||
+      (c.description || "").toLowerCase().includes(q) ||
+      (c.cost || "").toLowerCase().includes(q) ||
+      (c.categories || []).some(cat => cat.toLowerCase().includes(q))
+    );
+  }
+
+  // Chronological Sorting
+  list.sort((a, b) => {
+    const da = a.startDate || "9999-99-99";
+    const db = b.startDate || "9999-99-99";
+    return state.sort === "asc" ? da.localeCompare(db) : db.localeCompare(da);
+  });
+
+  return list;
+}
+
+function setViewMode(mode) {
+  state.viewMode = mode;
+  document.getElementById("view-upcoming").classList.toggle("active", mode === "upcoming");
+  document.getElementById("view-past").classList.toggle("active", mode === "past");
+  document.getElementById("view-all").classList.toggle("active", mode === "all");
+  populateDropdownOptions();
+  renderCategoryPills();
+  render();
+}
+
+function formatDateBlock(startIso, endIso) {
+  if (!startIso) return { day: "TBA", mon: "", yr: "" };
+  const sParts = startIso.split("-");
+  const eParts = (endIso || startIso).split("-");
+  const sDay = parseInt(sParts[2], 10);
+  const eDay = parseInt(eParts[2], 10);
+  const sMonIdx = parseInt(sParts[1], 10) - 1;
+  const eMonIdx = parseInt(eParts[1], 10) - 1;
+  const sMon = MONTHS[sMonIdx] || "";
+  const eMon = MONTHS[eMonIdx] || "";
+  const yr = sParts[0] || "";
+
+  if (!endIso || startIso === endIso) {
+    return { day: String(sDay), mon: sMon, yr };
+  }
+  if (sMonIdx === eMonIdx) {
+    return { day: `${sDay}–${eDay}`, mon: sMon, yr };
+  }
+  return { day: `${sDay} ${sMon}–`, mon: `${eDay} ${eMon}`, yr };
+}
+
+function populateDropdownOptions() {
+  const pool = baseViewList();
+
+  // Populate Category select
+  const catCounts = {};
+  pool.forEach(c => (c.categories || []).forEach(cat => {
+    catCounts[cat] = (catCounts[cat] || 0) + 1;
+  }));
+  const sortedCats = Object.entries(catCounts).sort((a, b) => b[1] - a[1]);
+  const catSelect = document.getElementById("filter-category");
+  const currentCat = state.category;
+  catSelect.innerHTML = `<option value="">All Categories (${pool.length})</option>` +
+    sortedCats.map(([cat, count]) =>
+      `<option value="${escapeHtml(cat)}" ${currentCat === cat ? "selected" : ""}>${escapeHtml(cat)} (${count})</option>`
+    ).join("");
+  catSelect.classList.toggle("active-select", Boolean(currentCat));
+
+  // Populate Country select
+  const countryCounts = {};
+  let ukIeCount = 0;
+  let mainlandCount = 0;
+  pool.forEach(c => {
+    const ctry = c.country || "UK";
+    countryCounts[ctry] = (countryCounts[ctry] || 0) + 1;
+    if (ctry === "UK" || ctry === "Ireland") ukIeCount++;
+    if (MAINLAND_EUROPE_SET.has(ctry)) mainlandCount++;
+  });
+  const sortedCountries = Object.entries(countryCounts).sort((a, b) => {
+    if (a[0] === "UK") return -1;
+    if (b[0] === "UK") return 1;
+    if (a[0] === "Ireland") return -1;
+    if (b[0] === "Ireland") return 1;
+    return b[1] - a[1];
+  });
+  const countrySelect = document.getElementById("filter-country");
+  const currentCountry = state.country;
+  countrySelect.innerHTML =
+    `<option value="">All Countries (${pool.length})</option>` +
+    `<optgroup label="Regional Quick Filters">` +
+      `<option value="REGION_UK_IE" ${currentCountry === "REGION_UK_IE" ? "selected" : ""}>🇬🇧🇮🇪 UK &amp; Ireland (${ukIeCount})</option>` +
+      `<option value="REGION_EUROPE" ${currentCountry === "REGION_EUROPE" ? "selected" : ""}>🇪🇺 Mainland Europe (${mainlandCount})</option>` +
+    `</optgroup>` +
+    `<optgroup label="By Country">` +
+      sortedCountries.map(([ctry, count]) => {
+        const flag = COUNTRY_FLAGS[ctry] || "🌍";
+        return `<option value="${escapeHtml(ctry)}" ${currentCountry === ctry ? "selected" : ""}>${flag} ${escapeHtml(ctry)} (${count})</option>`;
+      }).join("") +
+    `</optgroup>`;
+  countrySelect.classList.toggle("active-select", Boolean(currentCountry));
+
+  document.getElementById("filter-cost").classList.toggle("active-select", Boolean(state.costBucket));
+  document.getElementById("filter-hybrid").classList.toggle("active-select", Boolean(state.hybrid));
+}
+
+function renderCategoryPills() {
+  const pool = baseViewList();
+  const counts = {};
+  pool.forEach(c => (c.categories || []).forEach(cat => { counts[cat] = (counts[cat] || 0) + 1; }));
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+
+  const allBtn = `<span class="tag ${!state.category ? 'active' : ''}" style="background:${!state.category ? '#0f4d6b' : '#e2e8f0'};color:${!state.category ? '#fff' : '#4a5568'};border-color:${!state.category ? '#0f4d6b' : '#e2e8f0'}" onclick="toggleCategory(null)">All (${pool.length})</span>`;
+  const tagBtns = top.map(([cat, n]) => {
+    const col = CATEGORY_COLORS[cat] || "#4a5568";
+    const active = state.category === cat;
+    return `<span class="tag ${active ? 'active' : ''}" style="background:${active ? col : col + '22'};color:${active ? '#fff' : col};border-color:${col}55" onclick="toggleCategory('${escapeHtml(cat).replace(/'/g,"\\'")}')">${escapeHtml(cat)} (${n})</span>`;
+  }).join("");
+
+  document.getElementById("tag-filters").innerHTML = allBtn + tagBtns;
+
+  const pill = document.getElementById("filter-pill");
+  if (state.category) {
+    pill.style.display = "inline-block";
+    pill.textContent = state.category;
+  } else {
+    pill.style.display = "none";
+  }
+}
+
+function toggleCategory(cat) {
+  state.category = (state.category === cat || !cat) ? "" : cat;
+  document.getElementById("filter-category").value = state.category;
+  document.getElementById("filter-category").classList.toggle("active-select", Boolean(state.category));
+  renderCategoryPills();
+  render();
+}
+
+function render() {
+  const active = activeList();
+  const upcomingCount = active.filter(c => !isPastConference(c)).length;
+  const pastCount = active.filter(c => isPastConference(c)).length;
+
+  document.getElementById("badge-upcoming").textContent = upcomingCount;
+  document.getElementById("badge-past").textContent = pastCount;
+  document.getElementById("badge-all").textContent = active.length;
+  document.getElementById("deleted-count").textContent = deleted.size;
+  document.getElementById("curate-live-count").textContent = active.length;
+
+  const topSaveBtn = document.getElementById("btn-direct-save-top");
+  if (topSaveBtn) {
+    topSaveBtn.style.display = HAS_UNSAVED_DISK_EDITS ? "inline-flex" : "none";
+  }
+
+  const ukIeUpcoming = active.filter(c => !isPastConference(c) && (c.country === "UK" || c.country === "Ireland")).length;
+  const dateLabel = DATASET_GENERATED_DATE ? ` · updated ${formatHeaderDate(DATASET_GENERATED_DATE)}` : "";
+  document.getElementById("header-stats").innerHTML = `
+    <strong>${upcomingCount}</strong> upcoming conferences (<strong>${ukIeUpcoming}</strong> in UK &amp; Ireland) · <strong>${pastCount}</strong> archived${dateLabel}
+  `;
+
+  const list = visibleList();
+  const cardsEl = document.getElementById("cards");
+
+  if (list.length === 0) {
+    cardsEl.innerHTML = `<div class="no-results">No conferences match your current filters. Click <strong>"✕ Clear filters"</strong> to reset.</div>`;
+    return;
+  }
+
+  cardsEl.innerHTML = list.map((c, idx) => {
+    const dataIdx = DATA.indexOf(c);
+    const isPast = isPastConference(c);
+    const db = formatDateBlock(c.startDate, c.endDate);
+    const id = idFor(c);
+    const titleEsc = escapeHtml(c.title);
+    const country = c.country || "UK";
+    const flag = COUNTRY_FLAGS[country] || "🌍";
+    const isPriorityCountry = country === "UK" || country === "Ireland";
+    const hRaw = (c.hybrid || "N").toUpperCase();
+    const hybridVal = hRaw === "Y" ? "Y" : (hRaw === "TBA" || hRaw === "TBC" ? "TBA" : "N");
+    const costDisplay = (!c.cost || c.cost === "TBC") ? "TBA" : c.cost;
+    const locDisplay = (!c.location || c.location === "TBC") ? "TBA" : c.location;
+    const bucket = inferCostBucketClient(costDisplay, c.costBucket);
+    const isFree = bucket === "Free";
+    const isTba = bucket === "TBA" || locDisplay.toUpperCase().includes("TBA");
+
+    const catsHtml = (c.categories || []).map(cat => {
+      const col = CATEGORY_COLORS[cat] || "#4a5568";
+      return `<span class="tag" style="background:${col}22;color:${col};border-color:${col}55" onclick="toggleCategory('${escapeHtml(cat).replace(/'/g,"\\'")}')">${escapeHtml(cat)}</span>`;
+    }).join("");
+
+    const pastBadge = isPast ? `<span class="status-badge-past">Archived (Past)</span>` : "";
+    const tbaBadge = (!isPast && isTba) ? `<span class="status-badge-tba" title="Save the Date announcement — click ✏️ Edit when full details are confirmed">Save the Date (TBA)</span>` : "";
+    const gcalUrl = makeGoogleCalUrl(c);
+    const gcalHtml = !isPast ? `<a class="gcal-link" href="${gcalUrl}" target="_blank" rel="noopener" title="Add to Google Calendar">+ Google Cal</a>` : "";
+    const urlHtml = c.url ? `<a class="url-link" href="${escapeHtml(c.url)}" target="_blank" rel="noopener">${isPast ? "Event Page →" : "Conference Website / Register →"}</a>` : "";
+
+    // Defer off-screen rendering strictly below initial fold (idx >= 6)
+    const deferredClass = idx >= 6 ? "card-deferred" : "";
+    const costPillClass = isFree ? "pill-cost-free" : (bucket === "TBA" ? "pill-cost-tba" : "pill-cost-paid");
+
+    return `
+      <div class="card ${isPast ? 'card-past' : ''} ${deferredClass}">
+        <div class="date-block">
+          <div class="date-day">${escapeHtml(db.day)}</div>
+          <div class="date-mon">${escapeHtml(db.mon)}</div>
+          <div class="date-yr">${escapeHtml(db.yr)}</div>
+        </div>
+        <div class="content">
+          <div class="card-top-controls">
+            <button class="edit-btn" title="Edit any field of this conference in place" onclick="openEditModal(${dataIdx})">✏️ Edit</button>
+            <button class="delete-btn" title="Hide this conference" onclick="deleteConference('${id.replace(/'/g,"\\'")}', '${titleEsc.replace(/'/g,"\\'")}')">×</button>
+          </div>
+          <div class="card-header-row">
+            <div class="title">${titleEsc}</div>
+            ${tbaBadge}
+            ${pastBadge}
+          </div>
+
+          <div class="meta-grid">
+            <span class="meta-item"><span class="meta-label">Start:</span> <strong>${escapeHtml(c.startDate || "TBA")}</strong></span>
+            <span class="meta-item"><span class="meta-label">End:</span> <strong>${escapeHtml(c.endDate || c.startDate || "TBA")}</strong></span>
+            <span class="meta-item"><span class="meta-label">Organiser:</span> <span class="org">${escapeHtml(c.organiser || "TBA")}</span></span>
+            <span class="meta-item"><span class="meta-label">Location:</span> 📍 ${escapeHtml(locDisplay)}</span>
+            <span class="pill-badge ${isPriorityCountry ? 'pill-country-priority' : 'pill-country-std'}">${flag} ${escapeHtml(country)}</span>
+            <span class="pill-badge ${hybridVal === 'Y' ? 'pill-hybrid-y' : 'pill-hybrid-n'}">Hybrid: ${hybridVal}</span>
+            <span class="pill-badge ${costPillClass}" title="Cost Bucket: ${escapeHtml(bucket)}">💷 Cost: ${escapeHtml(costDisplay)}</span>
+          </div>
+
+          <div class="description">${escapeHtml(c.description || "")}</div>
+
+          <div class="tags-row">
+            ${catsHtml}
+            <div class="card-actions-right">
+              ${gcalHtml}
+              ${urlHtml}
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function formatHeaderDate(iso) {
+  try {
+    const d = new Date(iso + "T00:00:00");
+    return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  } catch(e) { return iso; }
+}
+
+function deleteConference(id, title) {
+  if (!confirm(`Hide "${title}" from your view?\n\n(You can restore hidden conferences anytime with the ↺ Restore button.)`)) return;
+  deleted.add(id);
+  saveDeleted(deleted);
+  populateDropdownOptions();
+  renderCategoryPills();
+  render();
+}
+
+// ============================================================================
+// Direct In-Place Field Editor & Zero-Upload Disk Persistence
+// ============================================================================
+const editDialog = document.getElementById("edit-modal");
+document.getElementById("edit-modal-close").addEventListener("click", () => editDialog.close());
+document.getElementById("edit-url").addEventListener("input", (e) => {
+  document.getElementById("edit-test-url-btn").href = e.target.value.trim() || "#";
+});
+
+function openEditModal(dataIdx) {
+  const c = DATA[dataIdx];
+  if (!c) return;
+  document.getElementById("edit-data-index").value = String(dataIdx);
+  document.getElementById("edit-title").value = c.title || "";
+  document.getElementById("edit-start").value = c.startDate || "";
+  document.getElementById("edit-end").value = c.endDate || c.startDate || "";
+  const hVal = (c.hybrid || "N").toUpperCase();
+  document.getElementById("edit-hybrid").value = (hVal === "Y" || hVal === "TBA") ? hVal : "N";
+  document.getElementById("edit-org").value = c.organiser || "";
+  document.getElementById("edit-location").value = (!c.location || c.location === "TBC") ? "TBA" : c.location;
+  document.getElementById("edit-country").value = c.country || "UK";
+  document.getElementById("edit-cost").value = (!c.cost || c.cost === "TBC") ? "TBA" : c.cost;
+  document.getElementById("edit-url").value = c.url || "";
+  document.getElementById("edit-test-url-btn").href = c.url || "#";
+  document.getElementById("edit-cats").value = (c.categories || []).join(", ");
+  document.getElementById("edit-desc").value = c.description || "";
+
+  editDialog.showModal();
+}
+
+async function saveEditedConference(alsoWriteToDisk) {
+  const idx = parseInt(document.getElementById("edit-data-index").value, 10);
+  if (isNaN(idx) || !DATA[idx]) return;
+
+  const title = document.getElementById("edit-title").value.trim();
+  const startDate = document.getElementById("edit-start").value.trim();
+  const endDate = document.getElementById("edit-end").value.trim() || startDate;
+  const hybrid = document.getElementById("edit-hybrid").value;
+  const organiser = document.getElementById("edit-org").value.trim() || "TBA";
+  const location = document.getElementById("edit-location").value.trim() || "TBA";
+  const country = document.getElementById("edit-country").value.trim() || "UK";
+  const costRaw = document.getElementById("edit-cost").value.trim();
+  const cost = (!costRaw || costRaw.toUpperCase() === "TBC") ? "TBA" : costRaw;
+  const url = document.getElementById("edit-url").value.trim();
+  const catsRaw = document.getElementById("edit-cats").value.trim();
+  const description = document.getElementById("edit-desc").value.trim();
+
+  if (!title || !startDate) {
+    return alert("Conference Title and Start Date are required.");
+  }
+
+  const categories = catsRaw
+    ? catsRaw.split(",").map(s => s.trim()).filter(Boolean)
+    : ["Medicinal Chemistry", "Drug Discovery"];
+
+  const updated = {
+    startDate,
+    endDate,
+    title,
+    organiser,
+    location,
+    categories,
+    country,
+    hybrid,
+    description,
+    cost,
+    costBucket: inferCostBucketClient(cost, ""),
+    url,
+    status: isPastConference({ startDate, endDate }) ? "past" : "upcoming"
+  };
+
+  DATA[idx] = updated;
+  DATASET_GENERATED_DATE = getTodayISO();
+  HAS_UNSAVED_DISK_EDITS = true;
+  saveDatasetLocal();
+  populateDropdownOptions();
+  renderCategoryPills();
+  render();
+  editDialog.close();
+
+  if (alsoWriteToDisk || LIVE_SERVER_AVAILABLE) {
+    await saveDirectlyToDisk();
+  } else {
+    showToast(`✓ Updated "${title}" in browser! Click "💾 Save Edits to conferences.json" to write to disk.`);
+  }
+}
+
+async function saveDirectlyToDisk() {
+  const active = activeList();
+  const exportPayload = {
+    generated: getTodayISO(),
+    conferences: active
+  };
+  const jsonText = JSON.stringify(exportPayload, null, 2);
+
+  // 1. Try local live-save endpoint first (if running `python manage_conferences.py serve`)
+  if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+    try {
+      const res = await fetch("/api/save-conferences", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: jsonText
+      });
+      if (res.ok) {
+        const result = await res.json();
+        if (result && result.ok) {
+          HAS_UNSAVED_DISK_EDITS = false;
+          render();
+          showToast(`✓ Saved all ${result.count} conferences directly to conferences.json & conferences.ics!`);
+          return;
+        }
+      }
+    } catch (e) {
+      // Fall through to File System Access API
+    }
+  }
+
+  // 2. Use Chromium File System Access API (writes directly in-place to conferences.json with 1 click!)
+  if ("showSaveFilePicker" in window) {
+    try {
+      if (!CACHED_FILE_HANDLE) {
+        CACHED_FILE_HANDLE = await window.showSaveFilePicker({
+          suggestedName: "conferences.json",
+          types: [{
+            description: "Conferences JSON Database",
+            accept: { "application/json": [".json"] }
+          }]
+        });
+      }
+      const writable = await CACHED_FILE_HANDLE.createWritable();
+      await writable.write(jsonText);
+      await writable.close();
+      HAS_UNSAVED_DISK_EDITS = false;
+      render();
+      showToast(`✓ Wrote ${active.length} conferences directly to conferences.json!`);
+      return;
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+      CACHED_FILE_HANDLE = null;
+    }
+  }
+
+  // 3. Fallback standard download if browser doesn't support File System Access API
+  const blob = new Blob([jsonText], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "conferences.json";
+  a.click();
+  URL.revokeObjectURL(url);
+  HAS_UNSAVED_DISK_EDITS = false;
+  render();
+  showToast("✓ Downloaded updated conferences.json!");
+}
+
+// ============================================================================
+// Calendar & CSV Export Engines
+// ============================================================================
+function nextDayCompact(isoDate) {
+  try {
+    const d = new Date(isoDate + "T00:00:00Z");
+    d.setUTCDate(d.getUTCDate() + 1);
+    return d.toISOString().slice(0, 10).replace(/-/g, "");
+  } catch(e) {
+    return isoDate.replace(/-/g, "");
+  }
+}
+
+function makeGoogleCalUrl(c) {
+  if (!c.startDate) return "#";
+  const startCompact = c.startDate.replace(/-/g, "");
+  const endExclusive = nextDayCompact(c.endDate || c.startDate);
+  const datesParam = `${startCompact}/${endExclusive}`;
+  const title = encodeURIComponent(c.title || "Drug Discovery Conference");
+  const descParts = [
+    c.description || "",
+    `Organiser: ${c.organiser || ""}`,
+    `Categories: ${(c.categories || []).join(", ")}`,
+    `Hybrid: ${c.hybrid || "N"} | Cost: ${c.cost || "TBA"}`,
+    c.url ? `Website / Registration: ${c.url}` : ""
+  ].filter(Boolean).join("\n\n");
+  const details = encodeURIComponent(descParts);
+  const location = encodeURIComponent(`${c.location || ""}, ${c.country || ""}`.replace(/^,\s*|,\s*$/g, ""));
+  return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${datesParam}&details=${details}&location=${location}`;
+}
+
+function icsEscape(s) {
+  return String(s || "").replace(/\\/g,"\\\\").replace(/\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\\;");
+}
+
+function generateICS(items) {
+  const dtstamp = new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+  const lines = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//Drug Discovery Resources//Conferences Calendar//EN",
+    "CALSCALE:GREGORIAN",
+    "METHOD:PUBLISH"
+  ];
+  items.forEach((c, i) => {
+    if (!c.startDate) return;
+    const dtstart = c.startDate.replace(/-/g, "");
+    const dtend = nextDayCompact(c.endDate || c.startDate);
+    const uid = `${dtstart}-${i}-${idFor(c).replace(/[^a-z0-9]/g,"").substring(0,28)}@drugdiscoveryresources`;
+    const desc = [
+      c.description || "",
+      `Organiser: ${c.organiser || ""}`,
+      `Categories: ${(c.categories || []).join(", ")}`,
+      `Hybrid: ${c.hybrid || "N"} | Cost: ${c.cost || "TBA"}`,
+      c.url ? `Website: ${c.url}` : ""
+    ].filter(Boolean).join("\n");
+    const loc = `${c.location || ""}, ${c.country || ""}`.replace(/^,\s*|,\s*$/g, "");
+
+    lines.push("BEGIN:VEVENT");
+    lines.push(`UID:${uid}`);
+    lines.push(`DTSTAMP:${dtstamp}`);
+    lines.push(`DTSTART;VALUE=DATE:${dtstart}`);
+    lines.push(`DTEND;VALUE=DATE:${dtend}`);
+    lines.push(`SUMMARY:${icsEscape(c.title)}`);
+    lines.push(`DESCRIPTION:${icsEscape(desc)}`);
+    lines.push(`LOCATION:${icsEscape(loc)}`);
+    if (c.url) lines.push(`URL:${c.url}`);
+    lines.push("STATUS:CONFIRMED");
+    lines.push("END:VEVENT");
+  });
+  lines.push("END:VCALENDAR");
+  return lines.join("\r\n");
+}
+
+function generateGoogleCalCSV(items) {
+  const header = "Subject,Start Date,Start Time,End Date,End Time,All Day Event,Description,Location,Private";
+  const rows = items.map(c => {
+    const subject = (c.title || "").replace(/"/g, '""');
+    const startStr = c.startDate || "";
+    const endStr = c.endDate || startStr;
+    const desc = [
+      c.description || "",
+      `Organiser: ${c.organiser || ""}`,
+      `Categories: ${(c.categories || []).join(", ")}`,
+      `Hybrid: ${c.hybrid || "N"} | Cost: ${c.cost || "TBA"}`,
+      c.url ? `Website: ${c.url}` : ""
+    ].filter(Boolean).join("\n").replace(/"/g, '""');
+    const loc = `${c.location || ""}, ${c.country || ""}`.replace(/^,\s*|,\s*$/g, "").replace(/"/g, '""');
+    return `"${subject}","${startStr}","","${endStr}","","True","${desc}","${loc}","False"`;
+  });
+  return [header, ...rows].join("\r\n");
+}
+
+// ============================================================================
+// Dialog Controls & Fallback for Browsers Without closedBy
+// ============================================================================
+const curateDialog = document.getElementById("curate-modal");
+const subscribeDialog = document.getElementById("subscribe-modal");
+const disclaimerDialog = document.getElementById("disclaimer-modal");
+
+// Mandatory fallback for browsers without <dialog closedby> support
+[editDialog, curateDialog, subscribeDialog, disclaimerDialog].forEach(dialog => {
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    dialog.addEventListener('click', (event) => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      const isDialogContent = (
+        rect.top <= event.clientY &&
+        event.clientY <= rect.top + rect.height &&
+        rect.left <= event.clientX &&
+        event.clientX <= rect.left + rect.width
+      );
+      if (isDialogContent) return;
+      dialog.close();
+    });
+  }
+});
+
+function checkDatabaseHealthInModal() {
+  const warningEl = document.getElementById("curate-offline-warning");
+  const liveCountEl = document.getElementById("curate-live-count");
+  if (liveCountEl) liveCountEl.textContent = DATA.length;
+  if (warningEl) warningEl.style.display = DATA.length === 0 ? "block" : "none";
+}
+
+function handleLoadMasterJson(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    try {
+      const parsed = JSON.parse(e.target.result);
+      DATA = Array.isArray(parsed) ? parsed : (parsed.conferences || []);
+      DATASET_GENERATED_DATE = (!Array.isArray(parsed) && parsed.generated) ? parsed.generated : getTodayISO();
+      saveDatasetLocal();
+      populateDropdownOptions();
+      renderCategoryPills();
+      render();
+      checkDatabaseHealthInModal();
+      alert(`✓ Successfully loaded ${DATA.length} conferences into database!`);
+    } catch(err) {
+      alert("Error reading file: " + err.message);
+    }
+  };
+  reader.readAsText(file);
+}
+
+function openCurateModal() {
+  checkDatabaseHealthInModal();
+  renderQueue();
+  curateDialog.showModal();
+}
+
+document.getElementById("btn-open-curate").addEventListener("click", openCurateModal);
+document.getElementById("btn-open-curate-mobile").addEventListener("click", openCurateModal);
+document.getElementById("curate-close").addEventListener("click", () => curateDialog.close());
+
+document.getElementById("subscribe-btn").addEventListener("click", () => subscribeDialog.showModal());
+document.getElementById("subscribe-close").addEventListener("click", () => subscribeDialog.close());
+
+document.getElementById("disclaimer-btn").addEventListener("click", () => disclaimerDialog.showModal());
+document.getElementById("footer-disclaimer").addEventListener("click", () => disclaimerDialog.showModal());
+document.getElementById("disclaimer-close").addEventListener("click", () => disclaimerDialog.close());
+
+function switchCurateTab(tab) {
+  document.getElementById("tab-btn-batch").classList.toggle("active", tab === "batch");
+  document.getElementById("tab-btn-single").classList.toggle("active", tab === "single");
+  document.getElementById("tab-btn-queue").classList.toggle("active", tab === "queue");
+
+  document.getElementById("curate-view-batch").style.display = tab === "batch" ? "block" : "none";
+  document.getElementById("curate-view-single").style.display = tab === "single" ? "block" : "none";
+  document.getElementById("curate-view-queue").style.display = tab === "queue" ? "block" : "none";
+}
+
+// Inspect Batch JSON
+document.getElementById("btn-inspect-batch").addEventListener("click", () => {
+  const raw = document.getElementById("batch-json-input").value.trim();
+  if (!raw) return alert("Please paste the monthly search JSON into the payload box.");
+
+  let parsed = null;
+  try {
+    parsed = JSON.parse(raw);
+  } catch(e) {
+    const m = raw.match(/\[\s*\{[\s\S]*\}\s*\]/);
+    if (m) {
+      try { parsed = JSON.parse(m[0]); } catch(err) {}
+    }
+  }
+  if (!parsed) {
+    return alert("Could not parse valid JSON. Ensure you paste a JSON array or wrapper object.");
+  }
+
+  const items = Array.isArray(parsed) ? parsed : (parsed.conferences || [parsed]);
+  const autoSkipExact = document.getElementById("chk-skip-exact").checked;
+  const today = getTodayISO();
+
+  let added = 0;
+  let exactSkipped = 0;
+
+  items.forEach(item => {
+    const startDate = (item.startDate || item.date || "").trim();
+    const endDate = (item.endDate || startDate).trim();
+    const costRaw = (item.cost || "TBA").trim();
+    const cost = costRaw.toUpperCase() === "TBC" ? "TBA" : costRaw;
+    const locRaw = (item.location || "TBA").trim();
+    const location = locRaw.toUpperCase() === "TBC" ? "TBA" : locRaw;
+    const hRaw = String(item.hybrid || "N").trim().toUpperCase();
+    const hybrid = hRaw.startsWith("Y") ? "Y" : (hRaw === "TBA" || hRaw === "TBC" ? "TBA" : "N");
+    const c = {
+      startDate,
+      endDate,
+      title: (item.title || "").trim(),
+      organiser: (item.organiser || item.organizer || "").trim(),
+      location,
+      categories: Array.isArray(item.categories) ? item.categories : (item.categories ? String(item.categories).split(",").map(s=>s.trim()).filter(Boolean) : ["Medicinal Chemistry", "Drug Discovery"]),
+      country: (item.country || "UK").trim(),
+      hybrid,
+      description: (item.description || item.summary || "").trim(),
+      cost,
+      costBucket: inferCostBucketClient(cost, item.costBucket),
+      url: (item.url || "").trim()
+    };
+    if (!c.title) return;
+
+    const dupCheck = checkDuplicateClient(c, [...DATA, ...STAGED_QUEUE]);
+    if (autoSkipExact && dupCheck.isDup && (dupCheck.type === "exact_url" || dupCheck.type === "exact_title")) {
+      exactSkipped++;
+      return;
+    }
+
+    c._dupInfo = dupCheck;
+    c._isPast = endDate && endDate < today;
+    STAGED_QUEUE.push(c);
+    added++;
+  });
+
+  document.getElementById("batch-json-input").value = "";
+  renderQueue();
+  switchCurateTab("queue");
+  alert(`Processed monthly payload:\n• ${added} conference(s) staged in review queue.\n• ${exactSkipped} exact duplicate(s) automatically skipped.`);
+});
+
+// Stage Single Conference
+document.getElementById("btn-stage-single").addEventListener("click", () => {
+  const title = document.getElementById("single-title").value.trim();
+  const organiser = document.getElementById("single-org").value.trim();
+  const location = document.getElementById("single-location").value.trim() || "TBA";
+  const startDate = document.getElementById("single-start").value.trim();
+  const endDate = document.getElementById("single-end").value.trim() || startDate;
+  const country = document.getElementById("single-country").value.trim() || "UK";
+  const costRaw = document.getElementById("single-cost").value.trim();
+  const cost = (!costRaw || costRaw.toUpperCase() === "TBC") ? "TBA" : costRaw;
+  const hybrid = document.getElementById("single-hybrid").value;
+  const url = document.getElementById("single-url").value.trim();
+  const description = document.getElementById("single-desc").value.trim();
+  const catsRaw = document.getElementById("single-cats").value.trim();
+
+  if (!title || !organiser || !startDate || !url) {
+    return alert("Title, Organiser, Start Date, and URL are required (use TBA for Location or Cost if unconfirmed).");
+  }
+
+  const categories = catsRaw ? catsRaw.split(",").map(s => s.trim()).filter(Boolean) : ["Medicinal Chemistry", "Drug Discovery"];
+  const c = {
+    startDate,
+    endDate,
+    title,
+    organiser,
+    location,
+    categories,
+    country,
+    hybrid,
+    description,
+    cost,
+    costBucket: inferCostBucketClient(cost, ""),
+    url
+  };
+  c._dupInfo = checkDuplicateClient(c, [...DATA, ...STAGED_QUEUE]);
+  c._isPast = endDate < getTodayISO();
+  STAGED_QUEUE.push(c);
+
+  ["single-title","single-org","single-location","single-start","single-end","single-country","single-cost","single-url","single-desc","single-cats"].forEach(id => {
+    document.getElementById(id).value = "";
+  });
+
+  renderQueue();
+  switchCurateTab("queue");
+});
+
+function renderQueue() {
+  const container = document.getElementById("queue-items-container");
+  const badge = document.getElementById("queue-badge");
+  badge.textContent = STAGED_QUEUE.length;
+
+  if (STAGED_QUEUE.length === 0) {
+    document.getElementById("queue-status-text").textContent = "Review queue is empty.";
+    document.getElementById("queue-bulk-actions").style.display = "none";
+    container.innerHTML = `<div class="no-results" style="padding:32px 14px">No candidate conferences queued. Import a monthly JSON sweep or add an event to begin curation.</div>`;
+    return;
+  }
+
+  document.getElementById("queue-status-text").textContent = `${STAGED_QUEUE.length} candidate conference(s) awaiting review:`;
+  document.getElementById("queue-bulk-actions").style.display = "flex";
+
+  container.innerHTML = STAGED_QUEUE.map((item, idx) => {
+    let bannerClass = "banner-new";
+    let bannerIcon = "🟢";
+    let bannerText = "Clean New Candidate — Ready to approve";
+
+    if (item._dupInfo && item._dupInfo.isDup) {
+      if (item._dupInfo.type === "exact_url" || item._dupInfo.type === "exact_title") {
+        bannerClass = "banner-duplicate";
+        bannerIcon = "🔴";
+        bannerText = `Duplicate Detected: ${item._dupInfo.reason}`;
+      } else {
+        bannerClass = "banner-update";
+        bannerIcon = "🟡";
+        bannerText = `Potential Update / Collision: ${item._dupInfo.reason}`;
+      }
+    }
+
+    return `
+      <div class="staged-card">
+        <div class="staged-banner ${bannerClass}">
+          <span>${bannerIcon} ${escapeHtml(bannerText)}</span>
+          <span style="font-size:11px;font-weight:600">Item #${idx+1}</span>
+        </div>
+        <div class="form-group" style="margin-bottom:6px">
+          <label class="form-label">Title</label>
+          <input type="text" class="form-input" value="${escapeHtml(item.title)}" onchange="updateQueueField(${idx}, 'title', this.value)"/>
+        </div>
+        <div class="form-row-3" style="margin-bottom:6px">
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label">Start Date</label>
+            <input type="date" class="form-input" value="${escapeHtml(item.startDate)}" onchange="updateQueueField(${idx}, 'startDate', this.value)"/>
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label">End Date</label>
+            <input type="date" class="form-input" value="${escapeHtml(item.endDate)}" onchange="updateQueueField(${idx}, 'endDate', this.value)"/>
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label">Hybrid (Y/N/TBA)</label>
+            <input type="text" class="form-input" value="${escapeHtml(item.hybrid)}" onchange="updateQueueField(${idx}, 'hybrid', this.value)"/>
+          </div>
+        </div>
+        <div class="form-row-3" style="margin-bottom:6px">
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label">Organiser</label>
+            <input type="text" class="form-input" value="${escapeHtml(item.organiser)}" onchange="updateQueueField(${idx}, 'organiser', this.value)"/>
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label">Location</label>
+            <input type="text" class="form-input" value="${escapeHtml(item.location)}" onchange="updateQueueField(${idx}, 'location', this.value)"/>
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label">Country</label>
+            <input type="text" class="form-input" value="${escapeHtml(item.country)}" onchange="updateQueueField(${idx}, 'country', this.value)"/>
+          </div>
+        </div>
+        <div class="form-row" style="margin-bottom:6px">
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label">Cost (Standard Reg. or TBA)</label>
+            <input type="text" class="form-input" value="${escapeHtml(item.cost)}" onchange="updateQueueField(${idx}, 'cost', this.value)"/>
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label">URL</label>
+            <input type="url" class="form-input" value="${escapeHtml(item.url)}" onchange="updateQueueField(${idx}, 'url', this.value)"/>
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom:6px">
+          <label class="form-label">Short Description</label>
+          <textarea class="form-input" style="min-height:48px" onchange="updateQueueField(${idx}, 'description', this.value)">${escapeHtml(item.description)}</textarea>
+        </div>
+        <div class="form-group" style="margin-bottom:6px">
+          <label class="form-label">Categories (comma-separated)</label>
+          <input type="text" class="form-input" value="${escapeHtml((item.categories||[]).join(', '))}" onchange="updateQueueField(${idx}, 'categories', this.value)"/>
+        </div>
+        <div class="staged-actions">
+          <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener" style="font-size:12px;color:#0284c7;font-weight:600">Test Link ↗</a>
+          <div style="display:flex;gap:6px">
+            <button class="btn btn-danger" onclick="discardQueueItem(${idx})">🗑️ Discard</button>
+            <button class="btn btn-success" onclick="approveQueueItem(${idx})">✅ Approve &amp; Publish</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function updateQueueField(idx, field, val) {
+  if (!STAGED_QUEUE[idx]) return;
+  if (field === 'categories') {
+    STAGED_QUEUE[idx].categories = val.split(',').map(s => s.trim()).filter(Boolean);
+  } else {
+    STAGED_QUEUE[idx][field] = val.trim();
+    if (field === 'cost') {
+      STAGED_QUEUE[idx].costBucket = inferCostBucketClient(val.trim(), "");
+    }
+  }
+}
+
+function approveQueueItem(idx) {
+  const item = STAGED_QUEUE[idx];
+  if (!item) return;
+  const hRaw = (item.hybrid || "N").toUpperCase();
+  DATA.push({
+    startDate: item.startDate,
+    endDate: item.endDate || item.startDate,
+    title: item.title,
+    organiser: item.organiser,
+    location: item.location || "TBA",
+    categories: item.categories || ["Medicinal Chemistry", "Drug Discovery"],
+    country: item.country || "UK",
+    hybrid: hRaw === "Y" ? "Y" : (hRaw === "TBA" ? "TBA" : "N"),
+    description: item.description || "",
+    cost: (!item.cost || item.cost === "TBC") ? "TBA" : item.cost,
+    costBucket: inferCostBucketClient(item.cost, item.costBucket),
+    url: item.url,
+    status: isPastConference(item) ? "past" : "upcoming"
+  });
+  STAGED_QUEUE.splice(idx, 1);
+  HAS_UNSAVED_DISK_EDITS = true;
+  saveDatasetLocal();
+  renderQueue();
+  populateDropdownOptions();
+  renderCategoryPills();
+  render();
+}
+
+function approveAllValidQueue() {
+  let approved = 0;
+  for (let i = STAGED_QUEUE.length - 1; i >= 0; i--) {
+    const item = STAGED_QUEUE[i];
+    const isHardDup = item._dupInfo && item._dupInfo.isDup && (item._dupInfo.type === "exact_url" || item._dupInfo.type === "exact_title");
+    if (!isHardDup) {
+      const hRaw = (item.hybrid || "N").toUpperCase();
+      DATA.push({
+        startDate: item.startDate,
+        endDate: item.endDate || item.startDate,
+        title: item.title,
+        organiser: item.organiser,
+        location: item.location || "TBA",
+        categories: item.categories || ["Medicinal Chemistry", "Drug Discovery"],
+        country: item.country || "UK",
+        hybrid: hRaw === "Y" ? "Y" : (hRaw === "TBA" ? "TBA" : "N"),
+        description: item.description || "",
+        cost: (!item.cost || item.cost === "TBC") ? "TBA" : item.cost,
+        costBucket: inferCostBucketClient(item.cost, item.costBucket),
+        url: item.url,
+        status: isPastConference(item) ? "past" : "upcoming"
+      });
+      STAGED_QUEUE.splice(i, 1);
+      approved++;
+    }
+  }
+  HAS_UNSAVED_DISK_EDITS = true;
+  saveDatasetLocal();
+  renderQueue();
+  populateDropdownOptions();
+  renderCategoryPills();
+  render();
+  alert(`✓ Approved ${approved} conference(s) to live viewer!`);
+}
+
+function discardQueueItem(idx) {
+  STAGED_QUEUE.splice(idx, 1);
+  renderQueue();
+}
+
+function clearQueue() {
+  if (!confirm("Clear all items in review queue?")) return;
+  STAGED_QUEUE = [];
+  renderQueue();
+}
+
+function saveDatasetLocal() {
+  try { localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(DATA)); } catch(e) {}
+}
+
+function resetToServerData() {
+  if (!confirm("Reset to original data from conferences.json? Any unsaved browser edits will be replaced.")) return;
+  localStorage.removeItem(STORAGE_KEY_DATA);
+  HAS_UNSAVED_DISK_EDITS = false;
+  loadData();
+}
+
+document.getElementById("btn-download-updated-json").addEventListener("click", () => {
+  const active = activeList();
+  const exportPayload = {
+    generated: getTodayISO(),
+    conferences: active
+  };
+  const blob = new Blob([JSON.stringify(exportPayload, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "conferences.json";
+  a.click();
+  URL.revokeObjectURL(url);
+});
+
+// ============================================================================
+// Controls & Filter Listeners
+// ============================================================================
+document.getElementById("search").addEventListener("input", e => {
+  state.search = e.target.value;
+  render();
+});
+
+document.getElementById("filter-category").addEventListener("change", e => {
+  state.category = e.target.value;
+  e.target.classList.toggle("active-select", Boolean(state.category));
+  renderCategoryPills();
+  render();
+});
+
+document.getElementById("filter-country").addEventListener("change", e => {
+  state.country = e.target.value;
+  e.target.classList.toggle("active-select", Boolean(state.country));
+  render();
+});
+
+document.getElementById("filter-cost").addEventListener("change", e => {
+  state.costBucket = e.target.value;
+  e.target.classList.toggle("active-select", Boolean(state.costBucket));
+  render();
+});
+
+document.getElementById("filter-hybrid").addEventListener("change", e => {
+  state.hybrid = e.target.value;
+  e.target.classList.toggle("active-select", Boolean(state.hybrid));
+  render();
+});
+
+document.getElementById("sort-btn").addEventListener("click", e => {
+  state.sort = state.sort === "asc" ? "desc" : "asc";
+  const arrow = state.sort === "asc" ? "↑" : "↓";
+  const lbl = state.sort === "asc" ? "Soonest" : "Latest";
+  e.currentTarget.innerHTML = `${arrow} <span class="lbl">${lbl}</span>`;
+  render();
+});
+
+document.getElementById("menu-toggle").addEventListener("click", () => {
+  document.getElementById("actions-row").classList.toggle("open");
+});
+
+const filtersToggle = document.getElementById("filters-toggle");
+const tagFiltersEl = document.getElementById("tag-filters");
+function toggleFiltersDrawer() {
+  const isOpen = tagFiltersEl.classList.toggle("open");
+  filtersToggle.classList.toggle("open", isOpen);
+}
+filtersToggle.addEventListener("click", toggleFiltersDrawer);
+filtersToggle.addEventListener("keydown", e => {
+  if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleFiltersDrawer(); }
+});
+
+document.getElementById("clear-btn").addEventListener("click", () => {
+  state.search = "";
+  state.category = "";
+  state.country = "";
+  state.costBucket = "";
+  state.hybrid = "";
+  document.getElementById("search").value = "";
+  document.getElementById("filter-category").value = "";
+  document.getElementById("filter-country").value = "";
+  document.getElementById("filter-cost").value = "";
+  document.getElementById("filter-hybrid").value = "";
+  ["filter-category","filter-country","filter-cost","filter-hybrid"].forEach(id => {
+    document.getElementById(id).classList.remove("active-select");
+  });
+  renderCategoryPills();
+  render();
+});
+
+document.getElementById("restore-btn").addEventListener("click", () => {
+  if (deleted.size === 0) { alert("Nothing to restore — no conferences hidden."); return; }
+  if (!confirm(`Restore all ${deleted.size} hidden conference(s)?`)) return;
+  deleted.clear();
+  saveDeleted(deleted);
+  populateDropdownOptions();
+  renderCategoryPills();
+  render();
+});
+
+document.getElementById("download-btn").addEventListener("click", () => {
+  const exportPayload = {
+    generated: getTodayISO(),
+    conferences: visibleList()
+  };
+  const blob = new Blob([JSON.stringify(exportPayload, null, 2)], {type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "conferences_filtered_export.json";
+  a.click();
+  URL.revokeObjectURL(url);
+});
+
+document.getElementById("ics-btn").addEventListener("click", () => {
+  const items = visibleList().filter(c => c.startDate);
+  if (items.length === 0) { alert("No conferences to export — adjust your filters."); return; }
+  const ics = generateICS(items);
+  const blob = new Blob([ics], {type:"text/calendar;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "drug-discovery-conferences.ics";
+  a.click();
+  URL.revokeObjectURL(url);
+});
+
+document.getElementById("gcal-csv-btn").addEventListener("click", () => {
+  const items = visibleList().filter(c => c.startDate);
+  if (items.length === 0) { alert("No conferences to export — adjust your filters."); return; }
+  const csv = generateGoogleCalCSV(items);
+  const blob = new Blob([csv], {type:"text/csv;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "conferences_google_calendar.csv";
+  a.click();
+  URL.revokeObjectURL(url);
+});
+
+function copyFeedUrl(inputId, btn) {
+  const input = document.getElementById(inputId);
+  if (!input) return;
+  input.select();
+  navigator.clipboard.writeText(input.value).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = "✓ Copied!";
+    setTimeout(() => { btn.textContent = orig; }, 2000);
+  });
+}
+
+// ============================================================================
+// Data Initialization
+// ============================================================================
+async function loadData() {
+  const el = document.getElementById("cards");
+  if (el) el.innerHTML = '<div class="no-results">Loading conferences…</div>';
+
+  // Detect if local live-save server (`python manage_conferences.py serve`) is running
+  if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+    try {
+      const liveCheck = await fetch("/api/live-status", { cache: "no-store" });
+      if (liveCheck.ok) {
+        const st = await liveCheck.json();
+        if (st && st.liveSave) {
+          LIVE_SERVER_AVAILABLE = true;
+          const hint = document.getElementById("edit-save-hint");
+          if (hint) hint.innerHTML = "🟢 <strong>Live Local Server Connected:</strong> Any edit automatically saves directly to <code>conferences.json</code> &amp; <code>conferences.ics</code>!";
+        }
+      }
+    } catch (e) {}
+  }
+
+  // If the user has in-place browser edits in localStorage, preserve them unless they click Reset
+  const cached = localStorage.getItem(STORAGE_KEY_DATA);
+  if (cached && !LIVE_SERVER_AVAILABLE) {
+    try {
+      const parsed = JSON.parse(cached);
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        DATA = parsed;
+        DATASET_GENERATED_DATE = getTodayISO();
+        populateDropdownOptions();
+        renderCategoryPills();
+        render();
+        return;
+      }
+    } catch(e) {}
+  }
+
+  let serverData = null;
+  if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+    try {
+      const res = await fetch("conferences.json?t=" + Date.now(), { cache: "no-store" });
+      if (res.ok) serverData = await res.json();
+    } catch (err) {
+      console.warn("Network fetch error:", err);
+    }
+  }
+
+  if (serverData) {
+    DATA = Array.isArray(serverData) ? serverData : (serverData.conferences || []);
+    DATASET_GENERATED_DATE = (!Array.isArray(serverData) && serverData.generated) ? serverData.generated : getTodayISO();
+    populateDropdownOptions();
+    renderCategoryPills();
+    render();
+    return;
+  }
+
+  try {
+    const res = await fetch("conferences.json?t=" + Date.now());
+    if (res.ok) {
+      const json = await res.json();
+      DATA = Array.isArray(json) ? json : (json.conferences || []);
+      DATASET_GENERATED_DATE = (!Array.isArray(json) && json.generated) ? json.generated : getTodayISO();
+      populateDropdownOptions();
+      renderCategoryPills();
+      render();
+      return;
+    }
+  } catch (e) {}
+
+  if (el) {
+    el.innerHTML = `<div class="no-results">Couldn't load conference list automatically over <code>file://</code>. Click <strong>"⚡ Ingest &amp; Curate"</strong> &rarr; <strong>"📂 Load Existing conferences.json"</strong> or run <code>python manage_conferences.py serve</code>.</div>`;
+  }
+}
+
+loadData();
+</script>
+</body>
+</html>

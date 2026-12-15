@@ -1,0 +1,996 @@
+{
+  "generated": "2026-12-15",
+  "conferences": [
+    {
+      "startDate": "2026-09-06",
+      "endDate": "2026-09-10",
+      "title": "XXIX EFMC International Symposium on Medicinal Chemistry (EFMC-ISMC 2026)",
+      "organiser": "EFMC & Swiss Chemical Society (SCS)",
+      "location": "Congress Center Basel, Basel",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Chemical Biology",
+        "Computational Chemistry"
+      ],
+      "country": "Switzerland",
+      "hybrid": "N",
+      "description": "The flagship biennial European symposium on medicinal chemistry and chemical biology, covering first-time disclosures, new modalities, and target validation.",
+      "cost": "€750 (Member) / €950 (Non-member)",
+      "costBucket": "£600–£1,200",
+      "url": "https://www.efmc-ismc.org",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-09-20",
+      "endDate": "2026-09-23",
+      "title": "Enamine 35th Anniversary Drug Discovery Conference",
+      "organiser": "Enamine & Latvian Institute of Organic Synthesis (LIOS)",
+      "location": "Radisson Blu Latvija Conference Hotel, Riga",
+      "categories": [
+        "Organic Chemistry",
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Cheminformatics"
+      ],
+      "country": "Latvia",
+      "hybrid": "N",
+      "description": "High-calibre scientific conference sponsored by Enamine and LIOS featuring academic and industrial keynote speakers on synthetic organic methodology, make-on-demand chemical space, and hit finding.",
+      "cost": "€250 (Standard)",
+      "costBucket": "Under £250",
+      "url": "https://www.enamine-conferences.org/",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-10-05",
+      "endDate": "2026-10-07",
+      "title": "DMDG-GMP-SPS Joint Meeting 2026",
+      "organiser": "DMDG (Drug Metabolism Discussion Group), GMP & SPS",
+      "location": "Clarion Congress Hotel, Prague",
+      "categories": [
+        "DMPK",
+        "Drug Discovery"
+      ],
+      "country": "Czechia",
+      "hybrid": "N",
+      "description": "Flagship annual joint meeting of the UK-based Drug Metabolism Discussion Group (DMDG) covering ADME, pharmacokinetics, biotransformation, and translational DMPK.",
+      "cost": "£890 (Member)",
+      "costBucket": "£600–£1,200",
+      "url": "https://www.dmdg.org/events/20261005/introduction.asp",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-10-13",
+      "endDate": "2026-10-14",
+      "title": "ELRIG Drug Discovery 2026: Giant Leaps in Drug Discovery",
+      "organiser": "ELRIG UK",
+      "location": "ExCeL London, London",
+      "categories": [
+        "Drug Discovery",
+        "Biochemistry",
+        "Biophysics",
+        "AI",
+        "HTE & Automation"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Europe's largest free-to-attend drug discovery conference run by not-for-profit ELRIG UK, bringing together 3,000+ delegates across target identification, screening, chemistry, and translational biology.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/drug-discovery-2026/",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-05",
+      "title": "33rd SCI Annual Review Meeting: Young Chemist in Industry 2026",
+      "organiser": "SCI Young Chemists' Panel & Fine Chemicals Group",
+      "location": "Pharmaron UK, Hoddesdon",
+      "categories": [
+        "Organic Chemistry",
+        "Medicinal Chemistry",
+        "Process Chemistry",
+        "Careers & Early Career"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Showcases synthetic, medicinal, and process chemistry research performed by early-career industrial chemists across UK pharmaceutical and agrochemical companies.",
+      "cost": "£115 (SCI Member) / £155 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://www.soci.org/events/young-chemists-panel/2026/33rd-sci-young-chemist-in-industry-2026",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-11-10",
+      "endDate": "2026-11-11",
+      "title": "ELRIG Protein Sciences in Drug Discovery 2026",
+      "organiser": "ELRIG UK & The Protein Society",
+      "location": "GSK Stevenage Research Campus, Stevenage",
+      "categories": [
+        "Biochemistry",
+        "Biophysics",
+        "Structural Biology",
+        "Drug Discovery",
+        "AI"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Two-day not-for-profit symposium exploring high-throughput protein expression, cryo-EM, biophysical characterisation, and AI-driven protein design for drug discovery.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/protein-sciences-in-drug-discovery-2026/",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-11",
+      "title": "Cambridge Cheminformatics Network Meeting (November 2026)",
+      "organiser": "CCDC & Cambridge Cheminformatics Network",
+      "location": "CCDC (Cambridge Crystallographic Data Centre) & Online, Cambridge",
+      "categories": [
+        "Cheminformatics",
+        "Computational Chemistry",
+        "AI",
+        "Structural Biology"
+      ],
+      "country": "UK",
+      "hybrid": "Y",
+      "description": "Dedicated UK cheminformatics and structural bioinformatics meeting discussing machine learning in molecular design, crystal structure prediction, and open-source toolkits.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://c-inf.net",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-11-12",
+      "endDate": "2026-11-12",
+      "title": "UKQSAR Autumn Meeting 2026",
+      "organiser": "UKQSAR & Cheminformatics Group (Hosted by Isomorphic Labs)",
+      "location": "Isomorphic Labs, London",
+      "categories": [
+        "Computational Chemistry",
+        "Cheminformatics",
+        "AI",
+        "Medicinal Chemistry",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "Y",
+      "description": "Flagship biannual UK not-for-profit meeting uniting computational chemists, cheminformaticians, and AI researchers in drug discovery; free registration for industry, academic, and student delegates.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://ukqsar.org/index.php/2026/08/27/autumn-meeting-2026/",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-13",
+      "title": "SMR / TBI-Reporter Industry Workshop: Translational Neuroscience & Biomarkers",
+      "organiser": "Society for Medicines Research (SMR) & NIHR",
+      "location": "Wellcome Collection, London",
+      "categories": [
+        "Drug Discovery",
+        "Neuroscience",
+        "Biochemistry",
+        "Medicinal Chemistry"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "One-day translational drug discovery workshop hosted at the Wellcome Collection focusing on CNS therapeutics, traumatic brain injury biomarkers, and clinical translation.",
+      "cost": "£150 (SMR Member) / £250 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://smr.org.uk/Meetings/20261113/",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-11-19",
+      "endDate": "2026-11-19",
+      "title": "BMCS Antibody-Drug Conjugates 2026",
+      "organiser": "RSC Biological & Medicinal Chemistry Sector (BMCS)",
+      "location": "GSK Stevenage, Stevenage",
+      "categories": [
+        "Medicinal Chemistry",
+        "ADC & Bioconjugates",
+        "Organic Chemistry",
+        "Oncology",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Focused one-day medicinal chemistry symposium covering novel payload design, cleavable linker chemistry, site-specific bioconjugation, and clinical translation of ADCs.",
+      "cost": "£160 (RSC Member) / £220 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://www.rscbmcs.org/events/adcs2026/",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-02",
+      "title": "12th Winter Process Chemistry Conference",
+      "organiser": "Scientific Update",
+      "location": "Crowne Plaza Hotel, Newcastle upon Tyne",
+      "categories": [
+        "Process Chemistry",
+        "Organic Chemistry",
+        "HTE & Automation"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "High-impact UK process chemistry conference featuring international industrial case studies on route design, asymmetric catalysis, continuous flow, and scale-up.",
+      "cost": "£1,250 (Standard)",
+      "costBucket": "£1,200+",
+      "url": "https://www.scientificupdate.com/conferences/winter-process-chemistry-conference/",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "title": "BMCS / SMR Symposium: Recent Trends in Medicinal Chemistry and Enabling Technologies",
+      "organiser": "RSC-BMCS & Society for Medicines Research (SMR)",
+      "location": "The Royal Society of Chemistry, Burlington House, London",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Organic Chemistry",
+        "HTE & Automation"
+      ],
+      "country": "UK",
+      "hybrid": "Y",
+      "description": "Joint RSC-BMCS and SMR London symposium highlighting late-stage clinical candidates, emerging synthetic technologies, covalent drug design, and translational case histories.",
+      "cost": "£150 (Member) / £250 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://www.rscbmcs.org/events/mcee-2-2-2/",
+      "status": "past"
+    },
+    {
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "title": "DrugSpace Symposium 2026: The Path to Digital Chemistry",
+      "organiser": "BioSolveIT",
+      "location": "Online",
+      "categories": [
+        "Computational Chemistry",
+        "Cheminformatics",
+        "AI",
+        "Medicinal Chemistry",
+        "Drug Discovery"
+      ],
+      "country": "Online",
+      "hybrid": "Y",
+      "description": "Free virtual symposium with high-calibre pharma and academic speakers exploring ultra-large chemical spaces, structure-based design, and generative AI in hit-to-lead.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://www.biosolveit.de/drugspace-symposium-2026/",
+      "status": "past"
+    },
+    {
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-07",
+      "title": "RSC-BMCS 20th Postgraduate Symposium on Medicinal Chemistry",
+      "organiser": "RSC Biological & Medicinal Chemistry Sector (BMCS)",
+      "location": "Manchester Institute of Biotechnology (MIB), Manchester",
+      "categories": [
+        "Medicinal Chemistry",
+        "Organic Chemistry",
+        "Drug Discovery",
+        "Careers & Early Career"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Full-day UK medicinal chemistry meeting featuring PhD and industrial keynote lectures across biological and medicinal chemistry at the Manchester Institute of Biotechnology.",
+      "cost": "£45 (Student) / £95 (Standard)",
+      "costBucket": "Under £250",
+      "url": "https://www.rscbmcs.org/events/20thpostgrad/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-02-03",
+      "endDate": "2027-02-03",
+      "title": "BNA Symposium: A New Era of Brain Therapeutics",
+      "organiser": "British Neuroscience Association (BNA)",
+      "location": "London",
+      "categories": [
+        "Neuroscience",
+        "Drug Discovery",
+        "Medicinal Chemistry",
+        "Biochemistry"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Focused UK translational neuroscience drug discovery symposium exploring emerging CNS therapeutic modalities, blood-brain barrier delivery, and psychiatric/neurodegenerative targets.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.bna.org.uk/events/a-new-era-of-brain-therapeutics.html",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-02-09",
+      "endDate": "2027-02-09",
+      "title": "SCI Fine Chemicals Group: Big Data IV – Breakthroughs in Drug Discovery with AI",
+      "organiser": "SCI Fine Chemicals Group",
+      "location": "SCI HQ, Belgrave Square, London",
+      "categories": [
+        "AI",
+        "Computational Chemistry",
+        "Cheminformatics",
+        "Medicinal Chemistry",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "One-day SCI Fine Chemicals Group symposium in London showcasing practical machine learning, generative chemistry, and large-scale data integration in pharmaceutical discovery.",
+      "cost": "£135 (SCI Member) / £185 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://www.soci.org/events/fine-chemicals-group/2027/big-data-iv-breakthroughs-in-drug-discovery-with-ai",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-02-11",
+      "endDate": "2027-02-11",
+      "title": "ELRIG: Expanding the Landscape of Membrane-Bound Targets, GPCRs and Beyond",
+      "organiser": "ELRIG",
+      "location": "VKU Forum, Berlin",
+      "categories": [
+        "Drug Discovery",
+        "Biophysics",
+        "Structural Biology",
+        "Biochemistry"
+      ],
+      "country": "Germany",
+      "hybrid": "N",
+      "description": "Free-to-attend one-day ELRIG European forum exploring structural biology, biophysics, and pharmacological modulation of GPCRs, transporters, and membrane proteins.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/expanding-the-landscape-of-membrane-bound-targets-gpcrs-and-beyond/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-23",
+      "title": "SCI Fine Chemicals Group: New Modalities – Innovations in Hit Identification",
+      "organiser": "SCI Fine Chemicals Group",
+      "location": "SCI HQ, Belgrave Square, London",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Chemical Biology",
+        "Fragment-Based Drug Design",
+        "Protein Degradation"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Explores hit-finding strategies across emerging therapeutic modalities including covalent screening, DNA-encoded libraries, molecular glues, and RNA-targeted small molecules.",
+      "cost": "£135 (SCI Member) / £185 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://www.soci.org/events/fine-chemicals-group/2027/new-modalities-innovations-in-hit-identification",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "title": "SCI Fine Chemicals Group: Chemist in Industry III",
+      "organiser": "SCI Fine Chemicals Group",
+      "location": "SCI HQ, Belgrave Square, London",
+      "categories": [
+        "Organic Chemistry",
+        "Medicinal Chemistry",
+        "Process Chemistry",
+        "Careers & Early Career"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Provides early- and mid-career synthetic and medicinal chemists with real-world industrial case studies across pharmaceutical discovery, process development, and scale-up.",
+      "cost": "£115 (SCI Member) / £155 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://www.soci.org/events/fine-chemicals-group/2027/chemist-in-industry-iii",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "title": "RSC CICAG: Quantum Computing in Chemistry – Current Capabilities and the Road to Utility",
+      "organiser": "RSC Chemical Information and Computer Applications Group (CICAG)",
+      "location": "Online",
+      "categories": [
+        "Computational Chemistry",
+        "Cheminformatics",
+        "Drug Discovery"
+      ],
+      "country": "Online",
+      "hybrid": "Y",
+      "description": "RSC CICAG symposium assessing practical quantum computing algorithms for molecular simulation, electronic structure, and pharmaceutical modelling.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=148219&eventID=363",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-01",
+      "title": "RSC-BMCS 4th Conformational Design in Drug Discovery 2027",
+      "organiser": "RSC Biological & Medicinal Chemistry Sector (BMCS)",
+      "location": "Burlington House, London",
+      "categories": [
+        "Medicinal Chemistry",
+        "Computational Chemistry",
+        "Biophysics",
+        "Peptides & Macrocycles",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Explores conformational restriction, atropisomerism, macrocyclisation, NMR solution conformations, and computational strain energy in small-molecule and beyond-Rule-of-5 drug design.",
+      "cost": "£180 (RSC Member) / £245 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://www.rscbmcs.org/events/conformationaldesign27/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-03-10",
+      "endDate": "2027-03-10",
+      "title": "BMCS Hot Topics: Epigenetic and Epitranscriptomic Modulation 2027",
+      "organiser": "RSC Biological & Medicinal Chemistry Sector (BMCS)",
+      "location": "Online",
+      "categories": [
+        "Medicinal Chemistry",
+        "Chemical Biology",
+        "Oncology",
+        "Drug Discovery"
+      ],
+      "country": "Online",
+      "hybrid": "Y",
+      "description": "Save the Date — RSC-BMCS Hot Topics online symposium focusing on medicinal chemistry and chemical biology of chromatin modifiers, RNA methyltransferases, and epitranscriptomic targets.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.rscbmcs.org/events/hottopicsepigenetics2027/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-17",
+      "title": "ELRIG: Early Discovery for Next Generation Antibody Drug Conjugates",
+      "organiser": "ELRIG UK",
+      "location": "GSK Stevenage, Stevenage",
+      "categories": [
+        "ADC & Bioconjugates",
+        "Drug Discovery",
+        "Oncology",
+        "Biochemistry"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Free-to-attend UK forum examining early discovery workflows for next-generation ADCs, dual-payload conjugates, degrader-antibody conjugates (DACs), and novel linker-payload chemistry.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/early-discovery-for-next-generation-antibody-drug-conjugates/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-03-19",
+      "endDate": "2027-03-19",
+      "title": "11th RSC-BMCS Symposium on Mastering Medicinal Chemistry",
+      "organiser": "RSC Biological & Medicinal Chemistry Sector (BMCS)",
+      "location": "Burlington House, London",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "DMPK",
+        "Careers & Early Career"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Flagship annual RSC-BMCS training and case-study symposium designed for practicing medicinal chemists, covering multiparameter optimisation, DMPK integration, and lead optimisation.",
+      "cost": "£150 (RSC Member) / £210 (Non-member)",
+      "costBucket": "Under £250",
+      "url": "https://www.rscbmcs.org/events/mastermedchem27/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-25",
+      "title": "ACS Spring 2027 National Meeting & Exposition (MEDI & ORGN Divisions)",
+      "organiser": "American Chemical Society (ACS)",
+      "location": "Ernest N. Morial Convention Center, New Orleans, LA",
+      "categories": [
+        "Medicinal Chemistry",
+        "Organic Chemistry",
+        "Computational Chemistry",
+        "Cheminformatics",
+        "Drug Discovery"
+      ],
+      "country": "USA",
+      "hybrid": "Y",
+      "description": "Major international chemistry congress featuring the landmark ACS MEDI 'First-Time Disclosures of Clinical Candidates' session alongside comprehensive organic and computational chemistry tracks.",
+      "cost": "$645 (ACS Member) / $925 (Non-member)",
+      "costBucket": "£250–£600",
+      "url": "https://www.acs.org/events/spring.html",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-03-22",
+      "endDate": "2027-03-24",
+      "title": "57th OPR&D Conference (Organic Process Research & Development)",
+      "organiser": "Scientific Update",
+      "location": "San Diego, CA",
+      "categories": [
+        "Process Chemistry",
+        "Organic Chemistry"
+      ],
+      "country": "USA",
+      "hybrid": "N",
+      "description": "Flagship international process chemistry conference focusing on synthetic route invention, biocatalysis, scale-up safety, and manufacturing of active pharmaceutical ingredients.",
+      "cost": "$1,795 (Standard)",
+      "costBucket": "£1,200+",
+      "url": "https://www.scientificupdate.com/conferences/organic-process-research-and-development/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-03-23",
+      "endDate": "2027-03-25",
+      "title": "2nd ChemTides Conference (Peptides, Oligonucleotides & Beyond)",
+      "organiser": "Scientific Update",
+      "location": "Barcelona",
+      "categories": [
+        "Peptides & Macrocycles",
+        "Organic Chemistry",
+        "Process Chemistry",
+        "Medicinal Chemistry"
+      ],
+      "country": "Spain",
+      "hybrid": "N",
+      "description": "Dedicated synthetic and process chemistry conference covering chemical development, solid/liquid-phase synthesis, purification, and analytical control of therapeutic peptides and oligonucleotides.",
+      "cost": "€1,495 (Standard)",
+      "costBucket": "£1,200+",
+      "url": "https://www.scientificupdate.com/conferences/chemtides/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-04-05",
+      "endDate": "2027-04-06",
+      "title": "BMCS New Approaches to Neurodegenerative Diseases",
+      "organiser": "RSC Biological & Medicinal Chemistry Sector (BMCS)",
+      "location": "TBA (UK)",
+      "categories": [
+        "Medicinal Chemistry",
+        "Neuroscience",
+        "Drug Discovery",
+        "DMPK"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Save the Date — Two-day RSC-BMCS symposium exploring blood-brain barrier penetration, neuroinflammation targets, protein misfolding modulators, and CNS medicinal chemistry.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.rscbmcs.org/events/neuro27/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-04-07",
+      "endDate": "2027-04-07",
+      "title": "SCI-RSC Workshop on Computational Tools for Drug Discovery 2027",
+      "organiser": "SCI Fine Chemicals Group & RSC-CICAG",
+      "location": "SCI HQ, Belgrave Square, London",
+      "categories": [
+        "Computational Chemistry",
+        "Cheminformatics",
+        "AI",
+        "Medicinal Chemistry",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Practical UK workshop organised jointly by the SCI Fine Chemicals Group and RSC-CICAG introducing medicinal and synthetic chemists to structure-based design, QSAR, and AI modelling tools.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.soci.org/events/fine-chemicals-group/2027/sci-rsc-workshop-on-computational-tools-for-drug-discovery-2027",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-04-19",
+      "endDate": "2027-04-20",
+      "title": "9th RSC/SCI Symposium on Ion Channels as Therapeutic Targets",
+      "organiser": "RSC-BMCS & SCI Fine Chemicals Group",
+      "location": "Wellcome Genome Campus, Hinxton, Cambridge",
+      "categories": [
+        "Medicinal Chemistry",
+        "Biophysics",
+        "Structural Biology",
+        "Neuroscience",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "Y",
+      "description": "Save the Date — Biennial Cambridge symposium covering cryo-EM structure-guided design, automated patch-clamp electrophysiology, and selective small-molecule ion channel modulators.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.rscbmcs.org/events/ionchannels27/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-04-19",
+      "endDate": "2027-04-22",
+      "title": "22nd Annual Drug Discovery Chemistry 2027",
+      "organiser": "Cambridge Healthtech Institute (CHI)",
+      "location": "Hilton San Diego Bayfront, San Diego, CA",
+      "categories": [
+        "Medicinal Chemistry",
+        "Protein Degradation",
+        "Fragment-Based Drug Design",
+        "AI",
+        "Drug Discovery"
+      ],
+      "country": "USA",
+      "hybrid": "Y",
+      "description": "High-impact commercial medicinal chemistry conference renowned for tracks on PROTACs & molecular glues, covalent fragments, DNA-encoded libraries (DEL), and AI-driven small-molecule design.",
+      "cost": "$2,199 (Commercial) / $1,099 (Academic)",
+      "costBucket": "£1,200+",
+      "url": "https://www.drugdiscoverychemistry.com",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-04-20",
+      "endDate": "2027-04-20",
+      "title": "ELRIG: Reprogramming Biology – Engineering the Next Generation of Therapeutics",
+      "organiser": "ELRIG UK",
+      "location": "University of Warwick, Coventry",
+      "categories": [
+        "Drug Discovery",
+        "Chemical Biology",
+        "Biochemistry"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Free-to-attend UK symposium at the University of Warwick exploring synthetic biology, Induced Proximity modalities, RNA therapeutics, and engineered cellular systems.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/reprogramming-biology-engineering-the-next-generation-of-therapeutics/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-04-22",
+      "endDate": "2027-04-22",
+      "title": "38th BMCS Spring Symposium on Medicinal Chemistry ('Hatfield MedChem')",
+      "organiser": "RSC Biological & Medicinal Chemistry Sector (BMCS)",
+      "location": "The Fielder Centre, Hatfield",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Organic Chemistry",
+        "DMPK"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Save the Date — The flagship annual UK one-day medicinal chemistry meeting ('Hatfield MedChem'), renowned for industrial drug discovery case histories across diverse therapeutic areas.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.rscbmcs.org/events/hatfield27/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-28",
+      "title": "BNA2027 International Festival of Neuroscience",
+      "organiser": "British Neuroscience Association (BNA)",
+      "location": "ICC Belfast, Belfast",
+      "categories": [
+        "Neuroscience",
+        "Drug Discovery",
+        "Biochemistry"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Flagship biennial UK neuroscience congress at ICC Belfast featuring translational neuroscience, neurodegenerative disease target discovery, and industry-academic drug discovery sessions.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.bna.org.uk/events/bna2027-international-festival-of-neuroscience.html",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-04-27",
+      "endDate": "2027-04-27",
+      "title": "ELRIG: Radiopharmaceuticals – Discovery and Translation",
+      "organiser": "ELRIG UK",
+      "location": "UK (Venue TBA)",
+      "categories": [
+        "Medicinal Chemistry",
+        "Oncology",
+        "ADC & Bioconjugates",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Free-to-attend ELRIG UK symposium focusing on radioligand therapy (RLT), chelator and linker medicinal chemistry, alpha/beta emitters, and clinical translation in oncology.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/radiopharmaceuticals-discovery-and-translation/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-05-10",
+      "endDate": "2027-05-11",
+      "title": "Kinase 2027: 12th SCI-RSC Symposium on Kinase Modulators",
+      "organiser": "SCI Fine Chemicals Group & RSC-BMCS",
+      "location": "The Discovery Centre (DISC), AstraZeneca, Cambridge",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Oncology",
+        "Structural Biology",
+        "Chemical Biology"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Hosted at AstraZeneca's DISC in Cambridge, covering allosteric kinase inhibitors, covalent & reversible-covalent design, kinase degraders, and overcoming clinical resistance.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.rscbmcs.org/events/kinase-2/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-05-25",
+      "endDate": "2027-05-27",
+      "title": "SLAS Europe 2027 Conference and Exhibition",
+      "organiser": "Society for Laboratory Automation and Screening (SLAS)",
+      "location": "Congress Center Hamburg (CCH), Hamburg",
+      "categories": [
+        "HTE & Automation",
+        "Drug Discovery",
+        "Biophysics",
+        "Biochemistry",
+        "AI"
+      ],
+      "country": "Germany",
+      "hybrid": "N",
+      "description": "Not-for-profit European conference connecting laboratory automation, high-throughput screening, assay biology, and AI-enabled DMTA cycle acceleration.",
+      "cost": "€550 (SLAS Member) / €750 (Non-member)",
+      "costBucket": "£250–£600",
+      "url": "https://www.slas.org/events/slas-europe-2027-conference-and-exhibition/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-06-15",
+      "endDate": "2027-06-18",
+      "title": "5th Anglo-Nordic Medicinal Chemistry Symposium",
+      "organiser": "RSC-BMCS, Swedish Pharmaceutical Society & Danish Society for Pharmacology and Medicinal Chemistry",
+      "location": "Comwell Borupgaard, Snekkersten",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Chemical Biology",
+        "Organic Chemistry"
+      ],
+      "country": "Denmark",
+      "hybrid": "N",
+      "description": "Save the Date — Biennial joint symposium co-organised by RSC-BMCS and the Nordic medicinal chemistry societies featuring industrial and academic drug discovery lectures.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.rscbmcs.org/events/anmc-5/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-06-21",
+      "endDate": "2027-06-24",
+      "title": "ACSMEDI-EFMC Medicinal Chemistry Frontiers 2027",
+      "organiser": "ACS Division of Medicinal Chemistry & EFMC",
+      "location": "San Diego, CA",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Chemical Biology",
+        "Protein Degradation"
+      ],
+      "country": "USA",
+      "hybrid": "N",
+      "description": "Joint transatlantic medicinal chemistry symposium co-organised by ACS MEDI and EFMC showcasing emerging therapeutic targets, chemical biology, and clinical candidate disclosures.",
+      "cost": "$650 (Member) / $850 (Non-member)",
+      "costBucket": "£250–£600",
+      "url": "https://www.medchemfrontiers.org",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-06-30",
+      "endDate": "2027-06-30",
+      "title": "ELRIG: Macrocyclic Peptide Discovery 2027",
+      "organiser": "ELRIG UK",
+      "location": "UK (Venue TBA)",
+      "categories": [
+        "Peptides & Macrocycles",
+        "Medicinal Chemistry",
+        "Chemical Biology",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Free-to-attend UK symposium focusing on oral bioavailability, cell permeability, display technologies (mRNA/phage), and structure-based design of macrocyclic peptides.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/macrocyclic-peptide-discovery/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-06-30",
+      "endDate": "2027-07-02",
+      "title": "61st International Conference on Medicinal Chemistry (RICT 2027)",
+      "organiser": "Société de Chimie Thérapeutique (SCT)",
+      "location": "Le Corum, Montpellier",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "Chemical Biology",
+        "Peptides & Macrocycles"
+      ],
+      "country": "France",
+      "hybrid": "N",
+      "description": "Flagship annual congress of the French Medicinal Chemistry Society (SCT) dedicated to 'Drug Discovery and Selection', featuring international plenary lectures and late-breaking case studies.",
+      "cost": "€520 (Member) / €650 (Non-member)",
+      "costBucket": "£250–£600",
+      "url": "https://www.rict2027.org",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-08-01",
+      "endDate": "2027-08-06",
+      "title": "Gordon Research Conference (GRC): Medicinal Chemistry 2027",
+      "organiser": "Gordon Research Conferences (GRC)",
+      "location": "Colby-Sawyer College, New London, NH",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "DMPK",
+        "Organic Chemistry"
+      ],
+      "country": "USA",
+      "hybrid": "N",
+      "description": "World-renowned, application-only not-for-profit conference presenting unpublished pre-clinical and clinical medicinal chemistry breakthroughs and late-breaking hot topics.",
+      "cost": "$1,450 (Includes registration & accommodation)",
+      "costBucket": "£600–£1,200",
+      "url": "https://www.grc.org/medicinal-chemistry-conference/2027/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-08-30",
+      "endDate": "2027-09-02",
+      "title": "XI EFMC International Symposium on Advances in Synthetic and Medicinal Chemistry (EFMC-ASMC 2027)",
+      "organiser": "EFMC & RSC Biological & Medicinal Chemistry Sector (BMCS)",
+      "location": "Edinburgh International Conference Centre (EICC), Edinburgh",
+      "categories": [
+        "Medicinal Chemistry",
+        "Organic Chemistry",
+        "Process Chemistry",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Hosted in the UK in 2027 by EFMC and RSC-BMCS, bridging synthetic organic chemistry methodology, catalysis, and industrial medicinal chemistry case histories.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.efmc.info/cust_events.php?langue=english&cle_menus=1187970221",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-09-02",
+      "endDate": "2027-09-03",
+      "title": "14th EFMC Young Medicinal Chemists' Symposium (EFMC-YMCS 2027)",
+      "organiser": "EFMC Young Scientists Network & RSC-BMCS",
+      "location": "Edinburgh International Conference Centre (EICC), Edinburgh",
+      "categories": [
+        "Medicinal Chemistry",
+        "Organic Chemistry",
+        "Drug Discovery",
+        "Careers & Early Career"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Follows immediately after EFMC-ASMC in Edinburgh, showcasing national prize winners and outstanding early-career medicinal chemists from across Europe and the UK.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.efmc-ymcs.org",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-09-12",
+      "endDate": "2027-09-15",
+      "title": "24th SCI-RSC Medicinal Chemistry Symposium ('Cambridge MedChem')",
+      "organiser": "SCI Fine Chemicals Group & RSC-BMCS",
+      "location": "Churchill College, Cambridge",
+      "categories": [
+        "Medicinal Chemistry",
+        "Drug Discovery",
+        "DMPK",
+        "Computational Chemistry",
+        "Protein Degradation"
+      ],
+      "country": "UK",
+      "hybrid": "Y",
+      "description": "Save the Date — Europe's premier biennial residential medicinal chemistry symposium at Churchill College, Cambridge, featuring first-time clinical disclosures and target classes.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.rscbmcs.org/events/cmc-2027/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-09-14",
+      "endDate": "2027-09-14",
+      "title": "ELRIG: From Noise to Molecule – Artificial Intelligence Reshaping the Drug Discovery Pipeline",
+      "organiser": "ELRIG UK",
+      "location": "UK (Venue TBA)",
+      "categories": [
+        "AI",
+        "Computational Chemistry",
+        "Cheminformatics",
+        "Medicinal Chemistry",
+        "Drug Discovery"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Save the Date — Free-to-attend ELRIG UK conference exploring generative molecular design, active learning in DMTA cycles, and foundation models in preclinical discovery.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/from-noise-to-molecule-artificial-intelligence-reshaping-the-drug-discovery-pipeline/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-10-05",
+      "endDate": "2027-10-08",
+      "title": "EuroChemBio 2027 (EFMC & EU-OPENSCREEN)",
+      "organiser": "EFMC, EU-OPENSCREEN & Italian Chemical Society (SCI)",
+      "location": "Milan",
+      "categories": [
+        "Chemical Biology",
+        "Medicinal Chemistry",
+        "Biochemistry",
+        "Biophysics",
+        "Drug Discovery"
+      ],
+      "country": "Italy",
+      "hybrid": "N",
+      "description": "High-impact European symposium uniting chemical probe discovery, chemoproteomics, target deconvolution, and high-throughput biology.",
+      "cost": "TBA",
+      "costBucket": "TBA",
+      "url": "https://www.eurochembio2027.org",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-10-12",
+      "endDate": "2027-10-13",
+      "title": "ELRIG Drug Discovery 2027",
+      "organiser": "ELRIG UK",
+      "location": "ACC Liverpool, Liverpool",
+      "categories": [
+        "Drug Discovery",
+        "Biochemistry",
+        "Biophysics",
+        "AI",
+        "HTE & Automation",
+        "Medicinal Chemistry"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Save the Date — Europe's flagship free-to-attend drug discovery conference returns to Liverpool in Autumn 2027, spanning target validation, hit finding, chemistry, and preclinical translation.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/drug-discovery-2027/",
+      "status": "upcoming"
+    },
+    {
+      "startDate": "2027-11-02",
+      "endDate": "2027-11-02",
+      "title": "ELRIG: Innovations in Drug Discovery and Translational Science 2027",
+      "organiser": "ELRIG UK",
+      "location": "The Francis Crick Institute, London",
+      "categories": [
+        "Drug Discovery",
+        "Biochemistry",
+        "Chemical Biology",
+        "Medicinal Chemistry"
+      ],
+      "country": "UK",
+      "hybrid": "N",
+      "description": "Free-to-attend one-day symposium hosted at the Francis Crick Institute in London highlighting translational biology, chemical biology, and collaborative academic-industrial drug discovery.",
+      "cost": "Free",
+      "costBucket": "Free",
+      "url": "https://elrig.org/portfolio/innovations-in-drug-discovery-and-translational-science/",
+      "status": "upcoming"
+    }
+  ]
+}

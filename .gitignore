@@ -18,6 +18,10 @@ hosting..cache
 *.csv
 webinars_filtered_export.json
 
+# Local rolling safety backups & plugin licenses
+backups/
+.licenses/
+
 # Operating System
 .DS_Store
 Thumbs.db

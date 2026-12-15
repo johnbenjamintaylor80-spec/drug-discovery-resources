@@ -1,0 +1,404 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Drug Discovery Resources//Conferences Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Drug Discovery & Med Chem Conferences
+X-WR-CALDESC:Curated calendar of upcoming medicinal chemistry, organic chemistry, and drug discovery conferences.
+BEGIN:VEVENT
+UID:20270107-0-rscbmcs20thpostgraduatesymposi@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:RSC-BMCS 20th Postgraduate Symposium on Medicinal Chemistry
+DESCRIPTION:Full-day UK medicinal chemistry meeting featuring PhD and industrial keynote lectures across biological and medicinal chemistry at the Manchester Institute of Biotechnology.\nOrganiser: RSC Biological & Medicinal Chemistry Sector (BMCS)\nCategories: Medicinal Chemistry\, Organic Chemistry\, Drug Discovery\, Careers & Early Career\nHybrid: N | Standard Cost: £45 (Student) / £95 (Standard)\nWebsite / Registration: https://www.rscbmcs.org/events/20thpostgrad/
+LOCATION:Manchester Institute of Biotechnology (MIB)\, Manchester\, UK
+URL:https://www.rscbmcs.org/events/20thpostgrad/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270203-1-bnasymposiumaneweraofbrainther@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:BNA Symposium: A New Era of Brain Therapeutics
+DESCRIPTION:Focused UK translational neuroscience drug discovery symposium exploring emerging CNS therapeutic modalities\, blood-brain barrier delivery\, and psychiatric/neurodegenerative targets.\nOrganiser: British Neuroscience Association (BNA)\nCategories: Neuroscience\, Drug Discovery\, Medicinal Chemistry\, Biochemistry\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.bna.org.uk/events/a-new-era-of-brain-therapeutics.html
+LOCATION:London\, UK
+URL:https://www.bna.org.uk/events/a-new-era-of-brain-therapeutics.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209-2-scifinechemicalsgroupbigdataiv@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:SCI Fine Chemicals Group: Big Data IV – Breakthroughs in Drug Discovery with AI
+DESCRIPTION:One-day SCI Fine Chemicals Group symposium in London showcasing practical machine learning\, generative chemistry\, and large-scale data integration in pharmaceutical discovery.\nOrganiser: SCI Fine Chemicals Group\nCategories: AI\, Computational Chemistry\, Cheminformatics\, Medicinal Chemistry\, Drug Discovery\nHybrid: N | Standard Cost: £135 (SCI Member) / £185 (Non-member)\nWebsite / Registration: https://www.soci.org/events/fine-chemicals-group/2027/big-data-iv-breakthroughs-in-drug-discovery-with-ai
+LOCATION:SCI HQ\, Belgrave Square\, London\, UK
+URL:https://www.soci.org/events/fine-chemicals-group/2027/big-data-iv-breakthroughs-in-drug-discovery-with-ai
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-3-elrigexpandingthelandscapeofme@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:ELRIG: Expanding the Landscape of Membrane-Bound Targets\, GPCRs and Beyond
+DESCRIPTION:Free-to-attend one-day ELRIG European forum exploring structural biology\, biophysics\, and pharmacological modulation of GPCRs\, transporters\, and membrane proteins.\nOrganiser: ELRIG\nCategories: Drug Discovery\, Biophysics\, Structural Biology\, Biochemistry\nHybrid: N | Standard Cost: Free\nWebsite / Registration: https://elrig.org/portfolio/expanding-the-landscape-of-membrane-bound-targets-gpcrs-and-beyond/
+LOCATION:VKU Forum\, Berlin\, Germany
+URL:https://elrig.org/portfolio/expanding-the-landscape-of-membrane-bound-targets-gpcrs-and-beyond/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270223-4-scifinechemicalsgroupnewmodali@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:SCI Fine Chemicals Group: New Modalities – Innovations in Hit Identification
+DESCRIPTION:Explores hit-finding strategies across emerging therapeutic modalities including covalent screening\, DNA-encoded libraries\, molecular glues\, and RNA-targeted small molecules.\nOrganiser: SCI Fine Chemicals Group\nCategories: Medicinal Chemistry\, Drug Discovery\, Chemical Biology\, Fragment-Based Drug Design\, Protein Degradation\nHybrid: N | Standard Cost: £135 (SCI Member) / £185 (Non-member)\nWebsite / Registration: https://www.soci.org/events/fine-chemicals-group/2027/new-modalities-innovations-in-hit-identification
+LOCATION:SCI HQ\, Belgrave Square\, London\, UK
+URL:https://www.soci.org/events/fine-chemicals-group/2027/new-modalities-innovations-in-hit-identification
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270225-5-scifinechemicalsgroupchemistin@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:SCI Fine Chemicals Group: Chemist in Industry III
+DESCRIPTION:Provides early- and mid-career synthetic and medicinal chemists with real-world industrial case studies across pharmaceutical discovery\, process development\, and scale-up.\nOrganiser: SCI Fine Chemicals Group\nCategories: Organic Chemistry\, Medicinal Chemistry\, Process Chemistry\, Careers & Early Career\nHybrid: N | Standard Cost: £115 (SCI Member) / £155 (Non-member)\nWebsite / Registration: https://www.soci.org/events/fine-chemicals-group/2027/chemist-in-industry-iii
+LOCATION:SCI HQ\, Belgrave Square\, London\, UK
+URL:https://www.soci.org/events/fine-chemicals-group/2027/chemist-in-industry-iii
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270225-6-rsccicagquantumcomputinginchem@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:RSC CICAG: Quantum Computing in Chemistry – Current Capabilities and the Road to Utility
+DESCRIPTION:RSC CICAG symposium assessing practical quantum computing algorithms for molecular simulation\, electronic structure\, and pharmaceutical modelling.\nOrganiser: RSC Chemical Information and Computer Applications Group (CICAG)\nCategories: Computational Chemistry\, Cheminformatics\, Drug Discovery\nHybrid: Y | Standard Cost: Free\nWebsite / Registration: https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=148219&eventID=363
+LOCATION:Online\, Online
+URL:https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=148219&eventID=363
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-7-rscbmcs4thconformationaldesign@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:RSC-BMCS 4th Conformational Design in Drug Discovery 2027
+DESCRIPTION:Explores conformational restriction\, atropisomerism\, macrocyclisation\, NMR solution conformations\, and computational strain energy in small-molecule and beyond-Rule-of-5 drug design.\nOrganiser: RSC Biological & Medicinal Chemistry Sector (BMCS)\nCategories: Medicinal Chemistry\, Computational Chemistry\, Biophysics\, Peptides & Macrocycles\, Drug Discovery\nHybrid: N | Standard Cost: £180 (RSC Member) / £245 (Non-member)\nWebsite / Registration: https://www.rscbmcs.org/events/conformationaldesign27/
+LOCATION:Burlington House\, London\, UK
+URL:https://www.rscbmcs.org/events/conformationaldesign27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270310-8-bmcshottopicsepigeneticandepit@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:BMCS Hot Topics: Epigenetic and Epitranscriptomic Modulation 2027
+DESCRIPTION:Save the Date — RSC-BMCS Hot Topics online symposium focusing on medicinal chemistry and chemical biology of chromatin modifiers\, RNA methyltransferases\, and epitranscriptomic targets.\nOrganiser: RSC Biological & Medicinal Chemistry Sector (BMCS)\nCategories: Medicinal Chemistry\, Chemical Biology\, Oncology\, Drug Discovery\nHybrid: Y | Standard Cost: TBA\nWebsite / Registration: https://www.rscbmcs.org/events/hottopicsepigenetics2027/
+LOCATION:Online\, Online
+URL:https://www.rscbmcs.org/events/hottopicsepigenetics2027/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-9-elrigearlydiscoveryfornextgene@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:ELRIG: Early Discovery for Next Generation Antibody Drug Conjugates
+DESCRIPTION:Free-to-attend UK forum examining early discovery workflows for next-generation ADCs\, dual-payload conjugates\, degrader-antibody conjugates (DACs)\, and novel linker-payload chemistry.\nOrganiser: ELRIG UK\nCategories: ADC & Bioconjugates\, Drug Discovery\, Oncology\, Biochemistry\nHybrid: N | Standard Cost: Free\nWebsite / Registration: https://elrig.org/portfolio/early-discovery-for-next-generation-antibody-drug-conjugates/
+LOCATION:GSK Stevenage\, Stevenage\, UK
+URL:https://elrig.org/portfolio/early-discovery-for-next-generation-antibody-drug-conjugates/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270319-10-11thrscbmcssymposiumonmasterin@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:11th RSC-BMCS Symposium on Mastering Medicinal Chemistry
+DESCRIPTION:Flagship annual RSC-BMCS training and case-study symposium designed for practicing medicinal chemists\, covering multiparameter optimisation\, DMPK integration\, and lead optimisation.\nOrganiser: RSC Biological & Medicinal Chemistry Sector (BMCS)\nCategories: Medicinal Chemistry\, Drug Discovery\, DMPK\, Careers & Early Career\nHybrid: N | Standard Cost: £150 (RSC Member) / £210 (Non-member)\nWebsite / Registration: https://www.rscbmcs.org/events/mastermedchem27/
+LOCATION:Burlington House\, London\, UK
+URL:https://www.rscbmcs.org/events/mastermedchem27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-11-acsspring2027nationalmeetingex@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270326
+SUMMARY:ACS Spring 2027 National Meeting & Exposition (MEDI & ORGN Divisions)
+DESCRIPTION:Major international chemistry congress featuring the landmark ACS MEDI 'First-Time Disclosures of Clinical Candidates' session alongside comprehensive organic and computational chemistry tracks.\nOrganiser: American Chemical Society (ACS)\nCategories: Medicinal Chemistry\, Organic Chemistry\, Computational Chemistry\, Cheminformatics\, Drug Discovery\nHybrid: Y | Standard Cost: $645 (ACS Member) / $925 (Non-member)\nWebsite / Registration: https://www.acs.org/events/spring.html
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, LA\, USA
+URL:https://www.acs.org/events/spring.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-12-57thoprdconferenceorganicproce@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:57th OPR&D Conference (Organic Process Research & Development)
+DESCRIPTION:Flagship international process chemistry conference focusing on synthetic route invention\, biocatalysis\, scale-up safety\, and manufacturing of active pharmaceutical ingredients.\nOrganiser: Scientific Update\nCategories: Process Chemistry\, Organic Chemistry\nHybrid: N | Standard Cost: $1\,795 (Standard)\nWebsite / Registration: https://www.scientificupdate.com/conferences/organic-process-research-and-development/
+LOCATION:San Diego\, CA\, USA
+URL:https://www.scientificupdate.com/conferences/organic-process-research-and-development/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270323-13-2ndchemtidesconferencepeptides@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:2nd ChemTides Conference (Peptides\, Oligonucleotides & Beyond)
+DESCRIPTION:Dedicated synthetic and process chemistry conference covering chemical development\, solid/liquid-phase synthesis\, purification\, and analytical control of therapeutic peptides and oligonucleotides.\nOrganiser: Scientific Update\nCategories: Peptides & Macrocycles\, Organic Chemistry\, Process Chemistry\, Medicinal Chemistry\nHybrid: N | Standard Cost: €1\,495 (Standard)\nWebsite / Registration: https://www.scientificupdate.com/conferences/chemtides/
+LOCATION:Barcelona\, Spain
+URL:https://www.scientificupdate.com/conferences/chemtides/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270405-14-bmcsnewapproachestoneurodegene@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270407
+SUMMARY:BMCS New Approaches to Neurodegenerative Diseases
+DESCRIPTION:Save the Date — Two-day RSC-BMCS symposium exploring blood-brain barrier penetration\, neuroinflammation targets\, protein misfolding modulators\, and CNS medicinal chemistry.\nOrganiser: RSC Biological & Medicinal Chemistry Sector (BMCS)\nCategories: Medicinal Chemistry\, Neuroscience\, Drug Discovery\, DMPK\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.rscbmcs.org/events/neuro27/
+LOCATION:TBA (UK)\, UK
+URL:https://www.rscbmcs.org/events/neuro27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-15-scirscworkshoponcomputationalt@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:SCI-RSC Workshop on Computational Tools for Drug Discovery 2027
+DESCRIPTION:Practical UK workshop organised jointly by the SCI Fine Chemicals Group and RSC-CICAG introducing medicinal and synthetic chemists to structure-based design\, QSAR\, and AI modelling tools.\nOrganiser: SCI Fine Chemicals Group & RSC-CICAG\nCategories: Computational Chemistry\, Cheminformatics\, AI\, Medicinal Chemistry\, Drug Discovery\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.soci.org/events/fine-chemicals-group/2027/sci-rsc-workshop-on-computational-tools-for-drug-discovery-2027
+LOCATION:SCI HQ\, Belgrave Square\, London\, UK
+URL:https://www.soci.org/events/fine-chemicals-group/2027/sci-rsc-workshop-on-computational-tools-for-drug-discovery-2027
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270419-16-9thrscscisymposiumonionchannel@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:9th RSC/SCI Symposium on Ion Channels as Therapeutic Targets
+DESCRIPTION:Save the Date — Biennial Cambridge symposium covering cryo-EM structure-guided design\, automated patch-clamp electrophysiology\, and selective small-molecule ion channel modulators.\nOrganiser: RSC-BMCS & SCI Fine Chemicals Group\nCategories: Medicinal Chemistry\, Biophysics\, Structural Biology\, Neuroscience\, Drug Discovery\nHybrid: Y | Standard Cost: TBA\nWebsite / Registration: https://www.rscbmcs.org/events/ionchannels27/
+LOCATION:Wellcome Genome Campus\, Hinxton\, Cambridge\, UK
+URL:https://www.rscbmcs.org/events/ionchannels27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270419-17-22ndannualdrugdiscoverychemist@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270423
+SUMMARY:22nd Annual Drug Discovery Chemistry 2027
+DESCRIPTION:High-impact commercial medicinal chemistry conference renowned for tracks on PROTACs & molecular glues\, covalent fragments\, DNA-encoded libraries (DEL)\, and AI-driven small-molecule design.\nOrganiser: Cambridge Healthtech Institute (CHI)\nCategories: Medicinal Chemistry\, Protein Degradation\, Fragment-Based Drug Design\, AI\, Drug Discovery\nHybrid: Y | Standard Cost: $2\,199 (Commercial) / $1\,099 (Academic)\nWebsite / Registration: https://www.drugdiscoverychemistry.com
+LOCATION:Hilton San Diego Bayfront\, San Diego\, CA\, USA
+URL:https://www.drugdiscoverychemistry.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-18-elrigreprogrammingbiologyengin@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:ELRIG: Reprogramming Biology – Engineering the Next Generation of Therapeutics
+DESCRIPTION:Free-to-attend UK symposium at the University of Warwick exploring synthetic biology\, Induced Proximity modalities\, RNA therapeutics\, and engineered cellular systems.\nOrganiser: ELRIG UK\nCategories: Drug Discovery\, Chemical Biology\, Biochemistry\nHybrid: N | Standard Cost: Free\nWebsite / Registration: https://elrig.org/portfolio/reprogramming-biology-engineering-the-next-generation-of-therapeutics/
+LOCATION:University of Warwick\, Coventry\, UK
+URL:https://elrig.org/portfolio/reprogramming-biology-engineering-the-next-generation-of-therapeutics/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-19-38thbmcsspringsymposiumonmedic@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:38th BMCS Spring Symposium on Medicinal Chemistry ('Hatfield MedChem')
+DESCRIPTION:Save the Date — The flagship annual UK one-day medicinal chemistry meeting ('Hatfield MedChem')\, renowned for industrial drug discovery case histories across diverse therapeutic areas.\nOrganiser: RSC Biological & Medicinal Chemistry Sector (BMCS)\nCategories: Medicinal Chemistry\, Drug Discovery\, Organic Chemistry\, DMPK\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.rscbmcs.org/events/hatfield27/
+LOCATION:The Fielder Centre\, Hatfield\, UK
+URL:https://www.rscbmcs.org/events/hatfield27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270425-20-bna2027internationalfestivalof@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270429
+SUMMARY:BNA2027 International Festival of Neuroscience
+DESCRIPTION:Flagship biennial UK neuroscience congress at ICC Belfast featuring translational neuroscience\, neurodegenerative disease target discovery\, and industry-academic drug discovery sessions.\nOrganiser: British Neuroscience Association (BNA)\nCategories: Neuroscience\, Drug Discovery\, Biochemistry\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.bna.org.uk/events/bna2027-international-festival-of-neuroscience.html
+LOCATION:ICC Belfast\, Belfast\, UK
+URL:https://www.bna.org.uk/events/bna2027-international-festival-of-neuroscience.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270427-21-elrigradiopharmaceuticalsdisco@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:ELRIG: Radiopharmaceuticals – Discovery and Translation
+DESCRIPTION:Free-to-attend ELRIG UK symposium focusing on radioligand therapy (RLT)\, chelator and linker medicinal chemistry\, alpha/beta emitters\, and clinical translation in oncology.\nOrganiser: ELRIG UK\nCategories: Medicinal Chemistry\, Oncology\, ADC & Bioconjugates\, Drug Discovery\nHybrid: N | Standard Cost: Free\nWebsite / Registration: https://elrig.org/portfolio/radiopharmaceuticals-discovery-and-translation/
+LOCATION:UK (Venue TBA)\, UK
+URL:https://elrig.org/portfolio/radiopharmaceuticals-discovery-and-translation/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270510-22-kinase202712thscirscsymposiumo@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270512
+SUMMARY:Kinase 2027: 12th SCI-RSC Symposium on Kinase Modulators
+DESCRIPTION:Hosted at AstraZeneca's DISC in Cambridge\, covering allosteric kinase inhibitors\, covalent & reversible-covalent design\, kinase degraders\, and overcoming clinical resistance.\nOrganiser: SCI Fine Chemicals Group & RSC-BMCS\nCategories: Medicinal Chemistry\, Drug Discovery\, Oncology\, Structural Biology\, Chemical Biology\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.rscbmcs.org/events/kinase-2/
+LOCATION:The Discovery Centre (DISC)\, AstraZeneca\, Cambridge\, UK
+URL:https://www.rscbmcs.org/events/kinase-2/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270525-23-slaseurope2027conferenceandexh@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:SLAS Europe 2027 Conference and Exhibition
+DESCRIPTION:Not-for-profit European conference connecting laboratory automation\, high-throughput screening\, assay biology\, and AI-enabled DMTA cycle acceleration.\nOrganiser: Society for Laboratory Automation and Screening (SLAS)\nCategories: HTE & Automation\, Drug Discovery\, Biophysics\, Biochemistry\, AI\nHybrid: N | Standard Cost: €550 (SLAS Member) / €750 (Non-member)\nWebsite / Registration: https://www.slas.org/events/slas-europe-2027-conference-and-exhibition/
+LOCATION:Congress Center Hamburg (CCH)\, Hamburg\, Germany
+URL:https://www.slas.org/events/slas-europe-2027-conference-and-exhibition/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615-24-5thanglonordicmedicinalchemist@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:5th Anglo-Nordic Medicinal Chemistry Symposium
+DESCRIPTION:Save the Date — Biennial joint symposium co-organised by RSC-BMCS and the Nordic medicinal chemistry societies featuring industrial and academic drug discovery lectures.\nOrganiser: RSC-BMCS\, Swedish Pharmaceutical Society & Danish Society for Pharmacology and Medicinal Chemistry\nCategories: Medicinal Chemistry\, Drug Discovery\, Chemical Biology\, Organic Chemistry\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.rscbmcs.org/events/anmc-5/
+LOCATION:Comwell Borupgaard\, Snekkersten\, Denmark
+URL:https://www.rscbmcs.org/events/anmc-5/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270621-25-acsmediefmcmedicinalchemistryf@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:ACSMEDI-EFMC Medicinal Chemistry Frontiers 2027
+DESCRIPTION:Joint transatlantic medicinal chemistry symposium co-organised by ACS MEDI and EFMC showcasing emerging therapeutic targets\, chemical biology\, and clinical candidate disclosures.\nOrganiser: ACS Division of Medicinal Chemistry & EFMC\nCategories: Medicinal Chemistry\, Drug Discovery\, Chemical Biology\, Protein Degradation\nHybrid: N | Standard Cost: $650 (Member) / $850 (Non-member)\nWebsite / Registration: https://www.medchemfrontiers.org
+LOCATION:San Diego\, CA\, USA
+URL:https://www.medchemfrontiers.org
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-26-elrigmacrocyclicpeptidediscove@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:ELRIG: Macrocyclic Peptide Discovery 2027
+DESCRIPTION:Free-to-attend UK symposium focusing on oral bioavailability\, cell permeability\, display technologies (mRNA/phage)\, and structure-based design of macrocyclic peptides.\nOrganiser: ELRIG UK\nCategories: Peptides & Macrocycles\, Medicinal Chemistry\, Chemical Biology\, Drug Discovery\nHybrid: N | Standard Cost: Free\nWebsite / Registration: https://elrig.org/portfolio/macrocyclic-peptide-discovery/
+LOCATION:UK (Venue TBA)\, UK
+URL:https://elrig.org/portfolio/macrocyclic-peptide-discovery/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-27-61stinternationalconferenceonm@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:61st International Conference on Medicinal Chemistry (RICT 2027)
+DESCRIPTION:Flagship annual congress of the French Medicinal Chemistry Society (SCT) dedicated to 'Drug Discovery and Selection'\, featuring international plenary lectures and late-breaking case studies.\nOrganiser: Société de Chimie Thérapeutique (SCT)\nCategories: Medicinal Chemistry\, Drug Discovery\, Chemical Biology\, Peptides & Macrocycles\nHybrid: N | Standard Cost: €520 (Member) / €650 (Non-member)\nWebsite / Registration: https://www.rict2027.org
+LOCATION:Le Corum\, Montpellier\, France
+URL:https://www.rict2027.org
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270801-28-gordonresearchconferencegrcmed@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270807
+SUMMARY:Gordon Research Conference (GRC): Medicinal Chemistry 2027
+DESCRIPTION:World-renowned\, application-only not-for-profit conference presenting unpublished pre-clinical and clinical medicinal chemistry breakthroughs and late-breaking hot topics.\nOrganiser: Gordon Research Conferences (GRC)\nCategories: Medicinal Chemistry\, Drug Discovery\, DMPK\, Organic Chemistry\nHybrid: N | Standard Cost: $1\,450 (Includes registration & accommodation)\nWebsite / Registration: https://www.grc.org/medicinal-chemistry-conference/2027/
+LOCATION:Colby-Sawyer College\, New London\, NH\, USA
+URL:https://www.grc.org/medicinal-chemistry-conference/2027/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270830-29-xiefmcinternationalsymposiumon@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270903
+SUMMARY:XI EFMC International Symposium on Advances in Synthetic and Medicinal Chemistry (EFMC-ASMC 2027)
+DESCRIPTION:Hosted in the UK in 2027 by EFMC and RSC-BMCS\, bridging synthetic organic chemistry methodology\, catalysis\, and industrial medicinal chemistry case histories.\nOrganiser: EFMC & RSC Biological & Medicinal Chemistry Sector (BMCS)\nCategories: Medicinal Chemistry\, Organic Chemistry\, Process Chemistry\, Drug Discovery\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.efmc.info/cust_events.php?langue=english&cle_menus=1187970221
+LOCATION:Edinburgh International Conference Centre (EICC)\, Edinburgh\, UK
+URL:https://www.efmc.info/cust_events.php?langue=english&cle_menus=1187970221
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902-30-14thefmcyoungmedicinalchemists@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270904
+SUMMARY:14th EFMC Young Medicinal Chemists' Symposium (EFMC-YMCS 2027)
+DESCRIPTION:Follows immediately after EFMC-ASMC in Edinburgh\, showcasing national prize winners and outstanding early-career medicinal chemists from across Europe and the UK.\nOrganiser: EFMC Young Scientists Network & RSC-BMCS\nCategories: Medicinal Chemistry\, Organic Chemistry\, Drug Discovery\, Careers & Early Career\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.efmc-ymcs.org
+LOCATION:Edinburgh International Conference Centre (EICC)\, Edinburgh\, UK
+URL:https://www.efmc-ymcs.org
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-31-24thscirscmedicinalchemistrysy@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270916
+SUMMARY:24th SCI-RSC Medicinal Chemistry Symposium ('Cambridge MedChem')
+DESCRIPTION:Save the Date — Europe's premier biennial residential medicinal chemistry symposium at Churchill College\, Cambridge\, featuring first-time clinical disclosures and target classes.\nOrganiser: SCI Fine Chemicals Group & RSC-BMCS\nCategories: Medicinal Chemistry\, Drug Discovery\, DMPK\, Computational Chemistry\, Protein Degradation\nHybrid: Y | Standard Cost: TBA\nWebsite / Registration: https://www.rscbmcs.org/events/cmc-2027/
+LOCATION:Churchill College\, Cambridge\, UK
+URL:https://www.rscbmcs.org/events/cmc-2027/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-32-elrigfromnoisetomoleculeartifi@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:ELRIG: From Noise to Molecule – Artificial Intelligence Reshaping the Drug Discovery Pipeline
+DESCRIPTION:Save the Date — Free-to-attend ELRIG UK conference exploring generative molecular design\, active learning in DMTA cycles\, and foundation models in preclinical discovery.\nOrganiser: ELRIG UK\nCategories: AI\, Computational Chemistry\, Cheminformatics\, Medicinal Chemistry\, Drug Discovery\nHybrid: N | Standard Cost: Free\nWebsite / Registration: https://elrig.org/portfolio/from-noise-to-molecule-artificial-intelligence-reshaping-the-drug-discovery-pipeline/
+LOCATION:UK (Venue TBA)\, UK
+URL:https://elrig.org/portfolio/from-noise-to-molecule-artificial-intelligence-reshaping-the-drug-discovery-pipeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20271005-33-eurochembio2027efmceuopenscree@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271009
+SUMMARY:EuroChemBio 2027 (EFMC & EU-OPENSCREEN)
+DESCRIPTION:High-impact European symposium uniting chemical probe discovery\, chemoproteomics\, target deconvolution\, and high-throughput biology.\nOrganiser: EFMC\, EU-OPENSCREEN & Italian Chemical Society (SCI)\nCategories: Chemical Biology\, Medicinal Chemistry\, Biochemistry\, Biophysics\, Drug Discovery\nHybrid: N | Standard Cost: TBA\nWebsite / Registration: https://www.eurochembio2027.org
+LOCATION:Milan\, Italy
+URL:https://www.eurochembio2027.org
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20271012-34-elrigdrugdiscovery2027@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271014
+SUMMARY:ELRIG Drug Discovery 2027
+DESCRIPTION:Save the Date — Europe's flagship free-to-attend drug discovery conference returns to Liverpool in Autumn 2027\, spanning target validation\, hit finding\, chemistry\, and preclinical translation.\nOrganiser: ELRIG UK\nCategories: Drug Discovery\, Biochemistry\, Biophysics\, AI\, HTE & Automation\, Medicinal Chemistry\nHybrid: N | Standard Cost: Free\nWebsite / Registration: https://elrig.org/portfolio/drug-discovery-2027/
+LOCATION:ACC Liverpool\, Liverpool\, UK
+URL:https://elrig.org/portfolio/drug-discovery-2027/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20271102-35-elriginnovationsindrugdiscover@drugdiscoveryresources
+DTSTAMP:20261215T204103Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:ELRIG: Innovations in Drug Discovery and Translational Science 2027
+DESCRIPTION:Free-to-attend one-day symposium hosted at the Francis Crick Institute in London highlighting translational biology\, chemical biology\, and collaborative academic-industrial drug discovery.\nOrganiser: ELRIG UK\nCategories: Drug Discovery\, Biochemistry\, Chemical Biology\, Medicinal Chemistry\nHybrid: N | Standard Cost: Free\nWebsite / Registration: https://elrig.org/portfolio/innovations-in-drug-discovery-and-translational-science/
+LOCATION:The Francis Crick Institute\, London\, UK
+URL:https://elrig.org/portfolio/innovations-in-drug-discovery-and-translational-science/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

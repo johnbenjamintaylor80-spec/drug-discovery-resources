@@ -1,5 +1,609 @@
 [
   {
+    "company": "CPI (Centre for Process Innovation)",
+    "title": "Placement Student - Chemical Engineering",
+    "categories": [
+      "Process Chemistry"
+    ],
+    "location": "Sedgefield and Wilton (Redcar), Teesside, UK",
+    "city": "Sedgefield",
+    "region": "North of England",
+    "date_posted": "2026-11-07",
+    "closing_date": "2026-12-01",
+    "url": "https://www.uk-cpi.com/careers/jobs/cpi-102d-26",
+    "role_bullets": [
+      "Supports CPI's Process Engineering function in the Materials Team, assisting with day-to-day engineering activities, plant operations, new designs and plant modifications on lab, pilot and demonstration-scale processes.",
+      "Contributes to desktop studies such as scalability studies, Pre-FEED, life cycle assessment, techno-economic analysis, mass and energy balances, flow sheeting and equipment sizing."
+    ],
+    "requirements_bullets": [
+      "Studying towards (or recently completed) a degree in Chemical Engineering or a related field with a good grounding in chemical engineering fundamentals applied through university projects; suits students taking a sandwich year.",
+      "Proficient in Excel, Word, PowerPoint and Visio with good interpersonal skills; process modelling, simulation or CFD experience is desirable; UK right to work is required (no sponsorship) and applications close 1 December 2026."
+    ],
+    "salary": "£25,947 per annum (Real Living Wage; 2027 rate TBC)",
+    "status": "active",
+    "id": "cpi-centre-for-process-innovation-placement-student-chemical-engineering-sedgefi"
+  },
+  {
+    "company": "CPI (Centre for Process Innovation)",
+    "title": "Placement Student - Biotechnology - Downstream Processing",
+    "categories": [
+      "Biologics & Bioprocessing"
+    ],
+    "location": "Biotechnology site, Wilton, Redcar, UK",
+    "city": "Redcar",
+    "region": "North of England",
+    "date_posted": "2026-11-07",
+    "closing_date": "2026-12-01",
+    "url": "https://www.uk-cpi.com/careers/jobs/cpi-102c-26",
+    "role_bullets": [
+      "Joins CPI's downstream processing team at Wilton, optimising separation and purification techniques for healthcare ingredients, enzymes, biological agriculture products and novel food ingredients.",
+      "Develops lab-scale downstream processes and the analytical protocols needed to monitor process and product quality, working with fermentation, microbiology and scale-up colleagues from lab to pilot scale."
+    ],
+    "requirements_bullets": [
+      "Studying towards a degree in a relevant scientific area, ideally with a sandwich year in industry; a single placement is available and applications close 1 December 2026 (23:45).",
+      "Enthusiastic and hands-on with good technical problem solving and knowledge sharing across teams; must have the right to work in the UK (no relocation package or Skilled Worker sponsorship offered)."
+    ],
+    "salary": "£25,947 per annum (Real Living Wage; 2027 rate TBC)",
+    "status": "active",
+    "id": "cpi-centre-for-process-innovation-placement-student-biotechnology-downstream-pro"
+  },
+  {
+    "company": "CPI (Centre for Process Innovation)",
+    "title": "Placement Student - Host Strain Development",
+    "categories": [
+      "Biologics & Bioprocessing",
+      "Biology"
+    ],
+    "location": "Biotechnology site, Wilton, Redcar, UK",
+    "city": "Redcar",
+    "region": "North of England",
+    "date_posted": "2026-11-07",
+    "closing_date": "2026-11-30",
+    "url": "https://www.uk-cpi.com/careers/jobs/cpi-102b-26",
+    "role_bullets": [
+      "Works in CPI's host strain development team on new microbial strains and processes that produce platform chemicals, enzymes and novel food ingredients, applying molecular biology approaches to develop new strains.",
+      "Develops lab-scale fermentation processes and biochemical assays, and gains exposure to biocatalysis including route selection, enzyme screening and optimisation of reaction conditions for scalable enzyme-catalysed processes."
+    ],
+    "requirements_bullets": [
+      "Studying towards a degree in a relevant scientific area, ideally with a sandwich year in industry; a single placement is available and applications close 30 November 2026 (23:45).",
+      "Enthusiastic and hands-on with good technical problem solving and knowledge sharing across teams; must have the right to work in the UK (no relocation package or Skilled Worker sponsorship offered)."
+    ],
+    "salary": "£25,947 per annum (Real Living Wage; 2027 rate TBC)",
+    "status": "active",
+    "id": "cpi-centre-for-process-innovation-placement-student-host-strain-development-biot"
+  },
+  {
+    "company": "CPI (Centre for Process Innovation)",
+    "title": "Placement Student - Biotechnology - Upstream Processing",
+    "categories": [
+      "Biologics & Bioprocessing",
+      "Biology"
+    ],
+    "location": "Biotechnology site, Wilton, Redcar, UK",
+    "city": "Redcar",
+    "region": "North of England",
+    "date_posted": "2026-11-07",
+    "closing_date": "2026-11-30",
+    "url": "https://www.uk-cpi.com/careers/jobs/cpi-102a-26",
+    "role_bullets": [
+      "Joins CPI's upstream fermentation team at the Wilton Biotechnology site, developing new bioprocesses to produce platform biochemicals, biofertilisers, enzymes and novel food ingredients.",
+      "Sets up and runs high-throughput technologies and bioreactors to develop lab-scale fermentation processes and biochemical assays for process and product monitoring, working across the microbiology, host strain, downstream and scale-up teams."
+    ],
+    "requirements_bullets": [
+      "Studying towards a degree in a relevant scientific area, ideally with a sandwich year in industry; a single placement is available and applications close 30 November 2026 (23:45).",
+      "Enthusiastic and hands-on with good technical problem solving and knowledge sharing across teams; must have the right to work in the UK (no relocation package or Skilled Worker sponsorship offered)."
+    ],
+    "salary": "£25,947 per annum (Real Living Wage; 2027 rate TBC)",
+    "status": "active",
+    "id": "cpi-centre-for-process-innovation-placement-student-biotechnology-upstream-proce"
+  },
+  {
+    "company": "Pfizer",
+    "title": "Global Registrations & Renewal Support Undergraduate",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Sandwich, Kent, UK",
+    "city": "Sandwich",
+    "region": "South East",
+    "date_posted": "2026-11-27",
+    "closing_date": "2026-12-06",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-Kingdom---Sandwich/Global-Registrations---Renewal-Support-Undergraduate_4967898",
+    "role_bullets": [
+      "Joins Pfizer's Regulatory International Operations team within Global Regulatory Sciences, delivering regulatory certificates and product samples for emerging-market submissions and coordinating logistics.",
+      "Contributes to global process-improvement and change-management projects in regulatory operations, supporting business analysis, issue resolution and the maintenance of documented procedures."
+    ],
+    "requirements_bullets": [
+      "Completing a placement as part of a UK university degree (Year in Industry, industrial placement or gap year) and on target for a degree classification, starting 1 September 2027 for 12 months.",
+      "Strong organisation and project-management skills, analytical problem-solving, attention to detail and Microsoft proficiency; applications use Pfizer's Placement Application Form and close 6 December 2026."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "pfizer-global-registrations-renewal-support-undergraduate-sandwich-kent-uk"
+  },
+  {
+    "company": "Pfizer",
+    "title": "Clinical Operations Undergraduate",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Walton Oaks (Tadworth), Surrey, UK",
+    "city": "Walton Oaks",
+    "region": "South East",
+    "date_posted": "2026-11-27",
+    "closing_date": "2026-12-06",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-Kingdom---Walton-Oaks/Clinical-Operations-Undergraduate_4967945",
+    "role_bullets": [
+      "Works alongside Clinical Study Team Leads to support study planning and execution across oncology, inflammation and immunology, internal medicine and vaccine trials, including study plans, timelines and operational strategy.",
+      "Contributes to clinical process-innovation projects, onboarding and training toolkits for study teams, and analysis of study metrics, with exposure to wider functions such as regulatory, biostatistics, quality and medical writing."
+    ],
+    "requirements_bullets": [
+      "On target for a relevant Life Sciences degree classification and completing a placement as part of a UK degree (Year in Industry, industrial placement or gap year), starting 1 September 2027 for 12 months.",
+      "Self-motivated, detail-focused team player with strong communication, problem-solving and IT literacy (Microsoft 365, AI tools); applications use Pfizer's Placement Application Form and close 6 December 2026."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "pfizer-clinical-operations-undergraduate-walton-oaks-tadworth-surrey-uk"
+  },
+  {
+    "company": "Pfizer",
+    "title": "Undergraduate Pharmacovigilance Process Analyst",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Walton Oaks (Tadworth), Surrey, UK",
+    "city": "Walton Oaks",
+    "region": "South East",
+    "date_posted": "2026-11-27",
+    "closing_date": "2026-12-06",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-Kingdom---Walton-Oaks/Undergraduate-Pharmacovigilance-Process-Analyst_4967837",
+    "role_bullets": [
+      "Supports the Risk Assessment and Management team within Pfizer Worldwide Medical & Safety on safety processes and signal management, including attending Risk Management Committee meetings, documenting minutes and tracking actions.",
+      "Helps maintain Pfizer safety systems used to track and evaluate safety signals and monitor targeted medical events, visualises and presents clinical-trial safety data, and supports safety monitoring of marketed and in-development products."
+    ],
+    "requirements_bullets": [
+      "On target for a degree in a Science or Medical discipline and completing a placement as part of a UK degree (Year in Industry, industrial placement or gap year), starting 1 September 2027 for 12 months.",
+      "Detail-oriented, organised and independent with strong communication skills and Microsoft Office proficiency; needs UK work authorisation and must submit Pfizer's Placement Application Form by 6 December 2026."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "pfizer-undergraduate-pharmacovigilance-process-analyst-walton-oaks-tadworth-surr"
+  },
+  {
+    "company": "Pfizer",
+    "title": "Pharmacology Undergraduate",
+    "categories": [
+      "Biochemistry & DMPK",
+      "Biology"
+    ],
+    "location": "Internal Medicine Innovation Centre, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-11-27",
+    "closing_date": "2026-11-29",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-Kingdom--London--Zihipp/Pharmacology-Undergraduate_4967668",
+    "role_bullets": [
+      "Supports hands-on in vivo pharmacology research in rodent models, following approved protocols and SOPs, maintaining high standards of husbandry and welfare, and conducting non-surgical procedures under the Animals (Scientific Procedures) Act 1986 and the 3Rs principles.",
+      "Performs ELISAs and other biological assays to support interpretation of study outcomes, and is trained to run in vitro potency assays for biologics as part of a research team."
+    ],
+    "requirements_bullets": [
+      "Studying a BSc or higher in Pharmacology, Physiology, Animal Science or a related life science as part of a Year in Industry or placement; the placement runs 1 September 2027 for 12 months.",
+      "Needs a Home Office Personal Licence (PIL AB) or willingness to obtain one, prior hands-on animal-handling experience and strong communication and teamwork; applications use Pfizer's Placement Application Form and close 29 November 2026."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "pfizer-pharmacology-undergraduate-internal-medicine-innovation-centre-london-uk"
+  },
+  {
+    "company": "Pfizer",
+    "title": "Chemistry Undergraduate (Peptide Drug Development)",
+    "categories": [],
+    "location": "Internal Medicine Innovation Centre, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-11-27",
+    "closing_date": "2026-12-03",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-Kingdom--London--Zihipp/Chemistry-Undergraduate_4967673",
+    "role_bullets": [
+      "Joins a small team of formulation scientists and analytical chemists in Pfizer's Peptide Drug Product Development group, preparing and evaluating peptide formulations and running solubility-screening and stability studies that assess the effect of pH, buffers and excipients.",
+      "Gains hands-on training in HPLC/UPLC and biophysical methods for aggregation and physical stability, plus in vitro potency assays for biologics, with possible use of automated high-throughput formulation-screening equipment."
+    ],
+    "requirements_bullets": [
+      "Studying a BSc or higher in chemistry, biochemistry, pharmaceutical sciences or a related discipline as part of a Year in Industry, industrial placement or gap year; the placement runs 1 September 2027 for 12 months.",
+      "Needs a keen interest in peptide drug development and formulation/stability science, excellent communication and teamwork, and the ability to meet the physical demands of lab work; applications use Pfizer's Placement Application Form (not a CV) and close 29 November 2026."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "pfizer-chemistry-undergraduate-peptide-drug-development-internal-medicine-innova"
+  },
+  {
+    "company": "Vertex Pharmaceuticals",
+    "title": "Industrial Placement Student - STEAM Educator (12 Months)",
+    "categories": [
+      "Biology"
+    ],
+    "location": "Oxford, UK",
+    "city": "Oxford",
+    "region": "South East",
+    "date_posted": "2026-10-31",
+    "closing_date": "2026-11-30",
+    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Oxford-United-Kingdom/Industrial-Placement-Student---STEAM-Educator--12-Months-_REQ-30367-1",
+    "role_bullets": [
+      "Joins Vertex's Community Affairs team at the Oxford Learning Lab, developing and delivering STEAM lessons directly to local schools.",
+      "A 12-month placement focused on science outreach and education rather than laboratory research, working alongside Vertex scientists to inspire student interest in STEM."
+    ],
+    "requirements_bullets": [
+      "Looks for an enthusiastic, curious and dedicated student comfortable engaging school-age audiences.",
+      "A science-communication/outreach role rather than a technical chemistry or biology placement; full eligibility criteria are on the Vertex Workday listing."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "vertex-pharmaceuticals-industrial-placement-student-steam-educator-12-months-oxf"
+  },
+  {
+    "company": "Cancer Research UK",
+    "title": "Student Placement - Medicinal Chemistry (lab based undergraduate placement scheme)",
+    "categories": [
+      "Medicinal Chemistry"
+    ],
+    "location": "CRUK Scotland Institute, Glasgow, UK",
+    "city": "Glasgow",
+    "region": "Scotland",
+    "date_posted": "2026-10-31",
+    "closing_date": "2026-11-08",
+    "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/Cancer-Research-UK-Scotland-Institute/Student-Placement---Medicinal-Chemistry--lab-based-undergraduate-placement-scheme-_R034584",
+    "role_bullets": [
+      "Lab-based placement within the Medicinal Chemistry group at the CRUK Scotland Institute in Glasgow, reporting to the group's Group Leader.",
+      "52-week, full-time placement in the Research & Innovation directorate supporting drug discovery chemistry research."
+    ],
+    "requirements_bullets": [
+      "Part of CRUK's undergraduate placement scheme; must be eligible to work in the UK, as visa sponsorship isn't available.",
+      "Selection involves a screening call and competency-based interview; closes 8 November 2026."
+    ],
+    "salary": "£24,000 plus benefits",
+    "status": "active",
+    "id": "cancer-research-uk-student-placement-medicinal-chemistry-lab-based-undergraduate"
+  },
+  {
+    "company": "Vertex Pharmaceuticals",
+    "title": "Structural Biology & Biophysics - Industrial Placement (12 Months)",
+    "categories": [
+      "Biochemistry & DMPK"
+    ],
+    "location": "Milton Park, Oxford, UK",
+    "city": "Oxford",
+    "region": "South East",
+    "date_posted": "2026-10-31",
+    "closing_date": "2026-11-30",
+    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Oxford-United-Kingdom/Structural-Biology---Biophysics---Industrial-Placement--12-Months-_REQ-30420-1",
+    "role_bullets": [
+      "Hands-on 12-month placement in Vertex's Structural Biology & Biophysics department at its Oxfordshire research site, supporting biophysical characterisation of drug targets.",
+      "Forms part of Vertex's wider annual intern/placement intake, working alongside scientists on structural and biophysical techniques."
+    ],
+    "requirements_bullets": [
+      "Aimed at a current undergraduate seeking a 12-month industrial placement year in a life sciences or biophysical science degree.",
+      "Full eligibility requirements are listed on Vertex's Workday posting; apply via the direct link."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "vertex-pharmaceuticals-structural-biology-biophysics-industrial-placement-12-mon"
+  },
+  {
+    "company": "Vertex Pharmaceuticals",
+    "title": "Biology - Industrial Placement (12 Months)",
+    "categories": [
+      "Biology"
+    ],
+    "location": "Milton Park, Oxford, UK",
+    "city": "Oxford",
+    "region": "South East",
+    "date_posted": "2026-10-31",
+    "closing_date": "2026-11-30",
+    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/5020---Vertex-UK---Oxford-Research/Biology---Industrial-Placement--12-Months-_REQ-30468-1",
+    "role_bullets": [
+      "Embeds the placement student within a Vertex research team working on small-molecule drug discovery, from target validation through to lead discovery.",
+      "Based at Vertex's Milton Park, Oxford research facility as part of the company's 12-month industrial placement intake."
+    ],
+    "requirements_bullets": [
+      "Aimed at undergraduates seeking a 12-month biology-focused industrial placement year.",
+      "Apply directly via the Vertex Workday listing for full eligibility details."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "vertex-pharmaceuticals-biology-industrial-placement-12-months-milton-park-oxford"
+  },
+  {
+    "company": "Cancer Research UK",
+    "title": "Student Portfolio Analyst (undergraduate placement scheme)",
+    "categories": [
+      "Biology"
+    ],
+    "location": "Stratford, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-10-31",
+    "closing_date": "2026-11-08",
+    "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/Stratford-2-Redman-Place/Student-Portfolio-Analyst--undergraduate-placement-scheme-_R034568",
+    "role_bullets": [
+      "Supports a Portfolio Manager within Cancer Research UK's Research & Innovation directorate, based in Stratford with 1-2 office days per week.",
+      "A 54-week fixed-term placement helping track and analyse CRUK's research funding portfolio rather than lab-based work."
+    ],
+    "requirements_bullets": [
+      "Undergraduate placement scheme; must be eligible to work in the UK as CRUK cannot sponsor visas for this role.",
+      "Recruitment includes a competency-based interview plus a placement-related exercise; closes 8 November 2026."
+    ],
+    "salary": "£24,000 plus benefits",
+    "status": "active",
+    "id": "cancer-research-uk-student-portfolio-analyst-undergraduate-placement-scheme-stra"
+  },
+  {
+    "company": "Cancer Research UK",
+    "title": "Student Placement - Biosciences (lab based undergraduate placement scheme)",
+    "categories": [
+      "Biology"
+    ],
+    "location": "Babraham Research Campus, Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-10-31",
+    "closing_date": "2026-11-08",
+    "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/CRH-Babraham-Jonas-Webb/Student-Placement---Biosciences--lab-based-undergraduate-placement-scheme-_R034570",
+    "role_bullets": [
+      "Lab-based placement at the Babraham Research Campus within Cancer Research Horizons' Biosciences team, supporting early-stage biological research.",
+      "52-week, full-time placement in the Research & Innovation directorate, assessed through competency-based exercises related to the placement."
+    ],
+    "requirements_bullets": [
+      "Open to undergraduates on CRUK's placement scheme; must already be eligible to work in the UK, as visa sponsorship isn't offered.",
+      "Closes 8 November 2026, so early application is recommended."
+    ],
+    "salary": "£24,000 plus benefits",
+    "status": "active",
+    "id": "cancer-research-uk-student-placement-biosciences-lab-based-undergraduate-placeme"
+  },
+  {
+    "company": "Cancer Research UK",
+    "title": "Student Placement - Mechanistic Pharmacology (lab based undergraduate placement scheme)",
+    "categories": [
+      "Biochemistry & DMPK",
+      "Biology"
+    ],
+    "location": "Babraham Research Campus, Cambridge, UK",
+    "city": "Cambridge",
+    "region": "East of England",
+    "date_posted": "2026-10-31",
+    "closing_date": "2026-11-08",
+    "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/CRH-Babraham-Jonas-Webb/Student-Placement---Mechanistic-Pharmacology--lab-based-undergraduate-placement-scheme-_R034569-1",
+    "role_bullets": [
+      "Lab-based placement in Cancer Research Horizons' Mechanistic Pharmacology group at the Babraham Research Campus, reporting to a Scientist in the team.",
+      "52-week, full-time (35 hrs/week) placement within the Research & Innovation directorate, supporting pharmacology research that underpins CRUK's translational science."
+    ],
+    "requirements_bullets": [
+      "Open as part of CRUK's undergraduate placement scheme; eligibility to work in the UK is required and no visa sponsorship is offered.",
+      "Selection runs via a screening call followed by a competency-based interview."
+    ],
+    "salary": "£24,000 plus benefits",
+    "status": "active",
+    "id": "cancer-research-uk-student-placement-mechanistic-pharmacology-lab-based-undergra"
+  },
+  {
+    "company": "Almac Group",
+    "title": "Chemistry Placement Student",
+    "categories": [
+      "Organic Chemistry",
+      "Biochemistry & DMPK",
+      "Analytical Chemistry"
+    ],
+    "location": "Craigavon, Northern Ireland, UK",
+    "city": "Craigavon",
+    "region": "Northern Ireland",
+    "date_posted": "2026-10-24",
+    "closing_date": "2026-11-01",
+    "url": "https://www.rezoomo.com/job/105473/?source=light&gns=LinkedIn",
+    "role_bullets": [
+      "A 12-month paid industrial placement in Almac Sciences' chemistry labs in Craigavon, working on practical synthesis and analysis projects that support drug substance development.",
+      "Placements typically rotate through areas such as process development, custom/flow chemistry or physical sciences chemistry, assisting qualified chemists with day-to-day lab work."
+    ],
+    "requirements_bullets": [
+      "Aimed at undergraduate chemistry or medicinal chemistry students completing a sandwich placement year.",
+      "Looks for sound laboratory technique and attention to detail, plus enthusiasm for synthetic/process chemistry."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "almac-group-chemistry-placement-student-craigavon-northern-ireland-uk"
+  },
+  {
+    "company": "Cancer Research UK",
+    "title": "Student Clinical Study Coordinator (undergraduate placement scheme)",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Stratford, London, UK",
+    "city": "London",
+    "region": "London",
+    "date_posted": "2026-10-24",
+    "closing_date": "2026-11-03",
+    "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/External_Careers/job/Stratford-2-Redman-Place/Student-Clinical-Study-Coordinator--undergraduate-placement-scheme-_R034566",
+    "role_bullets": [
+      "Supports clinical trial set-up and delivery within Cancer Research UK's Research & Innovation directorate, reporting to an Associate Clinical Operations Manager.",
+      "Based in Stratford, London with 1-2 office days per week, across two 56-week fixed-term placement contracts."
+    ],
+    "requirements_bullets": [
+      "An undergraduate placement scheme role; eligibility to work in the UK is required, with no visa sponsorship offered.",
+      "Selection runs via screening tasks followed by a competency-based interview for shortlisted candidates."
+    ],
+    "salary": "£24,000 plus benefits",
+    "status": "active",
+    "id": "cancer-research-uk-student-clinical-study-coordinator-undergraduate-placement-sc"
+  },
+  {
+    "company": "Boehringer Ingelheim",
+    "title": "University Intern - Clinical Trial Feasibility Coordinator",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Winnersh, Berkshire, UK",
+    "city": "Winnersh",
+    "region": "South East",
+    "date_posted": "2026-10-09",
+    "closing_date": "2026-11-06",
+    "url": "https://jobs.boehringer-ingelheim.com/job/Bracknell-Forest-University-Intern-Clinical-Trial-Feasibility-Coordinator-Unit/1444671733/",
+    "role_bullets": [
+      "Supports the UK and Ireland Clinical Development Operations team in assessing whether sites and investigators are suitable for upcoming clinical trials.",
+      "Maintains feasibility trackers and dashboards, gathers and analyses data, and organises site questionnaires and expressions of interest."
+    ],
+    "requirements_bullets": [
+      "Requires current enrolment on a Life Sciences degree with a placement year, plus a minimum of three A-levels at grades ABB or equivalent with at least one science subject.",
+      "Looks for the ability to gather, interpret and summarise trial data, with desirable awareness of the drug development process."
+    ],
+    "salary": "£26,000",
+    "status": "active",
+    "id": "boehringer-ingelheim-university-intern-clinical-trial-feasibility-coordinator-wi"
+  },
+  {
+    "company": "Boehringer Ingelheim",
+    "title": "University Intern - Clinical Trial Coordinator",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Winnersh, Berkshire, UK",
+    "city": "Winnersh",
+    "region": "South East",
+    "date_posted": "2026-10-09",
+    "closing_date": "2026-11-06",
+    "url": "https://jobs.boehringer-ingelheim.com/job/Bracknell-Forest-University-Intern-Clinical-Trial-Coordinator-Unit/1444670533/",
+    "role_bullets": [
+      "Provides administrative support for UK and Ireland clinical trials, coordinating regulatory activities and liaising with internal teams and investigator sites.",
+      "Maintains clinical trial systems and helps keep the Trial Master File complete, accurate and audit-ready."
+    ],
+    "requirements_bullets": [
+      "Requires current enrolment on a Life Sciences degree with a placement year, plus at least three A-levels at grade BBC or equivalent including one science subject.",
+      "Seeks excellent administrative and organisational skills; 12-month paid internship starting September 2027 in Winnersh."
+    ],
+    "salary": "£26,000",
+    "status": "active",
+    "id": "boehringer-ingelheim-university-intern-clinical-trial-coordinator-winnersh-berks"
+  },
+  {
+    "company": "Pharmaron",
+    "title": "Undergraduate Industrial Placement Student - Metabolism",
+    "categories": [
+      "Biochemistry & DMPK"
+    ],
+    "location": "Rushden, Midlands, UK",
+    "city": "Rushden",
+    "region": "Midlands",
+    "date_posted": "2026-10-08",
+    "closing_date": "2026-11-06",
+    "url": "https://careerssearch.pharmaron.com/jobs/job/Undergraduate-Industrial-Placement-Student-Metabolism/774",
+    "role_bullets": [
+      "Works closely with a supervisor on a broad range of laboratory-based tasks on metabolism studies for new product development, including Met-ID and ADME work.",
+      "Receives hands-on training in mass spectrometry and LC-MS plus in vitro methods, and learns to understand, interpret and report results under GLP and regulatory requirements."
+    ],
+    "requirements_bullets": [
+      "For a student studying towards an undergraduate degree in Chemistry, Biochemistry, Pharmacology or a related chemistry-based discipline, with a predicted 1st or 2:1, starting July 2027.",
+      "Seeks teamwork, strong verbal/written communication, problem-solving, attention to detail, conscientiousness and the ability to work independently."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "pharmaron-undergraduate-industrial-placement-student-metabolism-rushden-midlands"
+  },
+  {
+    "company": "Johnson & Johnson (DePuy Synthes)",
+    "title": "Sterility Assurance Student Placement 2027",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Leeds, North of England, UK",
+    "city": "Leeds",
+    "region": "North of England",
+    "date_posted": "2026-10-06",
+    "closing_date": "2026-11-06",
+    "url": "https://www.careers.jnj.com/en/jobs/r-101986/sterility-assurance-student-placement-2027/",
+    "role_bullets": [
+      "Supports design engineers on instrumentation cleaning/sterilisation requirements and the Sterilization/Contamination Control Programme, running tests to confirm site-manufactured product is clean and sterile.",
+      "Carries out water testing and environmental monitoring of ISO Class 8 cleanrooms, working with vendors and external laboratories and collaborating with teams in the USA and Ireland on protocols."
+    ],
+    "requirements_bullets": [
+      "For a student (predicted/achieved 2:1 or above) studying Medical Engineering, Biomedical Sciences, Microbiology, Bioengineering or a related field, on a 12-month onsite placement in Leeds.",
+      "Looks for curiosity and initiative, interest in healthcare/medtech, analytical and critical thinking, clear communication with varied stakeholders, and attention to detail."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "johnson-johnson-depuy-synthes-sterility-assurance-student-placement-2027-leeds-n"
+  },
+  {
+    "company": "Johnson & Johnson (Janssen)",
+    "title": "Clinical Trial Assistant - Student Placement",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Maidenhead, South East, UK",
+    "city": "Maidenhead",
+    "region": "South East",
+    "date_posted": "2026-10-09",
+    "closing_date": "2026-11-09",
+    "url": "https://www.careers.jnj.com/en/jobs/r-103793/clinical-trial-assistant-student-placement/",
+    "role_bullets": [
+      "Supports the Local Trial Manager/Site Manager with document management and administrative/logistical tasks across trial start-up, execution and close-out, ensuring compliance with GCO SOPs and local regulatory requirements.",
+      "Contributes to process improvement and trains/mentors other CTAs, working with Business Operations, study teams and functions like Finance and Procurement using Word, PowerPoint and Excel."
+    ],
+    "requirements_bullets": [
+      "Requires 2 years of undergraduate study completed (minimum 2:1 in first year) in a Life Sciences degree (e.g. Biology, Chemistry, Biochemistry, Nursing, Pharmacy) by the June 2027 placement start.",
+      "Seeks good Microsoft Office skills, strong written/oral communication, analytical and problem-solving ability, attention to detail and self-managed workload."
+    ],
+    "salary": "Competitive",
+    "status": "active",
+    "id": "johnson-johnson-janssen-clinical-trial-assistant-student-placement-maidenhead-so"
+  },
+  {
+    "company": "STADA UK (Thornton & Ross)",
+    "title": "Medical Affairs Placement Student",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Reading, South East, UK",
+    "city": "Reading",
+    "region": "South East",
+    "date_posted": "2026-10-01",
+    "closing_date": "2026-11-11",
+    "url": "https://jobs.stada.com/job/Medical-Affairs-Placement-Student/16992-en_US",
+    "role_bullets": [
+      "Handles Medical Information enquiries by crafting accurate, balanced, evidence-based responses, and reviews scientific literature to summarise data into scientific/educational materials.",
+      "Helps plan Medical Affairs events (congresses, advisory boards) and learns medical governance/compliance under the ABPI and PAGB Codes, working with Medical Affairs, Regulatory, PV and Compliance colleagues."
+    ],
+    "requirements_bullets": [
+      "For a student currently studying a Life Sciences degree (e.g. Pharmacology, Biomedical Sciences, Pharmacy) on a 12-month placement starting July 2027; prior pharma/Medical Affairs experience not required.",
+      "Looks for strong written and verbal communication, organisation, attention to detail, and Microsoft Office proficiency."
+    ],
+    "salary": "£28,000 plus bonus scheme",
+    "status": "active",
+    "id": "stada-uk-thornton-ross-medical-affairs-placement-student-reading-south-east-uk"
+  },
+  {
+    "company": "STADA UK (Thornton & Ross)",
+    "title": "Pharmacovigilance Placement Student",
+    "categories": [
+      "Clinical & Regulatory"
+    ],
+    "location": "Reading, South East, UK",
+    "city": "Reading",
+    "region": "South East",
+    "date_posted": "2026-10-01",
+    "closing_date": "2026-11-11",
+    "url": "https://jobs.stada.com/job/Pharmacovigilance-Placement-Student/16990-en_US",
+    "role_bullets": [
+      "Processes real pharmacovigilance safety cases, reconciles data and maintains PV documentation and records, while supporting the Denzapine Monitoring Service with patient/HCP registrations and blood-result processing.",
+      "Works across PV, Medical Affairs, Quality and Regulatory functions, learning MHRA/EU pharmacovigilance requirements and GxP-compliant practice while helping maintain inspection readiness."
+    ],
+    "requirements_bullets": [
+      "Open to a 2nd-year undergraduate (BSc) student seeking a 3rd-year industrial placement starting July 2027, studying Life Sciences, Pharmacy, Nursing, Biomedical Sciences or a related degree; no pharma background required.",
+      "Looking for a meticulous, well-organised candidate who can handle multiple tasks, communicate clearly in writing and verbally, and work reliably as part of a team."
+    ],
+    "salary": "£28,000",
+    "status": "active",
+    "id": "stada-uk-thornton-ross-pharmacovigilance-placement-student-reading-south-east-uk"
+  },
+  {
     "company": "Pfizer",
     "title": "Materials Characterisation Team Undergraduate",
     "categories": [
